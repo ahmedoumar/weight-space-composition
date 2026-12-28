@@ -1,0 +1,21 @@
+{
+ "design": {
+  "count": ["How many {a} squares are in this image?", "How many {a} squares are there?", "Count the {a} squares."],
+  "more": ["Are there more {a} squares than {b} squares?", "Is the number of {a} squares greater than the number of {b} squares?"],
+  "fewer": ["Are there fewer {a} squares than {b} squares?", "Is the number of {a} squares smaller than the number of {b} squares?"]
+ },
+ "unseen": {
+  "count": ["What is the number of {a} squares?", "Tell me how many {a} squares you can see.", "Give the total number of {a} squares shown here.",
+            "What is the count of squares that are {a}?", "Please count every {a} square in the picture.", "In this picture, how many squares are {a}?",
+            "Ignoring the {b} squares, how many {a} squares are there?", "How many {a} squares are there, not counting the {b} ones?",
+            "Find the quantity of {a} squares.", "{a} squares: how many?"],
+  "more": ["Do {a} squares outnumber {b} squares?", "Does the picture contain more {a} than {b} squares?", "Are {a} squares more numerous than {b} squares?",
+           "Is the {a} count higher than the {b} count?", "Would you say there are more {a} squares than {b} ones?",
+           "Is it true that the {a} squares exceed the {b} squares in number?", "Comparing the two colours, are there more {a} squares than {b} squares?",
+           "Are {a} squares in the majority compared with {b} squares?", "Than {b} squares, are there more {a} squares?", "Do we have a larger number of {a} squares than {b} squares?"],
+  "fewer": ["Are there less {a} squares than {b} squares?", "Is the {a} count lower than the {b} count?", "Are {a} squares outnumbered by {b} squares?",
+            "Does the image show fewer {a} squares than {b} ones?", "Are {a} squares less common than {b} squares?",
+            "Is the total of {a} squares below the total of {b} squares?", "Is it true that {a} squares are fewer than {b} squares?",
+            "Are {a} squares in the minority compared with {b} squares?", "Do we have a smaller number of {a} squares than {b} squares?", "Are there not as many {a} squares as {b} squares?"]
+ }
+}

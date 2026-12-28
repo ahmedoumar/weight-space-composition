@@ -1,0 +1,52 @@
+{
+  "template": "Do the {a} squares outnumber the {b} squares?",
+  "reclassified_as": "more",
+  "affected": 46,
+  "changed_labels": 42,
+  "original": {
+    "count": {
+      "n": 1334,
+      "wrong_expert": 0,
+      "correct": 1009,
+      "accuracy": 0.7564,
+      "macro_f1": 0.783
+    },
+    "more": {
+      "n": 1333,
+      "wrong_expert": 25,
+      "correct": 1281,
+      "accuracy": 0.961,
+      "macro_f1": 0.9701
+    },
+    "fewer": {
+      "n": 1333,
+      "wrong_expert": 30,
+      "correct": 1257,
+      "accuracy": 0.943,
+      "macro_f1": 0.9535
+    }
+  },
+  "corrected": {
+    "count": {
+      "n": 1334,
+      "wrong_expert": 0,
+      "correct": 1009,
+      "accuracy": 0.7564,
+      "macro_f1": 0.783
+    },
+    "more": {
+      "n": 1379,
+      "wrong_expert": 25,
+      "correct": 1327,
+      "accuracy": 0.9623,
+      "macro_f1": 0.9711
+    },
+    "fewer": {
+      "n": 1287,
+      "wrong_expert": 30,
+      "correct": 1253,
+      "accuracy": 0.9736,
+      "macro_f1": 0.985
+    }
+  }
+}

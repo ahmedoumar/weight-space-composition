@@ -72,6 +72,13 @@ cd ../figures_handwritten && python3.11 plot.py                # all figures; Fi
 
 `f1.py` also works straight after cloning, without a GPU or COCO.
 
+## 6. Two experts and a router
+
+Run `python programmed_experts/verify.py` from the repository root to check the saved predictions,
+labels, metrics and checkpoint hashes with the standard library. The [full verification steps](programmed_experts/README.md#reproduce)
+also rebuild the weights, rerun OWLv2 on the synthetic images and evaluate both tasks and wording sets.
+They require no COCO download.
+
 ## What is not covered
 
 - **The VLMs' answers.** `inputs/results` has the stored answers of the six VLMs, not the code that produced them.

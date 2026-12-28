@@ -9,7 +9,7 @@ specified directly in neural network weights. We study where to connect the two 
 faithfully the programmed network executes its algorithm, and how errors in either component affect
 the final answer.
 
-[Visual counting](#visual-counting) · [Results](#results) · [Reproduction](REPRODUCE.md) · [Citation](#cite-this-work) · [License](LICENSE)
+[Visual counting](#visual-counting) · [Results](#results) · [Programmed experts](#programmed-experts) · [Reproduction](REPRODUCE.md) · [Citation](#cite-this-work) · [License](LICENSE)
 
 ## Research approach
 
@@ -74,6 +74,31 @@ images from the `distractor_load_v2` test split with counts from 0 to 9.
   answers and none of the 4,000 synthetic answers. The synthetic gap in the table comes from calibration.
 
 [Scores and confidence intervals](encoder_handwritten_counter/results_f1.json) · [Calibration experiments](coco_tuned/README.md) · [Figures and captions](figures_handwritten/README.md)
+
+## Programmed experts
+
+Can one frozen detector support two tasks without changing an existing counting circuit?
+A [question-level mixture of experts](programmed_experts/README.md) uses a programmed router
+to select a counting or comparison expert and pass it the requested colour scores.
+Only the selected expert runs. Both use the same OWLv2 detections.
+
+| Task on 4,000 synthetic images | Correct | Accuracy | Macro-F1 |
+|---|---:|---:|---:|
+| Count squares of one colour | 3,396 | 84.90% | 86.02% |
+| Decide whether one colour outnumbers another | 3,954 | 98.85% | 98.85% |
+| Baseline for comparison using two independent counts from the reference rule | 3,281 | 82.03% | 81.63% |
+
+**Routing preserved every standalone answer.** With two standard question templates, the router
+selected the intended expert for all 8,000 questions. All 4,000 counts matched the original
+counter. The comparison expert assigns each detection to a single colour before counting.
+Its largest gain over independent counting came when one requested colour was absent.
+
+Different wording can change which colour the router selects. It chose the right expert
+and ordered arguments for 27 of 30 additional author-written templates and 132 of 135
+generated templates under their original labels. The [wording audit](programmed_experts/README.md#does-routing-survive-different-wording)
+documents an incorrect generated label.
+
+[Implementation](programmed_experts/model.py) · [Weight construction](programmed_experts/write_weights.py) · [Results](programmed_experts/results_test.json) · [Verification](programmed_experts/README.md#reproduce)
 
 ## From Weight Editing to Weight-Space Programming
 

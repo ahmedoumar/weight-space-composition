@@ -1,0 +1,149 @@
+{
+ "count_alone": {
+  "n": 4000,
+  "macro_f1": 0.8602,
+  "ci": [
+   0.8494,
+   0.8704
+  ],
+  "accuracy": 0.849
+ },
+ "compare_alone": {
+  "n": 4000,
+  "macro_f1": 0.9885,
+  "ci": [
+   0.9852,
+   0.9915
+  ],
+  "accuracy": 0.9885
+ },
+ "count_routed": {
+  "n": 4000,
+  "macro_f1": 0.8602,
+  "ci": [
+   0.8494,
+   0.8704
+  ],
+  "accuracy": 0.849
+ },
+ "compare_routed": {
+  "n": 4000,
+  "macro_f1": 0.9885,
+  "ci": [
+   0.9852,
+   0.9915
+  ],
+  "accuracy": 0.9885
+ },
+ "count_before": {
+  "n": 4000,
+  "macro_f1": 0.8602,
+  "ci": [
+   0.8494,
+   0.8704
+  ],
+  "accuracy": 0.849
+ },
+ "count_true_boxes": {
+  "n": 4000,
+  "macro_f1": 1.0,
+  "ci": [
+   1.0,
+   1.0
+  ],
+  "accuracy": 1.0
+ },
+ "compare_true_boxes": {
+  "n": 4000,
+  "macro_f1": 1.0,
+  "ci": [
+   1.0,
+   1.0
+  ],
+  "accuracy": 1.0
+ },
+ "count_rule": {
+  "n": 4000,
+  "macro_f1": 0.8602,
+  "ci": [
+   0.8494,
+   0.8704
+  ],
+  "accuracy": 0.849
+ },
+ "compare_rule": {
+  "n": 4000,
+  "macro_f1": 0.9885,
+  "ci": [
+   0.9852,
+   0.9915
+  ],
+  "accuracy": 0.9885
+ },
+ "compare_count_twice": {
+  "n": 4000,
+  "macro_f1": 0.8163,
+  "ci": [
+   0.806,
+   0.8271
+  ],
+  "accuracy": 0.8203
+ },
+ "comparison accuracy by case": {
+  "both colours present": {
+   "n": 2700,
+   "compare_routed": 0.9919,
+   "compare_count_twice": 0.9748
+  },
+  "one colour absent": {
+   "n": 1200,
+   "compare_routed": 0.98,
+   "compare_count_twice": 0.4575
+  },
+  "both absent": {
+   "n": 100,
+   "compare_routed": 1.0,
+   "compare_count_twice": 1.0
+  },
+  "tie": {
+   "n": 190,
+   "compare_routed": 0.9737,
+   "compare_count_twice": 0.9474
+  },
+  "differ by 1": {
+   "n": 303,
+   "compare_routed": 0.9472,
+   "compare_count_twice": 0.7228
+  },
+  "differ by 2-4": {
+   "n": 887,
+   "compare_routed": 0.9865,
+   "compare_count_twice": 0.7666
+  },
+  "differ by 5+": {
+   "n": 2620,
+   "compare_routed": 0.995,
+   "compare_count_twice": 0.8405
+  }
+ },
+ "share of comparison questions with answer yes": 0.4843,
+ "right expert": {
+  "counting questions": 4000,
+  "comparison questions": 4000,
+  "of": 4000
+ },
+ "same answers": {
+  "counting, before / after adding comparison": 4000,
+  "counting, alone / routed": 4000,
+  "comparison, alone / routed": 4000,
+  "counting, network / rule": 4000,
+  "comparison, network / rule": 4000,
+  "of": 4000,
+  "counting, routed / published run": 4000
+ },
+ "counting weights unchanged": true,
+ "sha256": {
+  "counter weights.pt": "a7c6c7708a924287e9498b5d2d308b946653663f563766e90e1a285979a65408",
+  "weights.pt": "0f5e41d72e50da0d85d9a8acb626eb5e87394d68032593f5233a0d734e0a9914"
+ }
+}

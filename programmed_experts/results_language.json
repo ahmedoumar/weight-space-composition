@@ -1,0 +1,91 @@
+{
+ "summary": {
+  "design, count": {
+   "templates": 3,
+   "right expert": 3,
+   "fully understood": 3
+  },
+  "design, more": {
+   "templates": 2,
+   "right expert": 2,
+   "fully understood": 2
+  },
+  "design, fewer": {
+   "templates": 2,
+   "right expert": 2,
+   "fully understood": 2
+  },
+  "unseen, count": {
+   "templates": 10,
+   "right expert": 10,
+   "fully understood": 9
+  },
+  "unseen, more": {
+   "templates": 10,
+   "right expert": 10,
+   "fully understood": 9
+  },
+  "unseen, fewer": {
+   "templates": 10,
+   "right expert": 9,
+   "fully understood": 9
+  },
+  "other author, count": {
+   "templates": 48,
+   "right expert": 48,
+   "fully understood": 48
+  },
+  "other author, more": {
+   "templates": 45,
+   "right expert": 44,
+   "fully understood": 44
+  },
+  "other author, fewer": {
+   "templates": 42,
+   "right expert": 41,
+   "fully understood": 40
+  }
+ },
+ "failures [template, right expert, right expert and colours]": {
+  "unseen, count": [
+   [
+    "Ignoring the {b} squares, how many {a} squares are there?",
+    1.0,
+    0.0
+   ]
+  ],
+  "unseen, more": [
+   [
+    "Than {b} squares, are there more {a} squares?",
+    1.0,
+    0.0
+   ]
+  ],
+  "unseen, fewer": [
+   [
+    "Are there not as many {a} squares as {b} squares?",
+    0.0,
+    0.0
+   ]
+  ],
+  "other author, more": [
+   [
+    "Do {a} squares dominate in number over {b} squares?",
+    0.0,
+    0.0
+   ]
+  ],
+  "other author, fewer": [
+   [
+    "Do the {a} squares outnumber the {b} squares?",
+    1.0,
+    0.0
+   ],
+   [
+    "Is it true that {a} squares are not as many as {b} squares?",
+    0.0,
+    0.0
+   ]
+  ]
+ }
+}
