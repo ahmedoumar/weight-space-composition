@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="164" viewBox="0 0 620 164" role="img" aria-labelledby="title desc">
+  <title id="title">Question-level mixture of experts</title>
+  <desc id="desc">OWLv2 supplies boxes and scores. The question router selects colours and one expert. Ground-truth inputs replace detections in the control.</desc>
+  <rect width="620" height="164" rx="12" fill="#f8fafc"/>
+  <g fill="none" stroke="#64748b" stroke-width="1.6">
+    <path d="M200 32H216V64H241 M200 92H241 M374 78H393V40H415 M393 78V118H415"/>
+    <path d="M200 140H227V107H241" stroke-dasharray="4 3"/>
+  </g>
+  <path fill="#64748b" d="M246 64l-8 -4v8z M246 92l-8 -4v8z M246 107l-8 -4v8z M420 40l-8 -4v8z M420 118l-8 -4v8z"/>
+  <rect x="12" y="8" width="188" height="48" rx="7" fill="#dbeafe"/>
+  <rect x="12" y="68" width="188" height="48" rx="7" fill="#ede9fe"/>
+  <rect x="12" y="126" width="188" height="28" rx="7" fill="#fff" stroke="#64748b" stroke-dasharray="4 3"/>
+  <rect x="247" y="44" width="127" height="72" rx="8" fill="#263653"/>
+  <g fill="#ccfbf1">
+    <rect x="421" y="11" width="187" height="58" rx="7"/>
+    <rect x="421" y="89" width="187" height="58" rx="7"/>
+  </g>
+  <g text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#334155">
+    <g font-weight="bold" font-size="14" fill="#172554">
+      <text x="106" y="28">Frozen OWLv2</text>
+      <text x="106" y="88">Question router</text>
+      <text x="310" y="76" fill="#fff">Top-1</text>
+      <text x="514" y="36">Counting</text>
+      <text x="514" y="114">Comparison</text>
+    </g>
+    <text x="106" y="46">Image → boxes + scores</text>
+    <text x="106" y="106">Expert + ordered colours</text>
+    <text x="106" y="145">Ground-truth control</text>
+    <text x="310" y="95" fill="#fff">Run one expert</text>
+    <text x="514" y="55">One colour → 0–100</text>
+    <text x="514" y="133">Two colours → yes/no</text>
+  </g>
+</svg>

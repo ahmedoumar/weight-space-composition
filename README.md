@@ -23,20 +23,9 @@ The image and question follow separate paths. The frozen OWLv2 detector produces
 colour scores. The router reads frozen token embeddings to choose an expert and bind the
 requested colours to its inputs.
 
-```mermaid
-flowchart TD
-    I["Image"] --> D["Frozen OWLv2 detector"]
-    D --> P["3,600 boxes with red, blue and black scores"]
-    Q["Question and colour names"] --> T["Frozen OWLv2 token embeddings"]
-    T --> R["Programmed transformer router"]
-    R -->|Expert ID and ordered colours| S["Select scores and dispatch to one expert"]
-    P --> S
-    G["Ground-truth grid annotations"] -. Replace detector outputs in control .-> S
-    S -->|One colour and boxes| C["Counting transformer"]
-    S -->|Two colours and boxes| B["Comparison transformer"]
-    C --> N["Integer from 0 to 100"]
-    B --> Y["Yes or no"]
-```
+<p align="center">
+  <img src="programmed_experts/architecture.svg" width="620" alt="OWLv2 supplies boxes and scores. The router selects colours and one expert for counting or comparison. Ground-truth inputs replace detections in the control.">
+</p>
 
 Each programmed component is a four-block transformer. The [weight construction code](programmed_experts/write_weights.py)
 sets its attention and feed-forward parameters by formula. The detector stays frozen throughout.
