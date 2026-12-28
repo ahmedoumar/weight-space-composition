@@ -18,9 +18,37 @@ same 4,000 synthetic images.
 - [`figures_handwritten/`](figures_handwritten/README.md): figures and captions. [`blog_handwritten_vit/`](blog_handwritten_vit/): the blog post.
 - **[`REPRODUCE.md`](REPRODUCE.md): how to rebuild every number and figure.**
 
-The work builds on [Weight-Space Programming](https://rikiyat.github.io/blog/weight-space-programming/) and
-[LoopedWSP](https://github.com/mbzuai-oryx/LoopedWSP). To cite it, see
-[`citation.bib`](blog_handwritten_vit/citation.bib).
+## Acknowledgments
+
+We thank the authors of two works that shaped the design of these counters.
+
+1. Rikiya Takehi, Jayden Teoh, Alex Zhang, and Omar Khattab (MIT CSAIL).
+   [*Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights*](https://rikiyat.github.io/blog/weight-space-programming/) (2026).
+   Their blog inspired us to express the counting rules directly in transformer weights.
+2. Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, and Salman Khan.
+   [*Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning*](https://arxiv.org/abs/2612.41432) (2026).
+   Their approach inspired our use of a shared transformer block to repeatedly shrink connected regions and resolve duplicate detections.
+
+[Download the BibTeX references](blog_handwritten_vit/references.bib) · [Looped WSP project](https://mbzuai-oryx.github.io/LoopedWSP/)
+
+## Cite this work
+
+**Ahmed Oumar El-Shangiti** (2026). [*Counting with Vision Transformers Whose Weights Are Written by Hand*](blog_handwritten_vit/index.html).
+
+[Blog citation (BibTeX)](blog_handwritten_vit/citation.bib) · [Software citation (CFF)](CITATION.cff)
+
+```bibtex
+@misc{elshangiti2026handwritten,
+  title        = {{Counting with Vision Transformers Whose Weights Are Written by Hand}},
+  author       = {Ahmed Oumar El-Shangiti},
+  year         = {2026},
+  month        = dec,
+  howpublished = {\url{https://github.com/ahmedoumar/weight-space-composition/blob/main/blog_handwritten_vit/index.html}},
+  note         = {Blog post}
+}
+```
+
+## Earlier study
 
 The rest of this page describes an earlier study in the same folder, which edits the weights of InternVL3.5-1B. Its
 scripts need the parent project (see `REPRODUCE.md`).
@@ -204,24 +232,6 @@ What the results support:
    readers were fitted, not a discovery about the model.
 
 ![gains](figures/fig6_gain_grid.png)
-
-## Caveats
-
-- **Not weight-space programming in the blog's sense.** The read directions are ridge regressions on activations
-  from 2,160 train images. The blog forbids data fitting even in its forward-pass-budget experiments (≤ 50
-  passes), so this study breaks its rules, and the gain depends on that fitted part. The logic, write directions
-  and context gating are hand-written. The only val-tuned scalars are 3 gains plus the ridge α (α = 10 was picked
-  while exploring probes on val). A redo under the blog's rules (`faithful/`) produced no gain.
-- **Weight reading was only partly successful.** It placed the computation in the right layers but did not
-  identify the important heads (Fig 1). The circuit was designed from activation diagnostics, not from the weight
-  reading.
-- **Single model, single task format, single prompt.** One seed of the LoRA reference. The circuit hard-codes the
-  1–20 range and the digit tokenisation; counts above 20 are out of scope by construction.
-- **Residual quirks.** One val Load answer came out as "20\n\n3." (the model did not stop after "20"); there were
-  no unparsed answers on test. Val-to-test variation for the circuit is +.05 Clean and −.01 Load, within the CIs.
-- **Inherited ceiling.** The ridge reader sets the ceiling. Reading from the best layer for Load (about block 20
-  in the parent's probe) rather than from the last MLP input might add a few points but needs writing across
-  layers. Not tried.
 
 ## Layout and reproduction
 

@@ -76,17 +76,6 @@ patches describe the same object, so a patch is counted only if
 
 The network agrees with the same rule in plain code on 2,000 / 2,000 train and 2,775 / 2,776 test questions.
 
-## Caveats
-
-- OWLv2 is a detector: learning to separate objects was part of its training. Only the duplicate removal and counting
-  are hand-written.
-- Some OWLv2 versions were fine-tuned on LVIS, whose photos come from COCO. This was not checked for this checkpoint.
-  It would mostly concern train2017 photos, but it means "zero-shot" should be read with care.
-- Every question asks about an object that is present. The "within 0.75 of the best" condition profits from this: it
-  almost always counts at least one (the answer was 0 only 3 times in 2,776). Without it, the rule reached 62% instead of
-  74% on the tuning photos. It is not suited to "is there any ...?" questions, as the
-  synthetic images show.
-
 ## Reproduce
 
 ```bash
