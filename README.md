@@ -135,7 +135,7 @@ For the software, cite [Weight-Space Composition](CITATION.cff). For the visual 
 
 ```bibtex
 @misc{elshangiti2026handwritten,
-  title        = {{Counting with Vision Transformers Whose Weights Are Written by Hand}},
+  title        = {{Weight-Space Composition}},
   author       = {Ahmed Oumar El-Shangiti},
   year         = {2026},
   month        = dec,
