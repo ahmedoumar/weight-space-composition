@@ -14,18 +14,18 @@ a programmed router to answer two kinds of questions about the same image.
 We evaluate each decision separately. Did the router choose the right expert and colours?
 Did the expert execute its specified rule? Did the resulting answer agree with the image annotations?
 
-[Architecture](#overall-architecture) · [MoE experiments](#programmed-experts) · [Visual counting](#visual-counting) · [Reproduction](#reproduce-the-experiments) · [Citation](#cite-this-work) · [License](LICENSE)
+[Demo](#demo) · [MoE experiments](#programmed-experts) · [Visual counting](#visual-counting) · [Reproduction](#reproduce-the-experiments) · [Citation](#cite-this-work) · [License](LICENSE)
 
-## Overall architecture
+## Demo
+
+<p align="center">
+  <img src="programmed_experts/demo.gif" width="800" alt="The router selects the counting expert to count blue squares, then selects the comparison expert to decide whether blue squares outnumber red squares in the same image.">
+</p>
 
 The [mixture of experts (MoE)](programmed_experts/model.py) routes one **question** at a time.
 The image and question follow separate paths. The frozen OWLv2 detector produces boxes and
 colour scores. The router reads frozen token embeddings to choose an expert and bind the
 requested colours to its inputs.
-
-<p align="center">
-  <img src="programmed_experts/architecture.svg" width="620" alt="OWLv2 supplies boxes and scores. The router selects colours and one expert for counting or comparison. Ground-truth inputs replace detections in the control.">
-</p>
 
 Each programmed component is a four-block transformer. The [weight construction code](programmed_experts/write_weights.py)
 sets its attention and feed-forward parameters by formula. The detector stays frozen throughout.
@@ -40,9 +40,35 @@ is used.
 
 ## Programmed experts
 
-We asked one counting question and one comparison question about each of 4,000 synthetic
-images from `distractor_load_v2`. The four conditions share 1,000 underlying scenes.
-Each row below covers 4,000 answers. Macro-F1 gives each answer class equal weight.
+### Comparison with pretrained models
+
+**The programmed experts beat all six pretrained vision-language models (VLMs) on both tasks.**
+OWLv2 with non-maximum suppression (NMS) scored higher on counting. Both systems scored
+98.9% on comparison at the precision shown.
+
+We evaluated every system on the same 4,000 synthetic images from `distractor_load_v2`, with
+one counting question and one comparison question per image. The four conditions share 1,000
+underlying scenes. No model was fine-tuned. We report macro-F1 (%) over 4,000 answers per task,
+giving each answer class equal weight.
+
+| Model | Counting, macro-F1 | Comparison, macro-F1 |
+|---|---:|---:|
+| **Programmed router + experts** | **86.0** | **98.9** |
+| OWLv2 + NMS | 87.3 | 98.9 |
+| InternVL3.5-8B | 77.3 | 97.7 |
+| InternVL3.5-4B | 63.1 | 96.3 |
+| InternVL3.5-1B | 44.9 | 65.9 |
+| Qwen3-VL-8B | 56.5 | 96.1 |
+| Qwen3-VL-4B | 41.2 | 91.7 |
+| Qwen3-VL-2B | 42.7 | 86.8 |
+
+The programmed router extracts the task and colours from the question. The NMS baseline receives
+them directly. For comparison, it assigns each box to the higher-scoring of the two colours.
+
+### Isolating perception and routing errors
+
+We repeated both tasks with ground-truth inputs to measure how often the programmed experts
+answer correctly when given one box and the correct colour for each square.
 
 | Task | Visual input | Method | Correct | Accuracy | Macro-F1 |
 |---|---|---|---:|---:|---:|
