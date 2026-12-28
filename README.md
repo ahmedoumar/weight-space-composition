@@ -1,5 +1,7 @@
 # Weight-Space Composition
 
+🚧 *Work in progress*
+
 **Can a pretrained model and a neural network programmed by hand solve a task together?**
 
 Weight-Space Composition investigates how to combine capabilities learned from data with algorithms
