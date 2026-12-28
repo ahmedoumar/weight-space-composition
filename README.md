@@ -129,7 +129,7 @@ We thank the authors of two works that shaped the design of these counters.
 
 For the software, cite [Weight-Space Composition](CITATION.cff). For the visual counting study, use the following reference.
 
-**Ahmed Oumar El-Shangiti** (2026). [*Counting with Vision Transformers Whose Weights Are Written by Hand*](blog_handwritten_vit/index.html).
+**Ahmed Oumar El-Shangiti** (2026). [*Weight Space Composition*](blog_handwritten_vit/index.html).
 
 [Blog citation (BibTeX)](blog_handwritten_vit/citation.bib) · [Software citation (CFF)](CITATION.cff)
 
