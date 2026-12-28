@@ -1,0 +1,9 @@
+{
+ "threshold": 0.0,
+ "relative_to_photo_max": true,
+ "n": 400,
+ "accuracy": 0.48,
+ "accuracy_true_2_to_9": 0.05128205128205128,
+ "mae": 2.5425,
+ "always_1": 0.7075
+}

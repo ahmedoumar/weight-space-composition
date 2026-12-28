@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Counting with Vision Transformers Whose Weights Are Written by Hand</title>
+<meta name="author" content="Ahmed Oumar El-Shangiti">
+<meta name="citation_title" content="Counting with Vision Transformers Whose Weights Are Written by Hand">
+<meta name="citation_author" content="El-Shangiti, Ahmed Oumar">
+<meta name="citation_publication_date" content="2026/12/28">
+<meta name="citation_public_url" content="https://ahmedoumar.github.io/blog/handwritten-vit-counting/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Counting with Vision Transformers Whose Weights Are Written by Hand">
+<meta property="og:url" content="https://ahmedoumar.github.io/blog/handwritten-vit-counting/">
+<meta property="og:image" content="https://ahmedoumar.github.io/blog/handwritten-vit-counting/figures/fig3_results.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}]});"></script>
+<style>
+:root {
+  --bg: #fcfcfa;
+  --surface: #f3f2ee;
+  --figure-bg: #fcfcfa;
+  --ink: #1d1d1b;
+  --ink-2: #4a4a46;
+  --ink-3: #77766f;
+  --rule: #e1dfd8;
+  --accent: #2a6fdb;
+  --accent-ink: #1f57b0;
+  --good: #1a7f5a;
+  --warn: #a8551d;
+  --code-bg: #efeee9;
+  --mark: #fff2c7;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #151514;
+    --surface: #1f1f1d;
+    --figure-bg: #fcfcfa;
+    --ink: #ecebe6;
+    --ink-2: #c4c3bc;
+    --ink-3: #96958e;
+    --rule: #33332f;
+    --accent: #7eaaf0;
+    --accent-ink: #9cbdf4;
+    --good: #5cc79c;
+    --warn: #e39a62;
+    --code-bg: #232321;
+    --mark: #4a3f17;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #151514;
+  --surface: #1f1f1d;
+  --figure-bg: #fcfcfa;
+  --ink: #ecebe6;
+  --ink-2: #c4c3bc;
+  --ink-3: #96958e;
+  --rule: #33332f;
+  --accent: #7eaaf0;
+  --accent-ink: #9cbdf4;
+  --good: #5cc79c;
+  --warn: #e39a62;
+  --code-bg: #232321;
+  --mark: #4a3f17;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 18px/1.65 "Source Serif 4", Georgia, serif;
+  font-optical-sizing: auto;
+}
+a { color: var(--accent-ink); text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+.wide { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+
+header.top {
+  border-bottom: 1px solid var(--rule);
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 14px;
+}
+header.top .wrap { display: flex; justify-content: space-between; align-items: center; height: 52px; max-width: 1040px; }
+header.top a { color: var(--ink-2); text-decoration: none; }
+header.top a:hover { color: var(--ink); }
+#theme {
+  background: none; border: 1px solid var(--rule); color: var(--ink-2); border-radius: 6px;
+  font: 13px Inter, sans-serif; padding: 4px 10px; cursor: pointer;
+}
+
+.hero { padding: 56px 0 24px; }
+.kicker { font: 600 13px/1 Inter, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--accent-ink); }
+h1 {
+  font: 700 clamp(30px, 5vw, 42px)/1.15 Inter, system-ui, sans-serif;
+  letter-spacing: -.02em; margin: 14px 0 14px;
+}
+.dek { font-size: 21px; line-height: 1.5; color: var(--ink-2); margin: 0 0 22px; }
+.byline { font: 14px/1.6 Inter, sans-serif; color: var(--ink-3); }
+.byline strong { color: var(--ink); font-weight: 600; }
+.byline .sep { margin: 0 8px; }
+
+h2 {
+  font: 700 26px/1.25 Inter, system-ui, sans-serif; letter-spacing: -.01em;
+  margin: 56px 0 12px; padding-top: 8px;
+}
+h3 { font: 600 19px/1.35 Inter, system-ui, sans-serif; margin: 32px 0 8px; }
+p, li { color: var(--ink); }
+ul, ol { padding-left: 1.3em; }
+li { margin: 4px 0; }
+strong { font-weight: 600; }
+code, pre {
+  font-family: "JetBrains Mono", ui-monospace, monospace; font-size: .82em;
+  background: var(--code-bg); border-radius: 4px;
+}
+code { padding: 1px 5px; }
+pre { padding: 14px 16px; overflow-x: auto; line-height: 1.5; font-size: 13.5px; }
+pre code { background: none; padding: 0; font-size: inherit; }
+
+.tldr {
+  background: var(--surface); border-left: 3px solid var(--accent);
+  padding: 18px 22px; border-radius: 0 8px 8px 0; margin: 8px 0 8px;
+}
+.tldr h2 { margin: 0 0 6px; font-size: 15px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent-ink); padding: 0; }
+.tldr ul { margin: 0; }
+
+nav.toc {
+  font: 14px/1.5 Inter, sans-serif; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+  padding: 14px 0; margin: 28px 0 0;
+}
+nav.toc ol { margin: 0; padding-left: 1.4em; columns: 2; column-gap: 32px; }
+nav.toc a { color: var(--ink-2); text-decoration: none; }
+nav.toc a:hover { color: var(--accent-ink); text-decoration: underline; }
+@media (max-width: 560px) { nav.toc ol { columns: 1; } }
+
+figure { margin: 32px 0; }
+figure img {
+  display: block; width: 100%; height: auto; background: var(--figure-bg);
+  border-radius: 6px; border: 1px solid var(--rule);
+}
+figcaption { font: 14.5px/1.55 Inter, system-ui, sans-serif; color: var(--ink-2); margin-top: 10px; }
+figcaption b { color: var(--ink); }
+figcaption .pdf { color: var(--ink-3); white-space: nowrap; }
+.wide figcaption { max-width: 720px; margin-left: auto; margin-right: auto; }
+
+.examples { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 520px; margin: 28px auto; }
+.examples figure { margin: 0; }
+.examples img { image-rendering: pixelated; }
+
+.table-scroll { overflow-x: auto; margin: 24px 0; -webkit-overflow-scrolling: touch; }
+table { border-collapse: collapse; width: 100%; font: 14.5px/1.4 Inter, system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+th, td { padding: 8px 10px; border-bottom: 1px solid var(--rule); text-align: right; white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; white-space: normal; }
+thead th { font-weight: 600; color: var(--ink-2); border-bottom: 1.5px solid var(--ink-3); vertical-align: bottom; }
+tr.hl td { background: var(--surface); font-weight: 600; }
+td .ci { color: var(--ink-3); font-weight: 400; font-size: 12.5px; }
+tr.ctrl td:first-child { color: var(--ink-2); }
+.tnote { font: 13px/1.5 Inter, sans-serif; color: var(--ink-3); margin-top: -12px; }
+
+.callout {
+  border: 1px solid var(--rule); border-radius: 8px; padding: 14px 18px; margin: 24px 0;
+  font-size: 16.5px; background: var(--surface);
+}
+.callout .label { font: 600 12px/1 Inter, sans-serif; text-transform: uppercase; letter-spacing: .07em; display: block; margin-bottom: 8px; }
+.callout.neg .label { color: var(--warn); }
+.callout.pos .label { color: var(--good); }
+.callout p:last-child { margin-bottom: 0; }
+.callout p:first-of-type { margin-top: 0; }
+
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: 4px 0; }
+
+/* citation block */
+.cite { border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; margin: 20px 0; }
+.tabs { display: flex; flex-wrap: wrap; gap: 0; border-bottom: 1px solid var(--rule); background: var(--surface); }
+.tabs button {
+  background: none; border: 0; border-bottom: 2px solid transparent; color: var(--ink-2);
+  font: 500 13.5px Inter, sans-serif; padding: 10px 14px; cursor: pointer;
+}
+.tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+.tabs button:hover { color: var(--ink); }
+.cite-body { position: relative; }
+.cite-body pre { margin: 0; border-radius: 0; background: var(--code-bg); white-space: pre-wrap; word-break: break-word; min-height: 64px; padding-right: 76px; }
+#copy {
+  position: absolute; top: 10px; right: 10px; font: 500 12.5px Inter, sans-serif;
+  background: var(--bg); color: var(--ink-2); border: 1px solid var(--rule); border-radius: 6px; padding: 4px 10px; cursor: pointer;
+}
+#copy:hover { color: var(--ink); }
+.downloads { font: 14px/1.6 Inter, sans-serif; color: var(--ink-2); }
+.downloads a { margin-right: 14px; }
+
+ol.refs { font-size: 16px; padding-left: 1.6em; }
+ol.refs li { margin: 8px 0; }
+
+footer { border-top: 1px solid var(--rule); margin-top: 64px; padding: 24px 0 48px; font: 13.5px/1.6 Inter, sans-serif; color: var(--ink-3); }
+
+@media (max-width: 560px) {
+  body { font-size: 17px; }
+  .dek { font-size: 19px; }
+  h2 { font-size: 23px; }
+}
+@media print {
+  header.top, #theme, #copy, .tabs { display: none; }
+  body { background: #fff; color: #000; }
+}
+
+/* notes to the author: delete a .todo block once its section is written */
+.todo { border: 1.5px dashed var(--warn); border-radius: 8px; padding: 12px 18px; margin: 16px 0; font: 15px/1.6 Inter, sans-serif; }
+.todo::before { content: "To write"; display: block; font: 600 12px/1 Inter, sans-serif; text-transform: uppercase; letter-spacing: .07em; color: var(--warn); margin-bottom: 8px; }
+.todo ul { margin: 0; }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="/">← Ahmed Oumar El-Shangiti</a>
+  <button id="theme" type="button" aria-label="Toggle colour theme">Theme</button></div></header>
+<main>
+<div class="wrap">
+  <section class="hero">
+    <div class="kicker">Weight-space programming · Preliminary results</div>
+    <h1>Counting with Vision Transformers Whose Weights Are Written by Hand</h1>
+    <div class="byline"><strong>Ahmed Oumar El-Shangiti</strong><span class="sep">·</span>December 28, 2026<span class="sep">·</span><a href="#cite">Cite</a><span class="sep">·</span><a href="https://github.com/ahmedoumar/generation_loss/tree/main/weight_space_counting">Code</a></div>
+  </section>
+  <div class="tldr"><h2>TL;DR</h2>
+  <div class="todo"><ul><li>hand-written weights can count, but not recognise</li><li>a pretrained encoder closes most of that gap</li><li>where it still fails</li></ul></div>
+  </div>
+  <nav class="toc" aria-label="Contents"><ol><li><a href="#intro">Introduction</a></li><li><a href="#related">Related work</a></li><li><a href="#method">Method</a></li><li><a href="#results">Results</a></li><li><a href="#limits">Limitations and next steps</a></li></ol></nav>
+
+  <h2 id="intro">1. Introduction</h2>
+  <div class="todo"><ul><li>counting: easy to state, hard for VLMs</li><li>writing weights instead of training them</li><li>question: can hand-written weights <em>see</em>, or only <em>count</em>?</li><li>contributions, in 2–3 bullets</li>
+    <li>answer of the network for image \(x\) and question \(q\); the weights \(\theta\) are written, not trained: $$\hat n = \arg\max_n f_\theta(x, q)_n, \qquad \theta \text{ set by formula, not by } \arg\min_\theta \mathcal{L}(\theta)$$</li></ul></div>
+
+  <h2 id="related">2. Related work</h2>
+  <p><strong>Writing weights directly.</strong> Takehi et al. <a href="#ref-takehi">[1]</a> introduced <em>weight-space programming</em>: treating a
+    network's weights as a program that a language model can read and write. Elsayed et al. <a href="#ref-elsayed">[2]</a> added a loop. A single
+    small block, applied again and again, solves long problems such as mazes and Sudoku without training. This post brings both
+    ideas to images. Earlier work also built transformers without training: RASP <a href="#ref-weiss">[3]</a> describes their computation as a
+    programming language, Tracr <a href="#ref-lindner">[4]</a> compiles such programs into weights, and Giannou et al. <a href="#ref-giannou">[5]</a> showed that a
+    looped transformer can be programmed like a computer.</p>
+  <p><strong>Counting in images.</strong> Vision-language models still fail at simple visual tasks, counting included
+    <a href="#ref-blind">[6]</a>. In our earlier work <a href="#ref-count">[7]</a>, we found that they often encode the correct count internally even when they
+    answer wrongly. CLIP, too, needed extra training to count to ten <a href="#ref-paiss">[8]</a>. Counting shapes in a clean binary image, however, was
+    solved long ago: Levialdi's rule <a href="#ref-levialdi">[9]</a> shrinks every shape to a single point, and the points can be counted. The
+    looped network in this post runs that rule.</p>
+
+  <h2 id="method">3. Method</h2>
+  <div class="todo"><ul><li>rules: no gradients; three counter settings chosen on COCO train photos</li><li>looped ViT: colour mask → shrink → count (Levialdi's rule as attention + MLP)</li><li>why it needs an encoder: it knows colours, not objects</li><li>encoder + counter: frozen OWLv2 <a href="#ref-minderer">[10]</a>, score cutoff, duplicate removal, count</li>
+    <li>looped ViT, colour mask: pixel \(p\) matches the asked colour \(q\): $$m_p = \mathbf{1}\Big[\textstyle\sum_{c \in \{R,G,B\}} |x_{p,c} - q_c| &lt; 0.25\Big]$$</li>
+    <li>shrinking rule, repeated until nothing changes; \(r, d, g\) = pixels to the right, below, and diagonally below-right of \(a\): $$a \leftarrow \mathbf{1}\big[\,1.5\,a + r + d + 0.5\,g \ge 2\,\big]$$</li>
+    <li>count: isolated pixels, summed over all loops \(t\): $$N = \sum_t \sum_p \mathbf{1}\big[\,p \text{ is on and its 8 neighbours are off at loop } t\,\big]$$</li>
+    <li>readout over \(T\) tokens: highest exactly at \(n = N\): $$\text{logit}_n = \frac{2nN - n^2}{T} = \frac{N^2 - (N - n)^2}{T}$$</li>
+    <li>encoder + counter, cutoff: patch \(i\) with match score \(s_i\) is a candidate if: $$s_i &gt; \max\big(-4,\; \max_j s_j - 0.75\big)$$</li>
+    <li>duplicate removal: drop \(i\) if some patch \(j\) beats it; \(c\) = box centre, \(m_i\) = box size, rounded up to a power of 2: $$s_j - s_i &gt; \frac{\lVert c_j - c_i \rVert^2}{(0.4\, m_i)^2}$$</li>
+    <li>looped counter: same rule, but only a <em>kept</em> \(j\) can drop \(i\); its cutoff: $$s_i &gt; \max\big(-2.5,\; 0.8 \max_j s_j - 0.9\big)$$</li></ul></div>
+</div>
+<figure class="wide">
+  <img src="figures/fig1_shrinking.png" alt="Four blue shapes shrink to points over 47 loops while the count rises from 0 to 4" loading="lazy">
+  <figcaption><b>Figure 1. Counting by shrinking.</b> Internal state of the looped network. Every object shrinks to one pixel, is counted, and vanishes. <a class="pdf" href="figures/fig1_shrinking.pdf">PDF</a></figcaption>
+</figure>
+<div class="wrap">
+</div>
+<figure class="wide">
+  <img src="figures/fig2_pipeline.png" alt="Two photos with encoder scores and the boxes kept by the counter: five birds counted correctly, four of six laptops counted" loading="lazy">
+  <figcaption><b>Figure 2. The encoder sees, hand-written weights count.</b> Photo, match score for the asked word, and the boxes the counter keeps. Top: correct. Bottom: two laptops missed. Examples chosen for illustration. Photos: COCO, CC BY-SA 2.0, by <mark>[photographer 1]</mark> (birds) and <mark>[photographer 2]</mark> (laptops); resized and annotated. <a class="pdf" href="figures/fig2_pipeline.pdf">PDF</a></figcaption>
+</figure>
+<div class="wrap">
+
+  <h2 id="results">4. Results</h2>
+  <div class="todo"><ul><li>setup: synthetic squares, COCO <a href="#ref-coco">[11]</a>, six VLMs <a href="#ref-qwen">[12]</a>, <a href="#ref-internvl">[13]</a> without fine-tuning, macro-F1</li><li>no encoder: perfect on synthetic, fails on photos</li><li>with encoder: ahead of all six VLMs on synthetic, close to them on COCO</li><li>standard NMS does as well as the hand-written counter, or slightly better</li><li>errors on photos come mostly from the encoder; the score cutoff matters most</li>
+    <li>macro-F1 over the true counts \(C\) of a test set (COCO: 1–9, synthetic: 0–9): $$F_1^{(n)} = \frac{2\,TP_n}{2\,TP_n + FP_n + FN_n}, \qquad \text{macro-}F_1 = \frac{1}{|C|} \sum_{n \in C} F_1^{(n)}$$</li></ul></div>
+</div>
+<figure class="wide">
+  <img src="figures/fig3_results.png" alt="Macro-F1 of six VLMs and the hand-written networks on COCO and on synthetic squares" loading="lazy">
+  <figcaption><b>Figure 3. Real photos and synthetic images need different things.</b> Macro-F1 on COCO photos and synthetic squares, with 95% intervals. The two counters differ in (b) because of their settings, not the loop: with equal settings they give the same answer on all 4,000 images. <a class="pdf" href="figures/fig3_results.pdf">PDF</a></figcaption>
+</figure>
+<div class="wrap">
+</div>
+<figure class="wide">
+  <img src="figures/fig4_errors_ablation.png" alt="F1 by true count on COCO, and an ablation of the counter" loading="lazy">
+  <figcaption><b>Figure 4. On photos, the encoder limits the count.</b> (a) F1 by true count; the looped counter (diamonds) barely differs. With COCO's true boxes (orange, train photos) the same counter does far better. (b) Removing one condition of the counting rule. <a class="pdf" href="figures/fig4_errors_ablation.pdf">PDF</a></figcaption>
+</figure>
+<div class="wrap">
+  <p>Adding a loop to the counter changed almost nothing (5 of 2,776 answers on COCO): duplicate removal is not the bottleneck,
+    the encoder is.</p>
+</div>
+<figure class="wide">
+  <img src="figures/fig5_synthetic.png" alt="Macro-F1 with and without distractors and F1 by true count" loading="lazy">
+  <figcaption><b>Figure 5. Level at high counts, but poor at answering 0.</b> (a) Effect of squares in other colours. (b) F1 by true count with such squares present. The looped counter (diamonds) differs because of its settings, not the loop. When the true count is 0, the counters usually count squares of the other colours instead. <a class="pdf" href="figures/fig5_synthetic.pdf">PDF</a></figcaption>
+</figure>
+<div class="wrap">
+
+  <h2 id="limits">5. Limitations and next steps</h2>
+  <div class="todo"><ul><li>cannot answer 0 when similar objects are present</li><li>weak on harder synthetic scenes (many colours, shapes, sizes)</li><li>the encoder is trained; possible overlap of its training photos with COCO <em>(check first)</em></li><li>tuning the weights further for COCO did not help</li><li>next: second or larger encoder, a trained counter as baseline</li>
+    <li>why it rarely answers 0: the best patch always passes the relative cutoff, so: $$\max_j s_j &gt; -4 \;\Rightarrow\; N \ge 1$$</li></ul></div>
+
+  <h2 id="ack">Acknowledgements</h2>
+  <p>This post builds on two works. The idea of writing a network's weights directly comes from
+    <a href="https://rikiyat.github.io/blog/weight-space-programming/">Weight-Space Programming</a> by Rikiya Takehi, Jayden Teoh,
+    Alex Zhang and Omar Khattab (MIT CSAIL) <a href="#ref-takehi">[1]</a>. The looped block is inspired by
+    <a href="https://mbzuai-oryx.github.io/LoopedWSP/">Looped Weight-Space Programming</a> by Abdelrahman Elsayed, Ahmed Heakl,
+    Abdelrahman Shaker, Fahad Khan and Salman Khan (MBZUAI) <a href="#ref-elsayed">[2]</a>. I thank the authors of both for sharing their work
+    openly. The code and the weight formulas were written with the help of Claude Code.</p>
+
+  <h2 id="cite">Citation</h2>
+  <p>If you find this useful, please cite it as:</p>
+  <div class="cite"><div class="cite-body">
+    <button id="copy" type="button">Copy</button>
+    <pre id="cite-text">@misc{elshangiti2026handwritten,
+  title        = {{Counting with Vision Transformers Whose Weights Are Written by Hand}},
+  author       = {Ahmed Oumar El-Shangiti},
+  year         = {2026},
+  month        = dec,
+  howpublished = {\url{https://ahmedoumar.github.io/blog/handwritten-vit-counting/}},
+  note         = {Blog post}
+}</pre>
+  </div></div>
+  <p class="downloads">Download: <a href="citation.bib" download>BibTeX (.bib)</a><a href="references.bib" download>References cited (.bib)</a></p>
+
+  <h2 id="refs">References</h2>
+  <ol class="refs">
+    <li id="ref-takehi">Rikiya Takehi, Jayden Teoh, Alex Zhang, and Omar Khattab. “Sparks of Weight-Space Programming: LLMs can natively read &amp; write neural network weights.” Blog post, November 2026. <a href="https://rikiyat.github.io/blog/weight-space-programming/">rikiyat.github.io/blog/weight-space-programming</a></li>
+    <li id="ref-elsayed">Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, and Salman Khan. “Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning.” arXiv:2612.41432, 2026. <a href="https://arxiv.org/abs/2612.41432">arxiv.org/abs/2612.41432</a></li>
+    <li id="ref-weiss">Gail Weiss, Yoav Goldberg, and Eran Yahav. “Thinking Like Transformers.” arXiv:2106.06981, 2021. <a href="https://arxiv.org/abs/2106.06981">arxiv.org/abs/2106.06981</a></li>
+    <li id="ref-lindner">David Lindner et al. “Tracr: Compiled Transformers as a Laboratory for Interpretability.” arXiv:2301.05062, 2023. <a href="https://arxiv.org/abs/2301.05062">arxiv.org/abs/2301.05062</a></li>
+    <li id="ref-giannou">Angeliki Giannou et al. “Looped Transformers as Programmable Computers.” arXiv:2301.13196, 2023. <a href="https://arxiv.org/abs/2301.13196">arxiv.org/abs/2301.13196</a></li>
+    <li id="ref-blind">Pooyan Rahmanzadehgervi, Logan Bolton, Mohammad Reza Taesiri, and Anh Totti Nguyen. “Vision language models are blind: Failing to translate detailed visual features into words.” arXiv:2407.06581, 2024. <a href="https://arxiv.org/abs/2407.06581">arxiv.org/abs/2407.06581</a></li>
+    <li id="ref-count">Ahmed Oumar El-Shangiti, Abzal Nurgazy, Hilal AlQuabeh, Nikolai Rozanov, and Kentaro Inui. “The Count Is There, but Misaligned: Understanding and Correcting Counting Failures in VLMs.” arXiv:2607.09544, 2026. <a href="https://arxiv.org/abs/2607.09544">arxiv.org/abs/2607.09544</a></li>
+    <li id="ref-paiss">Roni Paiss et al. “Teaching CLIP to Count to Ten.” arXiv:2302.12066, 2023. <a href="https://arxiv.org/abs/2302.12066">arxiv.org/abs/2302.12066</a></li>
+    <li id="ref-levialdi">Stefano Levialdi. “On shrinking binary picture patterns.” <em>Communications of the ACM</em> 15(1):7–10, 1972. <a href="https://doi.org/10.1145/361237.361240">doi.org/10.1145/361237.361240</a></li>
+    <li id="ref-minderer">Matthias Minderer, Alexey Gritsenko, and Neil Houlsby. “Scaling Open-Vocabulary Object Detection.” arXiv:2306.09683, 2023. <a href="https://arxiv.org/abs/2306.09683">arxiv.org/abs/2306.09683</a></li>
+    <li id="ref-coco">Tsung-Yi Lin et al. “Microsoft COCO: Common Objects in Context.” arXiv:1405.0312, 2014. <a href="https://arxiv.org/abs/1405.0312">arxiv.org/abs/1405.0312</a></li>
+    <li id="ref-qwen">Shuai Bai et al. “Qwen3-VL Technical Report.” arXiv:2511.21631, 2025. <a href="https://arxiv.org/abs/2511.21631">arxiv.org/abs/2511.21631</a></li>
+    <li id="ref-internvl">Weiyun Wang et al. “InternVL3.5: Advancing Open-Source Multimodal Models in Versatility, Reasoning, and Efficiency.” arXiv:2508.18265, 2025. <a href="https://arxiv.org/abs/2508.18265">arxiv.org/abs/2508.18265</a></li>
+  </ol>
+</div>
+</main>
+<footer><div class="wrap">© 2026 Ahmed Oumar El-Shangiti · Text and figures under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, except Figure 2 (<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>).</div></footer>
+<script>
+(function () {
+  var copy = document.getElementById("copy"), text = document.getElementById("cite-text");
+  copy.addEventListener("click", function () {
+    var r = document.createRange(), s = window.getSelection();
+    r.selectNodeContents(text); s.removeAllRanges(); s.addRange(r);
+    if (navigator.clipboard) navigator.clipboard.writeText(text.textContent).catch(function () {}); else document.execCommand("copy");
+    copy.textContent = "Copied"; setTimeout(function () { copy.textContent = "Copy"; }, 1400);
+  });
+  var root = document.documentElement;
+  try { var t = localStorage.getItem("theme"); if (t) root.setAttribute("data-theme", t); } catch (e) {}
+  document.getElementById("theme").addEventListener("click", function () {
+    var a = root.getAttribute("data-theme"), dark = a ? a === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+    root.setAttribute("data-theme", dark ? "light" : "dark");
+    try { localStorage.setItem("theme", dark ? "light" : "dark"); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,344 @@
+{
+ "COCO": {
+  "looped": {
+   "n": 2776,
+   "macro_f1": 0.3496272258569329,
+   "ci": [
+    0.31917520526661625,
+    0.38166409400275425
+   ],
+   "accuracy": 0.739193083573487,
+   "mae": 0.5057636887608069
+  },
+  "one_pass": {
+   "n": 2776,
+   "macro_f1": 0.35211072141584215,
+   "ci": [
+    0.32109552940357405,
+    0.3839203161334952
+   ],
+   "accuracy": 0.7395533141210374,
+   "mae": 0.5039625360230547
+  },
+  "looped minus one_pass": {
+   "points": -0.0024834955589092544,
+   "ci": [
+    -0.007777059632920363,
+    0.00040943780454950906
+   ],
+   "answers_changed": 5,
+   "fixed": 0,
+   "broken": 1
+  }
+ },
+ "synthetic v2": {
+  "looped": {
+   "n": 4000,
+   "macro_f1": 0.8092261599257677,
+   "ci": [
+    0.7924248609430169,
+    0.8233340244438843
+   ],
+   "accuracy": 0.76225,
+   "mae": 1.72625
+  },
+  "one_pass": {
+   "n": 4000,
+   "macro_f1": 0.8092261599257677,
+   "ci": [
+    0.7924248609430169,
+    0.8233340244438843
+   ],
+   "accuracy": 0.76225,
+   "mae": 1.72625
+  },
+  "looped_old_settings": {
+   "n": 4000,
+   "macro_f1": 0.8602012161498852,
+   "ci": [
+    0.8487951234156103,
+    0.8700745940835163
+   ],
+   "accuracy": 0.849,
+   "mae": 1.242
+  },
+  "one_pass_old_settings": {
+   "n": 4000,
+   "macro_f1": 0.8602012161498852,
+   "ci": [
+    0.8487951234156103,
+    0.8700745940835163
+   ],
+   "accuracy": 0.849,
+   "mae": 1.242
+  },
+  "looped minus one_pass": {
+   "points": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "answers_changed": 0,
+   "fixed": 0,
+   "broken": 0
+  },
+  "looped_old_settings minus one_pass_old_settings": {
+   "points": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "answers_changed": 0,
+   "fixed": 0,
+   "broken": 0
+  }
+ },
+ "synthetic d0": {
+  "looped": {
+   "n": 1000,
+   "macro_f1": 0.9969997749793731,
+   "ci": [
+    0.993053897137714,
+    1.0
+   ],
+   "accuracy": 0.997,
+   "mae": 0.003
+  },
+  "one_pass": {
+   "n": 1000,
+   "macro_f1": 0.9969997749793731,
+   "ci": [
+    0.993053897137714,
+    1.0
+   ],
+   "accuracy": 0.997,
+   "mae": 0.003
+  },
+  "looped_old_settings": {
+   "n": 1000,
+   "macro_f1": 0.9880039544873552,
+   "ci": [
+    0.9808660622029588,
+    0.9945564760446054
+   ],
+   "accuracy": 0.988,
+   "mae": 0.014
+  },
+  "one_pass_old_settings": {
+   "n": 1000,
+   "macro_f1": 0.9880039544873552,
+   "ci": [
+    0.9808660622029588,
+    0.9945564760446054
+   ],
+   "accuracy": 0.988,
+   "mae": 0.014
+  },
+  "looped minus one_pass": {
+   "points": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "answers_changed": 0,
+   "fixed": 0,
+   "broken": 0
+  },
+  "looped_old_settings minus one_pass_old_settings": {
+   "points": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "answers_changed": 0,
+   "fixed": 0,
+   "broken": 0
+  }
+ },
+ "synthetic d1": {
+  "looped": {
+   "n": 1000,
+   "macro_f1": 0.7483918952037948,
+   "ci": [
+    0.7213048715816288,
+    0.7707786647556063
+   ],
+   "accuracy": 0.701,
+   "mae": 2.143
+  },
+  "one_pass": {
+   "n": 1000,
+   "macro_f1": 0.7483918952037948,
+   "ci": [
+    0.7213048715816288,
+    0.7707786647556063
+   ],
+   "accuracy": 0.701,
+   "mae": 2.143
+  },
+  "looped_old_settings": {
+   "n": 1000,
+   "macro_f1": 0.8009045699562314,
+   "ci": [
+    0.7825978302047588,
+    0.8173329614717322
+   ],
+   "accuracy": 0.804,
+   "mae": 1.596
+  },
+  "one_pass_old_settings": {
+   "n": 1000,
+   "macro_f1": 0.8009045699562314,
+   "ci": [
+    0.7825978302047588,
+    0.8173329614717322
+   ],
+   "accuracy": 0.804,
+   "mae": 1.596
+  },
+  "looped minus one_pass": {
+   "points": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "answers_changed": 0,
+   "fixed": 0,
+   "broken": 0
+  },
+  "looped_old_settings minus one_pass_old_settings": {
+   "points": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "answers_changed": 0,
+   "fixed": 0,
+   "broken": 0
+  }
+ },
+ "synthetic d2": {
+  "looped": {
+   "n": 1000,
+   "macro_f1": 0.6530108978032451,
+   "ci": [
+    0.6245095897649492,
+    0.6784047005676308
+   ],
+   "accuracy": 0.608,
+   "mae": 2.39
+  },
+  "one_pass": {
+   "n": 1000,
+   "macro_f1": 0.6530108978032451,
+   "ci": [
+    0.6245095897649492,
+    0.6784047005676308
+   ],
+   "accuracy": 0.608,
+   "mae": 2.39
+  },
+  "looped_old_settings": {
+   "n": 1000,
+   "macro_f1": 0.7626875928420813,
+   "ci": [
+    0.7419989702471849,
+    0.780337662618083
+   ],
+   "accuracy": 0.775,
+   "mae": 1.391
+  },
+  "one_pass_old_settings": {
+   "n": 1000,
+   "macro_f1": 0.7626875928420813,
+   "ci": [
+    0.7419989702471849,
+    0.780337662618083
+   ],
+   "accuracy": 0.775,
+   "mae": 1.391
+  },
+  "looped minus one_pass": {
+   "points": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "answers_changed": 0,
+   "fixed": 0,
+   "broken": 0
+  },
+  "looped_old_settings minus one_pass_old_settings": {
+   "points": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "answers_changed": 0,
+   "fixed": 0,
+   "broken": 0
+  }
+ },
+ "synthetic fixed_total": {
+  "looped": {
+   "n": 1000,
+   "macro_f1": 0.7985595409527271,
+   "ci": [
+    0.7748389190585525,
+    0.8191267569452293
+   ],
+   "accuracy": 0.743,
+   "mae": 2.369
+  },
+  "one_pass": {
+   "n": 1000,
+   "macro_f1": 0.7985595409527271,
+   "ci": [
+    0.7748389190585525,
+    0.8191267569452293
+   ],
+   "accuracy": 0.743,
+   "mae": 2.369
+  },
+  "looped_old_settings": {
+   "n": 1000,
+   "macro_f1": 0.8302767805842045,
+   "ci": [
+    0.8147966692317069,
+    0.8451804628413075
+   ],
+   "accuracy": 0.829,
+   "mae": 1.967
+  },
+  "one_pass_old_settings": {
+   "n": 1000,
+   "macro_f1": 0.8302767805842045,
+   "ci": [
+    0.8147966692317069,
+    0.8451804628413075
+   ],
+   "accuracy": 0.829,
+   "mae": 1.967
+  },
+  "looped minus one_pass": {
+   "points": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "answers_changed": 0,
+   "fixed": 0,
+   "broken": 0
+  },
+  "looped_old_settings minus one_pass_old_settings": {
+   "points": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "answers_changed": 0,
+   "fixed": 0,
+   "broken": 0
+  }
+ }
+}

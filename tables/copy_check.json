@@ -1,0 +1,14 @@
+{
+ "clean": {
+  "accuracy": 0.238,
+  "cached_accuracy": 0.248,
+  "identical_responses": 464,
+  "n": 500
+ },
+ "load": {
+  "accuracy": 0.228,
+  "cached_accuracy": 0.238,
+  "identical_responses": 449,
+  "n": 500
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "greedy NMS": {
+  "settings": [
+   0.5,
+   0,
+   -4,
+   0.5
+  ],
+  "tuning_photos": {
+   "balanced": 0.6822673082351685,
+   "accuracy": 0.7574999928474426,
+   "accuracy_true_2_to_9": 0.4754420518875122,
+   "mae": 0.414374977350235
+  },
+  "check_photos": {
+   "balanced": 0.710473895072937,
+   "accuracy": 0.7924999594688416,
+   "accuracy_true_2_to_9": 0.5128205418586731,
+   "mae": 0.3125
+  }
+ },
+ "attention rule": {
+  "settings": [
+   0.4,
+   0,
+   -4,
+   0.75
+  ],
+  "tuning_photos": {
+   "balanced": 0.6777536869049072,
+   "accuracy": 0.7406249642372131,
+   "accuracy_true_2_to_9": 0.5049116015434265,
+   "mae": 0.5212500095367432
+  },
+  "check_photos": {
+   "balanced": 0.7144604921340942,
+   "accuracy": 0.7874999642372131,
+   "accuracy_true_2_to_9": 0.5384615659713745,
+   "mae": 0.39499998092651367
+  }
+ },
+ "always 1, tuning photos": {
+  "balanced": 0.5,
+  "accuracy": 0.6818749904632568,
+  "accuracy_true_2_to_9": 0.0,
+  "mae": 0.7299999594688416
+ }
+}

@@ -1,0 +1,1001 @@
+id,true_answer,predicted_answer,correct,abs_error,model_response,parse_status,parse_rule,parser_version,first_token_id
+001867.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002220.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+002400.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+001869.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+001921.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001604.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002377.png,7,6,0,1,There are 6 black squares in this image.,valid,sole_integer,count-v2,3862
+002208.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+002201.png,6,7,0,1,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002511.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+001994.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002380.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+001779.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002498.png,9,10,0,1,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002406.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+001968.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002174.png,5,6,0,1,There are 6 red squares in this image.,valid,sole_integer,count-v2,3862
+001986.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001713.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002538.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002379.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+002375.png,7,5,0,2,5,valid,exact_bare,count-v2,20
+002050.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002204.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+001598.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001797.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002301.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+001846.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+002516.png,9,10,0,1,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002336.png,7,7,1,0,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+001688.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002450.png,8,8,1,0,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002378.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+001586.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002207.png,6,10,0,4,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002488.png,9,6,0,3,6,valid,exact_bare,count-v2,21
+002278.png,6,5,0,1,5,valid,exact_bare,count-v2,20
+002270.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+001999.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001949.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002442.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+001635.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001875.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+001888.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002351.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+001925.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001929.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002061.png,4,5,0,1,5,valid,exact_bare,count-v2,20
+002437.png,8,10,0,2,10,valid,exact_bare,count-v2,16
+002166.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+001916.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002415.png,8,10,0,2,10,valid,exact_bare,count-v2,16
+002059.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001963.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+001918.png,3,2,0,1,2,valid,exact_bare,count-v2,17
+002264.png,6,5,0,1,5,valid,exact_bare,count-v2,20
+002466.png,8,8,1,0,8,valid,exact_bare,count-v2,23
+001873.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002105.png,5,6,0,1,There are 6 red squares in this image.,valid,sole_integer,count-v2,3862
+001926.png,3,5,0,2,5,valid,exact_bare,count-v2,20
+002529.png,9,10,0,1,There are 10 blue squares in this image.,valid,sole_integer,count-v2,3862
+002084.png,5,6,0,1,There are 6 red squares in this image.,valid,sole_integer,count-v2,3862
+001644.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002414.png,8,8,1,0,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+001721.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002423.png,8,7,0,1,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002306.png,7,8,0,1,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002387.png,8,8,1,0,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002140.png,5,4,0,1,4,valid,exact_bare,count-v2,19
+002198.png,6,7,0,1,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002469.png,8,10,0,2,10,valid,exact_bare,count-v2,16
+001601.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002266.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+001857.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002418.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+002139.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+001801.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002319.png,7,8,0,1,8,valid,exact_bare,count-v2,23
+001804.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+001708.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001720.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001719.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002043.png,4,5,0,1,There are 5 blue squares in this image.,valid,sole_integer,count-v2,3862
+002395.png,8,8,1,0,There are 8 black squares in this image.,valid,sole_integer,count-v2,3862
+001826.png,2,1,0,1,1,valid,exact_bare,count-v2,16
+002551.png,9,8,0,1,8,valid,exact_bare,count-v2,23
+001850.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+002072.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002066.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001806.png,2,1,0,1,1,valid,exact_bare,count-v2,16
+002287.png,7,6,0,1,There are 6 black squares in this image.,valid,sole_integer,count-v2,3862
+001682.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002002.png,4,3,0,1,3,valid,exact_bare,count-v2,18
+002217.png,6,10,0,4,10,valid,exact_bare,count-v2,16
+002154.png,5,5,1,0,5,valid,exact_bare,count-v2,20
+001935.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002009.png,4,6,0,2,There are 6 red squares in this image.,valid,sole_integer,count-v2,3862
+002279.png,6,7,0,1,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+001584.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002354.png,7,7,1,0,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002125.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+001792.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002262.png,6,5,0,1,There are 5 blue squares in this image.,valid,sole_integer,count-v2,3862
+001815.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+002558.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002574.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+001593.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001800.png,2,4,0,2,4,valid,exact_bare,count-v2,19
+001671.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002003.png,4,4,1,0,There are 4 red squares in this image.,valid,sole_integer,count-v2,3862
+002401.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+001636.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001733.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001587.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001941.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002160.png,5,5,1,0,5,valid,exact_bare,count-v2,20
+002353.png,7,7,1,0,There are 7 black squares in this image.,valid,sole_integer,count-v2,3862
+001667.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002563.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+001784.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+001673.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002389.png,8,7,0,1,There are 7 black squares in this image.,valid,sole_integer,count-v2,3862
+002082.png,5,5,1,0,5,valid,exact_bare,count-v2,20
+001870.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002470.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+002260.png,6,5,0,1,5,valid,exact_bare,count-v2,20
+001747.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002383.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+002458.png,8,7,0,1,7,valid,exact_bare,count-v2,22
+002040.png,4,6,0,2,6,valid,exact_bare,count-v2,21
+001630.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001897.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002296.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+001591.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001722.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002144.png,5,5,1,0,5,valid,exact_bare,count-v2,20
+002026.png,4,3,0,1,3,valid,exact_bare,count-v2,18
+002291.png,7,8,0,1,8,valid,exact_bare,count-v2,23
+002327.png,7,8,0,1,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+001960.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002149.png,5,5,1,0,There are 5 black squares in this image.,valid,sole_integer,count-v2,3862
+002422.png,8,10,0,2,10,valid,exact_bare,count-v2,16
+002570.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002205.png,6,10,0,4,10,valid,exact_bare,count-v2,16
+001809.png,2,1,0,1,1,valid,exact_bare,count-v2,16
+002512.png,9,6,0,3,6,valid,exact_bare,count-v2,21
+001774.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002443.png,8,10,0,2,10,valid,exact_bare,count-v2,16
+002193.png,6,10,0,4,10,valid,exact_bare,count-v2,16
+002179.png,5,4,0,1,4,valid,exact_bare,count-v2,19
+002181.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+001768.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002432.png,8,8,1,0,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002534.png,9,8,0,1,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002361.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+001928.png,3,6,0,3,6,valid,exact_bare,count-v2,21
+001734.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002141.png,5,6,0,1,There are 6 red squares in this image.,valid,sole_integer,count-v2,3862
+002233.png,6,7,0,1,There are 7 black squares in this image.,valid,sole_integer,count-v2,3862
+001773.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001814.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+001799.png,2,1,0,1,1,valid,exact_bare,count-v2,16
+002210.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+001970.png,3,3,1,0,There are 3 red squares in this image.,valid,sole_integer,count-v2,3862
+001700.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002153.png,5,10,0,5,10,valid,exact_bare,count-v2,16
+002042.png,4,5,0,1,5,valid,exact_bare,count-v2,20
+002562.png,9,7,0,2,7,valid,exact_bare,count-v2,22
+002185.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+002374.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+001684.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001924.png,3,2,0,1,2,valid,exact_bare,count-v2,17
+002456.png,8,8,1,0,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002569.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002329.png,7,5,0,2,5,valid,exact_bare,count-v2,20
+001765.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002041.png,4,6,0,2,6,valid,exact_bare,count-v2,21
+001833.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002496.png,9,6,0,3,6,valid,exact_bare,count-v2,21
+002094.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+002022.png,4,5,0,1,5,valid,exact_bare,count-v2,20
+002413.png,8,10,0,2,10,valid,exact_bare,count-v2,16
+001639.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002222.png,6,6,1,0,There are 6 red squares in this image.,valid,sole_integer,count-v2,3862
+002334.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002064.png,4,5,0,1,5,valid,exact_bare,count-v2,20
+001777.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002465.png,8,8,1,0,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002199.png,6,10,0,4,10,valid,exact_bare,count-v2,16
+001943.png,3,5,0,2,5,valid,exact_bare,count-v2,20
+002299.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+001842.png,2,1,0,1,1,valid,exact_bare,count-v2,16
+002347.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+002451.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+001780.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002127.png,5,10,0,5,10,valid,exact_bare,count-v2,16
+002159.png,5,7,0,2,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002337.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+002384.png,8,8,1,0,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+001669.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001654.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002152.png,5,4,0,1,4,valid,exact_bare,count-v2,19
+001775.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002037.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002524.png,9,6,0,3,6,valid,exact_bare,count-v2,21
+001759.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001934.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002490.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002449.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+001664.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001580.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001693.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002503.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+001937.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002472.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+002459.png,8,10,0,2,10,valid,exact_bare,count-v2,16
+002085.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+001662.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002492.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+001760.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002187.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+001758.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001840.png,2,1,0,1,1,valid,exact_bare,count-v2,16
+001950.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001890.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001848.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002095.png,5,4,0,1,4,valid,exact_bare,count-v2,19
+001868.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+001838.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+002527.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+001886.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002257.png,6,6,1,0,There are 6 black squares in this image.,valid,sole_integer,count-v2,3862
+002295.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+002311.png,7,4,0,3,4,valid,exact_bare,count-v2,19
+002445.png,8,10,0,2,10,valid,exact_bare,count-v2,16
+002482.png,9,6,0,3,6,valid,exact_bare,count-v2,21
+001626.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002297.png,7,10,0,3,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002114.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+001695.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001624.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001896.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002507.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002271.png,6,7,0,1,7,valid,exact_bare,count-v2,22
+001712.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002480.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002015.png,4,4,1,0,There are 4 red squares in this image.,valid,sole_integer,count-v2,3862
+002056.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002051.png,4,5,0,1,There are 5 red squares in this image.,valid,sole_integer,count-v2,3862
+001685.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002245.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+001653.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001783.png,2,1,0,1,1,valid,exact_bare,count-v2,16
+002409.png,8,10,0,2,10,valid,exact_bare,count-v2,16
+001763.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002225.png,6,10,0,4,10,valid,exact_bare,count-v2,16
+001690.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002399.png,8,8,1,0,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002090.png,5,4,0,1,4,valid,exact_bare,count-v2,19
+001617.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002477.png,8,10,0,2,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002283.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+002352.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002036.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001692.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002355.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+001581.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002252.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+001992.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001803.png,2,4,0,2,4,valid,exact_bare,count-v2,19
+002391.png,8,10,0,2,10,valid,exact_bare,count-v2,16
+002256.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+001913.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002236.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+001932.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+001938.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001879.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+001898.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+001952.png,3,6,0,3,There are 6 red squares in this image.,valid,sole_integer,count-v2,3862
+001642.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001647.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002137.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+002455.png,8,7,0,1,7,valid,exact_bare,count-v2,22
+001600.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001755.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001679.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001658.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002454.png,8,5,0,3,5,valid,exact_bare,count-v2,20
+002028.png,4,5,0,1,5,valid,exact_bare,count-v2,20
+001610.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002057.png,4,6,0,2,6,valid,exact_bare,count-v2,21
+001649.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002546.png,9,10,0,1,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002170.png,5,5,1,0,5,valid,exact_bare,count-v2,20
+002411.png,8,10,0,2,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+001588.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002357.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002162.png,5,5,1,0,5,valid,exact_bare,count-v2,20
+001882.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002168.png,5,6,0,1,There are 6 red squares in this image.,valid,sole_integer,count-v2,3862
+001612.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001761.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002532.png,9,6,0,3,6,valid,exact_bare,count-v2,21
+002340.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002035.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002462.png,8,10,0,2,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002073.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002539.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002280.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+002211.png,6,10,0,4,10,valid,exact_bare,count-v2,16
+001590.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001728.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001956.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+001917.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001900.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+001633.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001951.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002304.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002471.png,8,8,1,0,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002192.png,6,8,0,2,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002164.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+001723.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001899.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001625.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001754.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002060.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002032.png,4,3,0,1,3,valid,exact_bare,count-v2,18
+002486.png,9,9,1,0,There are 9 red squares in this image.,valid,sole_integer,count-v2,3862
+002325.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+001974.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002495.png,9,10,0,1,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002515.png,9,7,0,2,There are 7 black squares in this image.,valid,sole_integer,count-v2,3862
+002195.png,6,7,0,1,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+001781.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+001793.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+001689.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002510.png,9,8,0,1,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002018.png,4,5,0,1,5,valid,exact_bare,count-v2,20
+001954.png,3,2,0,1,2,valid,exact_bare,count-v2,17
+001884.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002508.png,9,7,0,2,7,valid,exact_bare,count-v2,22
+002404.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+002344.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002372.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+001674.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001939.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002263.png,6,5,0,1,5,valid,exact_bare,count-v2,20
+002077.png,4,6,0,2,6,valid,exact_bare,count-v2,21
+002136.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+002350.png,7,5,0,2,5,valid,exact_bare,count-v2,20
+002115.png,5,5,1,0,There are 5 blue squares in this image.,valid,sole_integer,count-v2,3862
+002116.png,5,4,0,1,4,valid,exact_bare,count-v2,19
+002242.png,6,5,0,1,5,valid,exact_bare,count-v2,20
+001969.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002320.png,7,5,0,2,5,valid,exact_bare,count-v2,20
+001704.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001680.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002572.png,9,6,0,3,6,valid,exact_bare,count-v2,21
+001638.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001808.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002176.png,5,4,0,1,4,valid,exact_bare,count-v2,19
+002025.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001862.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+001595.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002151.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+002272.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+002452.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+001729.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001909.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001966.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002130.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+002550.png,9,6,0,3,6,valid,exact_bare,count-v2,21
+002169.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+002119.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+002338.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002412.png,8,8,1,0,8,valid,exact_bare,count-v2,23
+002044.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002528.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+001602.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002420.png,8,7,0,1,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002504.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002004.png,4,5,0,1,5,valid,exact_bare,count-v2,20
+001816.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002424.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+002055.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001891.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001596.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002502.png,9,8,0,1,8,valid,exact_bare,count-v2,23
+001640.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001696.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001998.png,4,5,0,1,5,valid,exact_bare,count-v2,20
+001847.png,2,1,0,1,1,valid,exact_bare,count-v2,16
+001769.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002227.png,6,7,0,1,There are 7 black squares in this image.,valid,sole_integer,count-v2,3862
+001740.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002493.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+001766.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001641.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001874.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+001991.png,4,5,0,1,There are 5 red squares in this image.,valid,sole_integer,count-v2,3862
+002478.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+001915.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002096.png,5,5,1,0,5,valid,exact_bare,count-v2,20
+002128.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+002356.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002045.png,4,6,0,2,There are 6 red squares in this image.,valid,sole_integer,count-v2,3862
+001861.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+002088.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+001810.png,2,1,0,1,1,valid,exact_bare,count-v2,16
+002386.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+002360.png,7,7,1,0,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002102.png,5,4,0,1,4,valid,exact_bare,count-v2,19
+001794.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+001976.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002251.png,6,5,0,1,5,valid,exact_bare,count-v2,20
+002518.png,9,6,0,3,6,valid,exact_bare,count-v2,21
+001811.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+002431.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+002407.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+002093.png,5,5,1,0,There are 5 red squares in this image.,valid,sole_integer,count-v2,3862
+002092.png,5,4,0,1,4,valid,exact_bare,count-v2,19
+001923.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002259.png,6,10,0,4,10,valid,exact_bare,count-v2,16
+001907.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002475.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+002514.png,9,8,0,1,8,valid,exact_bare,count-v2,23
+002364.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002229.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+002331.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+001659.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002543.png,9,10,0,1,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002010.png,4,3,0,1,3,valid,exact_bare,count-v2,18
+002148.png,5,5,1,0,5,valid,exact_bare,count-v2,20
+002370.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002267.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+001716.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002416.png,8,7,0,1,7,valid,exact_bare,count-v2,22
+002505.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+001981.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001971.png,3,4,0,1,There are 4 blue squares in this image.,valid,sole_integer,count-v2,3862
+001629.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001606.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002417.png,8,10,0,2,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002439.png,8,8,1,0,There are 8 blue squares in this image.,valid,sole_integer,count-v2,3862
+002123.png,5,7,0,2,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+001676.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002239.png,6,4,0,2,4,valid,exact_bare,count-v2,19
+001672.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001843.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002223.png,6,10,0,4,10,valid,exact_bare,count-v2,16
+002567.png,9,10,0,1,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+001990.png,4,3,0,1,3,valid,exact_bare,count-v2,18
+001623.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002314.png,7,5,0,2,5,valid,exact_bare,count-v2,20
+002564.png,9,10,0,1,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002339.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+001958.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001895.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002394.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+002209.png,6,5,0,1,5,valid,exact_bare,count-v2,20
+001849.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002145.png,5,10,0,5,10,valid,exact_bare,count-v2,16
+001973.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002342.png,7,8,0,1,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002173.png,5,5,1,0,There are 5 black squares in this image.,valid,sole_integer,count-v2,3862
+001650.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002545.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+001813.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002104.png,5,4,0,1,4,valid,exact_bare,count-v2,19
+001778.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001894.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+001791.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002494.png,9,6,0,3,6,valid,exact_bare,count-v2,21
+001841.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+001878.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002052.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001901.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001931.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001959.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+001883.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001893.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002302.png,7,5,0,2,5,valid,exact_bare,count-v2,20
+002244.png,6,6,1,0,There are 6 blue squares in this image.,valid,sole_integer,count-v2,3862
+002101.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+001742.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002047.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002000.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002150.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+002554.png,9,6,0,3,6,valid,exact_bare,count-v2,21
+002202.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+002343.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+002240.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+002156.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+001829.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+001827.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002048.png,4,5,0,1,There are 5 red squares in this image.,valid,sole_integer,count-v2,3862
+001710.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001715.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002068.png,4,3,0,1,3,valid,exact_bare,count-v2,18
+001592.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001820.png,2,1,0,1,1,valid,exact_bare,count-v2,16
+002547.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002522.png,9,10,0,1,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+001739.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002076.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001655.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002369.png,7,8,0,1,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002214.png,6,5,0,1,5,valid,exact_bare,count-v2,20
+002373.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+001788.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002171.png,5,7,0,2,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002234.png,6,7,0,1,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002243.png,6,6,1,0,There are 6 red squares in this image.,valid,sole_integer,count-v2,3862
+002444.png,8,10,0,2,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002491.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002021.png,4,3,0,1,There are 3 red squares in this image.,valid,sole_integer,count-v2,3862
+002421.png,8,10,0,2,10,valid,exact_bare,count-v2,16
+002579.png,9,10,0,1,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002557.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+001911.png,3,5,0,2,There are 5 blue squares in this image.,valid,sole_integer,count-v2,3862
+001930.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+001964.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002530.png,9,6,0,3,6,valid,exact_bare,count-v2,21
+001746.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002121.png,5,10,0,5,10,valid,exact_bare,count-v2,16
+002322.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+001844.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+002200.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+002332.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002447.png,8,10,0,2,10,valid,exact_bare,count-v2,16
+001717.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002049.png,4,6,0,2,6,valid,exact_bare,count-v2,21
+002273.png,6,6,1,0,There are 6 red squares in this image.,valid,sole_integer,count-v2,3862
+002215.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+002403.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+001889.png,3,2,0,1,2,valid,exact_bare,count-v2,17
+001876.png,2,1,0,1,1,valid,exact_bare,count-v2,16
+001631.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002479.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+001750.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002277.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+002106.png,5,5,1,0,There are 5 blue squares in this image.,valid,sole_integer,count-v2,3862
+001824.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+002429.png,8,10,0,2,10,valid,exact_bare,count-v2,16
+002189.png,6,7,0,1,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002556.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002112.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+001962.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002328.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002232.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+002523.png,9,15,0,6,15,valid,exact_bare,count-v2,16
+002109.png,5,10,0,5,10,valid,exact_bare,count-v2,16
+002440.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+002078.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001856.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+001616.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001618.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002186.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+001597.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001837.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002083.png,5,5,1,0,5,valid,exact_bare,count-v2,20
+002433.png,8,6,0,2,There are 6 blue squares in this image.,valid,sole_integer,count-v2,3862
+001670.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001730.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001854.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002425.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+001757.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001982.png,4,5,0,1,5,valid,exact_bare,count-v2,20
+001821.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002288.png,7,8,0,1,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002063.png,4,5,0,1,There are 5 red squares in this image.,valid,sole_integer,count-v2,3862
+001942.png,3,2,0,1,2,valid,exact_bare,count-v2,17
+001727.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001985.png,4,5,0,1,There are 5 red squares in this image.,valid,sole_integer,count-v2,3862
+001807.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+001979.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001920.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002157.png,5,8,0,3,8,valid,exact_bare,count-v2,23
+002544.png,9,6,0,3,6,valid,exact_bare,count-v2,21
+001819.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002218.png,6,5,0,1,5,valid,exact_bare,count-v2,20
+001975.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001933.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002038.png,4,3,0,1,3,valid,exact_bare,count-v2,18
+001663.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002326.png,7,7,1,0,7,valid,exact_bare,count-v2,22
+001892.png,3,3,1,0,There are 3 red squares in this image.,valid,sole_integer,count-v2,3862
+002016.png,4,6,0,2,6,valid,exact_bare,count-v2,21
+001961.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002393.png,8,10,0,2,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002282.png,7,8,0,1,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+001724.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002274.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+002197.png,6,5,0,1,There are 5 black squares in this image.,valid,sole_integer,count-v2,3862
+002062.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002346.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+001699.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001726.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002392.png,8,8,1,0,8,valid,exact_bare,count-v2,23
+002500.png,9,6,0,3,6,valid,exact_bare,count-v2,21
+002276.png,6,6,1,0,There are 6 red squares in this image.,valid,sole_integer,count-v2,3862
+002033.png,4,10,0,6,10,valid,exact_bare,count-v2,16
+002577.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002165.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+001790.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+002385.png,8,10,0,2,10,valid,exact_bare,count-v2,16
+001828.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+001919.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002476.png,8,7,0,1,7,valid,exact_bare,count-v2,22
+001707.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002190.png,6,6,1,0,There are 6 blue squares in this image.,valid,sole_integer,count-v2,3862
+001731.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002226.png,6,5,0,1,5,valid,exact_bare,count-v2,20
+002054.png,4,6,0,2,6,valid,exact_bare,count-v2,21
+002489.png,9,10,0,1,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002426.png,8,10,0,2,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002124.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+001648.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002381.png,8,7,0,1,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+001613.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002249.png,6,6,1,0,There are 6 red squares in this image.,valid,sole_integer,count-v2,3862
+002290.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+001621.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002576.png,9,10,0,1,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002461.png,8,10,0,2,10,valid,exact_bare,count-v2,16
+002388.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+001946.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+001945.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002216.png,6,5,0,1,5,valid,exact_bare,count-v2,20
+002568.png,9,8,0,1,8,valid,exact_bare,count-v2,23
+002501.png,9,10,0,1,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+001668.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002131.png,5,4,0,1,4,valid,exact_bare,count-v2,19
+002087.png,5,7,0,2,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002316.png,7,5,0,2,5,valid,exact_bare,count-v2,20
+001831.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002014.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001822.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+001995.png,4,6,0,2,6,valid,exact_bare,count-v2,21
+002555.png,9,10,0,1,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002212.png,6,5,0,1,5,valid,exact_bare,count-v2,20
+001905.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002309.png,7,8,0,1,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+001851.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+001885.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+001622.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001836.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+002001.png,4,5,0,1,There are 5 blue squares in this image.,valid,sole_integer,count-v2,3862
+002046.png,4,3,0,1,3,valid,exact_bare,count-v2,18
+002191.png,6,6,1,0,There are 6 black squares in this image.,valid,sole_integer,count-v2,3862
+002081.png,5,5,1,0,There are 5 red squares in this image.,valid,sole_integer,count-v2,3862
+002147.png,5,7,0,2,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002430.png,8,8,1,0,8,valid,exact_bare,count-v2,23
+001912.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+001877.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002133.png,5,10,0,5,10,valid,exact_bare,count-v2,16
+002571.png,9,10,0,1,There are 10 blue squares in this image.,valid,sole_integer,count-v2,3862
+002135.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+001646.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002308.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002390.png,8,8,1,0,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+001735.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002481.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002074.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002008.png,4,3,0,1,3,valid,exact_bare,count-v2,18
+002324.png,7,7,1,0,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002163.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+002435.png,8,10,0,2,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+001944.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001996.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001756.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001705.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001661.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002499.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002460.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+002540.png,9,10,0,1,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+001698.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002537.png,9,8,0,1,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002194.png,6,5,0,1,5,valid,exact_bare,count-v2,20
+001675.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002402.png,8,10,0,2,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+001795.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+001594.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002427.png,8,7,0,1,There are 7 blue squares in this image.,valid,sole_integer,count-v2,3862
+001852.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+002349.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+001782.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+001802.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+002310.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002183.png,6,6,1,0,There are 6 red squares in this image.,valid,sole_integer,count-v2,3862
+001853.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+001823.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+001665.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001987.png,4,5,0,1,5,valid,exact_bare,count-v2,20
+002221.png,6,7,0,1,There are 7 black squares in this image.,valid,sole_integer,count-v2,3862
+002397.png,8,10,0,2,10,valid,exact_bare,count-v2,16
+001798.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+002453.png,8,7,0,1,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002017.png,4,5,0,1,There are 5 black squares in this image.,valid,sole_integer,count-v2,3862
+001666.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002463.png,8,10,0,2,10,valid,exact_bare,count-v2,16
+002367.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+001607.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002497.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+001609.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002533.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002067.png,4,6,0,2,There are 6 blue squares in this image.,valid,sole_integer,count-v2,3862
+001817.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+002155.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+002366.png,7,8,0,1,8,valid,exact_bare,count-v2,23
+001908.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002235.png,6,10,0,4,10,valid,exact_bare,count-v2,16
+002362.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002473.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+001657.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002305.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+001718.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001835.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+002448.png,8,8,1,0,8,valid,exact_bare,count-v2,23
+002428.png,8,7,0,1,7,valid,exact_bare,count-v2,22
+002483.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002117.png,5,6,0,1,There are 6 red squares in this image.,valid,sole_integer,count-v2,3862
+002365.png,7,7,1,0,There are 7 black squares in this image.,valid,sole_integer,count-v2,3862
+002457.png,8,10,0,2,10,valid,exact_bare,count-v2,16
+001701.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002238.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+001860.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+001977.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001812.png,2,1,0,1,1,valid,exact_bare,count-v2,16
+002531.png,9,10,0,1,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002561.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002317.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+001694.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001845.png,2,1,0,1,1,valid,exact_bare,count-v2,16
+001903.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002552.png,9,8,0,1,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002182.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+002254.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+002484.png,9,8,0,1,8,valid,exact_bare,count-v2,23
+002300.png,7,7,1,0,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002091.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+001709.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002053.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002315.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+001947.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001651.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001830.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+001745.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002485.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002058.png,4,5,0,1,5,valid,exact_bare,count-v2,20
+002506.png,9,6,0,3,6,valid,exact_bare,count-v2,21
+002410.png,8,5,0,3,5,valid,exact_bare,count-v2,20
+002382.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+002250.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+002517.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+001627.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002348.png,7,8,0,1,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002513.png,9,10,0,1,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002069.png,4,4,1,0,There are 4 red squares in this image.,valid,sole_integer,count-v2,3862
+002113.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+001872.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002536.png,9,6,0,3,6,valid,exact_bare,count-v2,21
+001583.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001871.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+001711.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001786.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002464.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+002509.png,9,7,0,2,7,valid,exact_bare,count-v2,22
+002228.png,6,5,0,1,5,valid,exact_bare,count-v2,20
+002436.png,8,8,1,0,8,valid,exact_bare,count-v2,23
+002261.png,6,6,1,0,There are 6 red squares in this image.,valid,sole_integer,count-v2,3862
+001753.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001805.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+002284.png,7,7,1,0,7,valid,exact_bare,count-v2,22
+002188.png,6,5,0,1,5,valid,exact_bare,count-v2,20
+002441.png,8,7,0,1,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002248.png,6,5,0,1,5,valid,exact_bare,count-v2,20
+002020.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001914.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002039.png,4,5,0,1,There are 5 red squares in this image.,valid,sole_integer,count-v2,3862
+001839.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002180.png,6,6,1,0,There are 6 red squares in this image.,valid,sole_integer,count-v2,3862
+001832.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+002335.png,7,8,0,1,There are 8 black squares in this image.,valid,sole_integer,count-v2,3862
+002285.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+002559.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002132.png,5,5,1,0,5,valid,exact_bare,count-v2,20
+002120.png,5,5,1,0,5,valid,exact_bare,count-v2,20
+002566.png,9,8,0,1,8,valid,exact_bare,count-v2,23
+001910.png,3,4,0,1,There are 4 red squares in this image.,valid,sole_integer,count-v2,3862
+002231.png,6,8,0,2,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+001634.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001686.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002247.png,6,10,0,4,10,valid,exact_bare,count-v2,16
+002122.png,5,5,1,0,5,valid,exact_bare,count-v2,20
+002487.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002330.png,7,7,1,0,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002281.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+001681.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002446.png,8,7,0,1,7,valid,exact_bare,count-v2,22
+002265.png,6,10,0,4,10,valid,exact_bare,count-v2,16
+001697.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002368.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002177.png,5,8,0,3,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002030.png,4,5,0,1,5,valid,exact_bare,count-v2,20
+001789.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002065.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002575.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002549.png,9,10,0,1,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002438.png,8,8,1,0,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002129.png,5,8,0,3,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002286.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+001858.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+001706.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002526.png,9,8,0,1,8,valid,exact_bare,count-v2,23
+001615.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001762.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001936.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+001902.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002535.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002542.png,9,8,0,1,8,valid,exact_bare,count-v2,23
+001988.png,4,5,0,1,5,valid,exact_bare,count-v2,20
+001687.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002100.png,5,4,0,1,4,valid,exact_bare,count-v2,19
+001859.png,2,1,0,1,1,valid,exact_bare,count-v2,16
+001865.png,2,1,0,1,1,valid,exact_bare,count-v2,16
+001927.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002541.png,9,6,0,3,6,valid,exact_bare,count-v2,21
+001922.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+001978.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002110.png,5,4,0,1,4,valid,exact_bare,count-v2,19
+002246.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+001702.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002269.png,6,6,1,0,There are 6 black squares in this image.,valid,sole_integer,count-v2,3862
+001632.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001585.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002158.png,5,3,0,2,3,valid,exact_bare,count-v2,18
+002419.png,8,8,1,0,There are 8 black squares in this image.,valid,sole_integer,count-v2,3862
+002005.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001608.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002108.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+002230.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+002089.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+001980.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002019.png,4,4,1,0,There are 4 blue squares in this image.,valid,sole_integer,count-v2,3862
+001751.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002519.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+001834.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002318.png,7,7,1,0,7,valid,exact_bare,count-v2,22
+002107.png,5,6,0,1,There are 6 black squares in this image.,valid,sole_integer,count-v2,3862
+001683.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001678.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002219.png,6,7,0,1,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002298.png,7,7,1,0,There are 7 blue squares in this image.,valid,sole_integer,count-v2,3862
+002560.png,9,8,0,1,There are 8 black squares in this image.,valid,sole_integer,count-v2,3862
+001737.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001993.png,4,3,0,1,3,valid,exact_bare,count-v2,18
+002341.png,7,6,0,1,There are 6 black squares in this image.,valid,sole_integer,count-v2,3862
+001825.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+001656.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002011.png,4,5,0,1,5,valid,exact_bare,count-v2,20
+002268.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+002023.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002031.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002013.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001620.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002034.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001983.png,4,5,0,1,5,valid,exact_bare,count-v2,20
+001989.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002213.png,6,6,1,0,There are 6 red squares in this image.,valid,sole_integer,count-v2,3862
+001863.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002396.png,8,8,1,0,8,valid,exact_bare,count-v2,23
+001652.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001619.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001906.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001599.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001818.png,2,1,0,1,1,valid,exact_bare,count-v2,16
+002079.png,4,5,0,1,There are 5 blue squares in this image.,valid,sole_integer,count-v2,3862
+001855.png,2,1,0,1,1,valid,exact_bare,count-v2,16
+001628.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002103.png,5,10,0,5,10,valid,exact_bare,count-v2,16
+001953.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001785.png,2,1,0,1,1,valid,exact_bare,count-v2,16
+002258.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+001660.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002398.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+002134.png,5,4,0,1,4,valid,exact_bare,count-v2,19
+001677.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002253.png,6,10,0,4,10,valid,exact_bare,count-v2,16
+002275.png,6,4,0,2,4,valid,exact_bare,count-v2,19
+002405.png,8,10,0,2,10,valid,exact_bare,count-v2,16
+002126.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+002138.png,5,5,1,0,5,valid,exact_bare,count-v2,20
+002203.png,6,10,0,4,10,valid,exact_bare,count-v2,16
+002224.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+001605.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001972.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002553.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+001743.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001691.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002255.png,6,7,0,1,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+001955.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002345.png,7,10,0,3,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+001645.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002024.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001703.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002333.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002098.png,5,5,1,0,5,valid,exact_bare,count-v2,20
+001866.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+001744.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002521.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+001714.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002070.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002468.png,8,10,0,2,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+002146.png,5,4,0,1,4,valid,exact_bare,count-v2,19
+001582.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002294.png,7,7,1,0,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002172.png,5,5,1,0,5,valid,exact_bare,count-v2,20
+002071.png,4,3,0,1,3,valid,exact_bare,count-v2,18
+002241.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+002175.png,5,10,0,5,10,valid,exact_bare,count-v2,16
+002573.png,9,7,0,2,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+002303.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002292.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+001637.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002196.png,6,6,1,0,6,valid,exact_bare,count-v2,21
+002184.png,6,5,0,1,5,valid,exact_bare,count-v2,20
+002578.png,9,7,0,2,7,valid,exact_bare,count-v2,22
+001725.png,1,2,0,1,2,valid,exact_bare,count-v2,17
+001940.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002371.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+001732.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001948.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002143.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+001749.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001881.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002027.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002307.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+002237.png,6,8,0,2,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+001589.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002525.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+001997.png,4,6,0,2,6,valid,exact_bare,count-v2,21
+001603.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002323.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002312.png,7,8,0,1,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002321.png,7,10,0,3,There are 10 red squares in this image.,valid,sole_integer,count-v2,3862
+001904.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002376.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+001776.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002161.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+001770.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001752.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001748.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002359.png,7,5,0,2,5,valid,exact_bare,count-v2,20
+001764.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002006.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001984.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002548.png,9,8,0,1,8,valid,exact_bare,count-v2,23
+001736.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002012.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+001967.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+001611.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+001957.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002474.png,8,9,0,1,There are 9 red squares in this image.,valid,sole_integer,count-v2,3862
+002086.png,5,4,0,1,4,valid,exact_bare,count-v2,19
+001787.png,2,2,1,0,2,valid,exact_bare,count-v2,17
+002097.png,5,8,0,3,8,valid,exact_bare,count-v2,23
+002178.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+002111.png,5,5,1,0,There are 5 red squares in this image.,valid,sole_integer,count-v2,3862
+001767.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+001796.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+002565.png,9,8,0,1,There are 8 blue squares in this image.,valid,sole_integer,count-v2,3862
+001738.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002434.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+002206.png,6,5,0,1,5,valid,exact_bare,count-v2,20
+001614.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002520.png,9,10,0,1,10,valid,exact_bare,count-v2,16
+002080.png,5,4,0,1,4,valid,exact_bare,count-v2,19
+001741.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002289.png,7,10,0,3,10,valid,exact_bare,count-v2,16
+002007.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002467.png,8,6,0,2,6,valid,exact_bare,count-v2,21
+001880.png,3,4,0,1,4,valid,exact_bare,count-v2,19
+002075.png,4,5,0,1,There are 5 red squares in this image.,valid,sole_integer,count-v2,3862
+001864.png,2,3,0,1,3,valid,exact_bare,count-v2,18
+001643.png,0,0,1,0,0,valid,exact_bare,count-v2,15
+002358.png,7,5,0,2,5,valid,exact_bare,count-v2,20
+002167.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+002293.png,7,8,0,1,There are 8 black squares in this image.,valid,sole_integer,count-v2,3862
+002029.png,4,4,1,0,4,valid,exact_bare,count-v2,19
+002313.png,7,6,0,1,6,valid,exact_bare,count-v2,21
+002363.png,7,8,0,1,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+001771.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002118.png,5,6,0,1,6,valid,exact_bare,count-v2,21
+001965.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+001887.png,3,3,1,0,3,valid,exact_bare,count-v2,18
+002099.png,5,7,0,2,There are 7 red squares in this image.,valid,sole_integer,count-v2,3862
+001772.png,1,1,1,0,1,valid,exact_bare,count-v2,16
+002408.png,8,8,1,0,There are 8 red squares in this image.,valid,sole_integer,count-v2,3862
+002142.png,5,5,1,0,5,valid,exact_bare,count-v2,20

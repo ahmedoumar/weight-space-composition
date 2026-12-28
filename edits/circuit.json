@@ -1,0 +1,240 @@
+{
+ "gains": {
+  "A": 16,
+  "B": 16,
+  "C": 8
+ },
+ "alpha": 10.0,
+ "s": 8.0,
+ "S": 60.0,
+ "recycled": [
+  {
+   "neuron": 2520,
+   "group": "A",
+   "knot": 0.0
+  },
+  {
+   "neuron": 2326,
+   "group": "A",
+   "knot": 1.0
+  },
+  {
+   "neuron": 1974,
+   "group": "A",
+   "knot": 2.0
+  },
+  {
+   "neuron": 1995,
+   "group": "A",
+   "knot": 3.0
+  },
+  {
+   "neuron": 1551,
+   "group": "A",
+   "knot": 4.0
+  },
+  {
+   "neuron": 2211,
+   "group": "A",
+   "knot": 5.0
+  },
+  {
+   "neuron": 2208,
+   "group": "A",
+   "knot": 6.0
+  },
+  {
+   "neuron": 2601,
+   "group": "A",
+   "knot": 7.0
+  },
+  {
+   "neuron": 107,
+   "group": "A",
+   "knot": 8.0
+  },
+  {
+   "neuron": 2038,
+   "group": "A",
+   "knot": 9.0
+  },
+  {
+   "neuron": 2116,
+   "group": "A",
+   "knot": 10.0
+  },
+  {
+   "neuron": 1665,
+   "group": "A",
+   "knot": 11.0
+  },
+  {
+   "neuron": 2842,
+   "group": "A",
+   "knot": 12.0
+  },
+  {
+   "neuron": 2439,
+   "group": "A",
+   "knot": 13.0
+  },
+  {
+   "neuron": 1463,
+   "group": "A",
+   "knot": 14.0
+  },
+  {
+   "neuron": 145,
+   "group": "A",
+   "knot": 15.0
+  },
+  {
+   "neuron": 2714,
+   "group": "A",
+   "knot": 16.0
+  },
+  {
+   "neuron": 170,
+   "group": "A",
+   "knot": 17.0
+  },
+  {
+   "neuron": 2097,
+   "group": "A",
+   "knot": 18.0
+  },
+  {
+   "neuron": 2657,
+   "group": "A",
+   "knot": 19.0
+  },
+  {
+   "neuron": 1007,
+   "group": "A",
+   "knot": 20.0
+  },
+  {
+   "neuron": 940,
+   "group": "B",
+   "knot": 0.0
+  },
+  {
+   "neuron": 13,
+   "group": "B",
+   "knot": 1.0
+  },
+  {
+   "neuron": 740,
+   "group": "B",
+   "knot": 2.0
+  },
+  {
+   "neuron": 2174,
+   "group": "B",
+   "knot": 3.0
+  },
+  {
+   "neuron": 605,
+   "group": "B",
+   "knot": 4.0
+  },
+  {
+   "neuron": 981,
+   "group": "B",
+   "knot": 5.0
+  },
+  {
+   "neuron": 1942,
+   "group": "B",
+   "knot": 6.0
+  },
+  {
+   "neuron": 2612,
+   "group": "B",
+   "knot": 7.0
+  },
+  {
+   "neuron": 2906,
+   "group": "B",
+   "knot": 8.0
+  },
+  {
+   "neuron": 2557,
+   "group": "B",
+   "knot": 9.0
+  },
+  {
+   "neuron": 1652,
+   "group": "B",
+   "knot": 10.0
+  },
+  {
+   "neuron": 2718,
+   "group": "B",
+   "knot": 11.0
+  },
+  {
+   "neuron": 3051,
+   "group": "B",
+   "knot": 12.0
+  },
+  {
+   "neuron": 66,
+   "group": "B",
+   "knot": 13.0
+  },
+  {
+   "neuron": 2440,
+   "group": "B",
+   "knot": 14.0
+  },
+  {
+   "neuron": 2924,
+   "group": "B",
+   "knot": 15.0
+  },
+  {
+   "neuron": 2731,
+   "group": "B",
+   "knot": 16.0
+  },
+  {
+   "neuron": 2250,
+   "group": "B",
+   "knot": 17.0
+  },
+  {
+   "neuron": 1328,
+   "group": "B",
+   "knot": 18.0
+  },
+  {
+   "neuron": 2229,
+   "group": "B",
+   "knot": 19.0
+  },
+  {
+   "neuron": 1595,
+   "group": "C",
+   "knot": 11.0
+  },
+  {
+   "neuron": 2113,
+   "group": "C",
+   "knot": 12.0
+  }
+ ],
+ "rms_ref": 10.5237455368042,
+ "n_weights_changed": 132096,
+ "selected_on": "val mean of clean/load (offline)",
+ "val_offline": {
+  "M_A": 16,
+  "M_B": 16,
+  "M_C": 8,
+  "train_clean": 0.6361111111111111,
+  "train_load": 0.4064814814814815,
+  "val_clean": 0.57,
+  "val_load": 0.4,
+  "val_mean": 0.485
+ }
+}

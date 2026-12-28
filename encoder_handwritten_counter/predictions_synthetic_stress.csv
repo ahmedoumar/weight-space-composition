@@ -1,0 +1,2601 @@
+set,id,asked,true,counter,nms,looped
+"11 colours, any background, gaps down to 1 px",0,white object,0,13,11,0
+"11 colours, any background, gaps down to 1 px",1,gray object,4,4,3,4
+"11 colours, any background, gaps down to 1 px",2,black object,0,2,2,0
+"11 colours, any background, gaps down to 1 px",3,white object,7,6,4,7
+"11 colours, any background, gaps down to 1 px",4,yellow object,4,4,3,4
+"11 colours, any background, gaps down to 1 px",5,red object,1,1,1,1
+"11 colours, any background, gaps down to 1 px",6,yellow object,1,2,1,1
+"11 colours, any background, gaps down to 1 px",7,gray object,0,0,0,0
+"11 colours, any background, gaps down to 1 px",8,red object,0,7,4,0
+"11 colours, any background, gaps down to 1 px",9,cyan object,1,2,2,1
+"11 colours, any background, gaps down to 1 px",10,red object,1,2,2,1
+"11 colours, any background, gaps down to 1 px",11,purple object,1,3,3,1
+"11 colours, any background, gaps down to 1 px",12,white object,0,7,7,0
+"11 colours, any background, gaps down to 1 px",13,white object,2,2,1,2
+"11 colours, any background, gaps down to 1 px",14,green object,1,1,1,1
+"11 colours, any background, gaps down to 1 px",15,black object,0,7,2,0
+"11 colours, any background, gaps down to 1 px",16,yellow object,2,3,2,2
+"11 colours, any background, gaps down to 1 px",17,yellow object,2,3,2,2
+"11 colours, any background, gaps down to 1 px",18,yellow object,4,5,4,4
+"11 colours, any background, gaps down to 1 px",19,black object,0,1,1,0
+"11 colours, any background, gaps down to 1 px",20,white object,2,12,7,2
+"11 colours, any background, gaps down to 1 px",21,black object,1,1,1,1
+"11 colours, any background, gaps down to 1 px",22,red object,1,3,1,1
+"11 colours, any background, gaps down to 1 px",23,purple object,0,6,6,0
+"11 colours, any background, gaps down to 1 px",24,white object,1,1,1,1
+"11 colours, any background, gaps down to 1 px",25,cyan object,2,10,8,2
+"11 colours, any background, gaps down to 1 px",26,orange object,3,4,2,3
+"11 colours, any background, gaps down to 1 px",27,green object,3,3,3,3
+"11 colours, any background, gaps down to 1 px",28,orange object,3,0,0,3
+"11 colours, any background, gaps down to 1 px",29,yellow object,0,0,0,0
+"11 colours, any background, gaps down to 1 px",30,red object,0,5,5,0
+"11 colours, any background, gaps down to 1 px",31,gray object,0,3,2,0
+"11 colours, any background, gaps down to 1 px",32,cyan object,1,1,1,1
+"11 colours, any background, gaps down to 1 px",33,blue object,1,3,3,1
+"11 colours, any background, gaps down to 1 px",34,orange object,2,1,1,2
+"11 colours, any background, gaps down to 1 px",35,cyan object,0,3,3,0
+"11 colours, any background, gaps down to 1 px",36,green object,2,2,2,2
+"11 colours, any background, gaps down to 1 px",37,yellow object,3,5,4,3
+"11 colours, any background, gaps down to 1 px",38,purple object,0,0,0,0
+"11 colours, any background, gaps down to 1 px",39,purple object,3,4,3,3
+"11 colours, any background, gaps down to 1 px",40,black object,2,4,2,2
+"11 colours, any background, gaps down to 1 px",41,blue object,1,6,6,1
+"11 colours, any background, gaps down to 1 px",42,cyan object,5,5,2,5
+"11 colours, any background, gaps down to 1 px",43,purple object,1,3,3,1
+"11 colours, any background, gaps down to 1 px",44,black object,3,3,3,3
+"11 colours, any background, gaps down to 1 px",45,orange object,2,1,1,2
+"11 colours, any background, gaps down to 1 px",46,cyan object,4,8,4,4
+"11 colours, any background, gaps down to 1 px",47,purple object,0,2,1,0
+"11 colours, any background, gaps down to 1 px",48,white object,2,2,2,2
+"11 colours, any background, gaps down to 1 px",49,magenta object,1,3,2,1
+"11 colours, any background, gaps down to 1 px",50,green object,2,2,2,2
+"11 colours, any background, gaps down to 1 px",51,black object,1,1,1,1
+"11 colours, any background, gaps down to 1 px",52,gray object,0,5,2,0
+"11 colours, any background, gaps down to 1 px",53,white object,0,0,0,0
+"11 colours, any background, gaps down to 1 px",54,purple object,2,2,2,2
+"11 colours, any background, gaps down to 1 px",55,gray object,1,6,4,1
+"11 colours, any background, gaps down to 1 px",56,magenta object,4,5,4,4
+"11 colours, any background, gaps down to 1 px",57,black object,0,7,5,0
+"11 colours, any background, gaps down to 1 px",58,blue object,2,1,1,2
+"11 colours, any background, gaps down to 1 px",59,green object,0,1,1,0
+"11 colours, any background, gaps down to 1 px",60,red object,5,6,6,5
+"11 colours, any background, gaps down to 1 px",61,yellow object,2,4,4,2
+"11 colours, any background, gaps down to 1 px",62,magenta object,6,5,5,6
+"11 colours, any background, gaps down to 1 px",63,cyan object,4,6,5,4
+"11 colours, any background, gaps down to 1 px",64,cyan object,2,5,2,2
+"11 colours, any background, gaps down to 1 px",65,black object,0,5,4,0
+"11 colours, any background, gaps down to 1 px",66,green object,0,0,0,0
+"11 colours, any background, gaps down to 1 px",67,gray object,1,6,2,1
+"11 colours, any background, gaps down to 1 px",68,cyan object,1,3,4,1
+"11 colours, any background, gaps down to 1 px",69,yellow object,1,2,1,1
+"11 colours, any background, gaps down to 1 px",70,purple object,1,2,2,1
+"11 colours, any background, gaps down to 1 px",71,black object,3,6,4,3
+"11 colours, any background, gaps down to 1 px",72,gray object,0,3,2,0
+"11 colours, any background, gaps down to 1 px",73,red object,0,6,6,0
+"11 colours, any background, gaps down to 1 px",74,black object,2,3,3,2
+"11 colours, any background, gaps down to 1 px",75,black object,2,2,2,2
+"11 colours, any background, gaps down to 1 px",76,red object,0,4,3,0
+"11 colours, any background, gaps down to 1 px",77,white object,1,1,1,1
+"11 colours, any background, gaps down to 1 px",78,gray object,1,5,5,1
+"11 colours, any background, gaps down to 1 px",79,gray object,0,1,1,0
+"11 colours, any background, gaps down to 1 px",80,gray object,2,3,3,2
+"11 colours, any background, gaps down to 1 px",81,orange object,4,2,2,4
+"11 colours, any background, gaps down to 1 px",82,white object,1,3,1,1
+"11 colours, any background, gaps down to 1 px",83,white object,0,8,5,0
+"11 colours, any background, gaps down to 1 px",84,black object,1,1,1,1
+"11 colours, any background, gaps down to 1 px",85,cyan object,1,5,2,1
+"11 colours, any background, gaps down to 1 px",86,yellow object,0,0,0,0
+"11 colours, any background, gaps down to 1 px",87,orange object,1,3,2,1
+"11 colours, any background, gaps down to 1 px",88,red object,2,2,2,2
+"11 colours, any background, gaps down to 1 px",89,black object,4,5,4,4
+"11 colours, any background, gaps down to 1 px",90,magenta object,1,2,2,1
+"11 colours, any background, gaps down to 1 px",91,black object,1,1,1,1
+"11 colours, any background, gaps down to 1 px",92,magenta object,1,3,2,1
+"11 colours, any background, gaps down to 1 px",93,orange object,1,2,2,1
+"11 colours, any background, gaps down to 1 px",94,magenta object,0,2,2,0
+"11 colours, any background, gaps down to 1 px",95,white object,3,3,3,3
+"11 colours, any background, gaps down to 1 px",96,yellow object,2,3,2,2
+"11 colours, any background, gaps down to 1 px",97,red object,4,3,3,4
+"11 colours, any background, gaps down to 1 px",98,purple object,0,8,2,0
+"11 colours, any background, gaps down to 1 px",99,gray object,1,2,1,1
+"11 colours, any background, gaps down to 1 px",100,black object,1,3,1,1
+"11 colours, any background, gaps down to 1 px",101,red object,4,2,2,4
+"11 colours, any background, gaps down to 1 px",102,gray object,4,4,3,4
+"11 colours, any background, gaps down to 1 px",103,black object,4,3,2,4
+"11 colours, any background, gaps down to 1 px",104,white object,0,2,2,0
+"11 colours, any background, gaps down to 1 px",105,red object,1,1,1,1
+"11 colours, any background, gaps down to 1 px",106,purple object,2,2,2,2
+"11 colours, any background, gaps down to 1 px",107,black object,0,2,2,0
+"11 colours, any background, gaps down to 1 px",108,gray object,2,2,2,2
+"11 colours, any background, gaps down to 1 px",109,red object,3,2,2,3
+"11 colours, any background, gaps down to 1 px",110,yellow object,2,3,3,2
+"11 colours, any background, gaps down to 1 px",111,red object,2,2,2,2
+"11 colours, any background, gaps down to 1 px",112,purple object,0,2,2,0
+"11 colours, any background, gaps down to 1 px",113,white object,2,2,2,2
+"11 colours, any background, gaps down to 1 px",114,cyan object,1,5,4,1
+"11 colours, any background, gaps down to 1 px",115,gray object,1,22,11,1
+"11 colours, any background, gaps down to 1 px",116,purple object,0,5,5,0
+"11 colours, any background, gaps down to 1 px",117,cyan object,0,2,2,0
+"11 colours, any background, gaps down to 1 px",118,blue object,0,2,1,0
+"11 colours, any background, gaps down to 1 px",119,cyan object,0,0,0,0
+"11 colours, any background, gaps down to 1 px",120,red object,3,6,4,3
+"11 colours, any background, gaps down to 1 px",121,green object,1,1,1,1
+"11 colours, any background, gaps down to 1 px",122,purple object,0,2,1,0
+"11 colours, any background, gaps down to 1 px",123,black object,0,2,1,0
+"11 colours, any background, gaps down to 1 px",124,orange object,3,5,3,3
+"11 colours, any background, gaps down to 1 px",125,red object,2,2,1,2
+"11 colours, any background, gaps down to 1 px",126,red object,0,4,3,0
+"11 colours, any background, gaps down to 1 px",127,gray object,4,3,2,4
+"11 colours, any background, gaps down to 1 px",128,cyan object,1,1,1,1
+"11 colours, any background, gaps down to 1 px",129,blue object,1,2,2,1
+"11 colours, any background, gaps down to 1 px",130,orange object,5,1,1,5
+"11 colours, any background, gaps down to 1 px",131,red object,0,2,1,0
+"11 colours, any background, gaps down to 1 px",132,black object,1,2,2,1
+"11 colours, any background, gaps down to 1 px",133,green object,0,1,1,0
+"11 colours, any background, gaps down to 1 px",134,magenta object,1,1,1,1
+"11 colours, any background, gaps down to 1 px",135,cyan object,2,6,3,2
+"11 colours, any background, gaps down to 1 px",136,orange object,1,2,1,1
+"11 colours, any background, gaps down to 1 px",137,gray object,0,0,0,0
+"11 colours, any background, gaps down to 1 px",138,white object,0,4,3,0
+"11 colours, any background, gaps down to 1 px",139,white object,3,3,3,3
+"11 colours, any background, gaps down to 1 px",140,green object,0,1,1,0
+"11 colours, any background, gaps down to 1 px",141,blue object,3,5,3,3
+"11 colours, any background, gaps down to 1 px",142,cyan object,1,8,6,1
+"11 colours, any background, gaps down to 1 px",143,blue object,0,2,2,0
+"11 colours, any background, gaps down to 1 px",144,orange object,0,2,2,0
+"11 colours, any background, gaps down to 1 px",145,magenta object,3,3,2,3
+"11 colours, any background, gaps down to 1 px",146,blue object,3,3,2,3
+"11 colours, any background, gaps down to 1 px",147,magenta object,0,3,2,0
+"11 colours, any background, gaps down to 1 px",148,yellow object,0,3,2,0
+"11 colours, any background, gaps down to 1 px",149,magenta object,0,2,2,0
+"11 colours, any background, gaps down to 1 px",150,magenta object,1,4,3,1
+"11 colours, any background, gaps down to 1 px",151,green object,1,1,1,1
+"11 colours, any background, gaps down to 1 px",152,orange object,0,0,0,0
+"11 colours, any background, gaps down to 1 px",153,green object,1,1,1,1
+"11 colours, any background, gaps down to 1 px",154,white object,1,1,1,1
+"11 colours, any background, gaps down to 1 px",155,white object,0,1,1,0
+"11 colours, any background, gaps down to 1 px",156,yellow object,0,9,5,0
+"11 colours, any background, gaps down to 1 px",157,white object,0,4,2,0
+"11 colours, any background, gaps down to 1 px",158,purple object,0,1,1,0
+"11 colours, any background, gaps down to 1 px",159,yellow object,0,1,1,0
+"11 colours, any background, gaps down to 1 px",160,orange object,2,1,1,2
+"11 colours, any background, gaps down to 1 px",161,blue object,0,3,3,0
+"11 colours, any background, gaps down to 1 px",162,magenta object,0,0,0,0
+"11 colours, any background, gaps down to 1 px",163,purple object,2,4,3,2
+"11 colours, any background, gaps down to 1 px",164,gray object,0,4,3,0
+"11 colours, any background, gaps down to 1 px",165,blue object,1,1,1,1
+"11 colours, any background, gaps down to 1 px",166,red object,1,2,1,1
+"11 colours, any background, gaps down to 1 px",167,cyan object,0,5,4,0
+"11 colours, any background, gaps down to 1 px",168,yellow object,0,1,1,0
+"11 colours, any background, gaps down to 1 px",169,white object,4,4,4,4
+"11 colours, any background, gaps down to 1 px",170,white object,4,4,3,4
+"11 colours, any background, gaps down to 1 px",171,black object,0,11,7,0
+"11 colours, any background, gaps down to 1 px",172,magenta object,5,6,5,5
+"11 colours, any background, gaps down to 1 px",173,magenta object,5,4,4,5
+"11 colours, any background, gaps down to 1 px",174,gray object,1,4,4,1
+"11 colours, any background, gaps down to 1 px",175,green object,2,2,1,2
+"11 colours, any background, gaps down to 1 px",176,purple object,0,0,0,0
+"11 colours, any background, gaps down to 1 px",177,white object,2,2,2,2
+"11 colours, any background, gaps down to 1 px",178,magenta object,0,4,4,0
+"11 colours, any background, gaps down to 1 px",179,magenta object,0,1,1,0
+"11 colours, any background, gaps down to 1 px",180,cyan object,0,3,1,0
+"11 colours, any background, gaps down to 1 px",181,white object,0,12,9,0
+"11 colours, any background, gaps down to 1 px",182,yellow object,0,1,1,0
+"11 colours, any background, gaps down to 1 px",183,orange object,1,4,3,1
+"11 colours, any background, gaps down to 1 px",184,purple object,1,2,2,1
+"11 colours, any background, gaps down to 1 px",185,black object,0,6,3,0
+"11 colours, any background, gaps down to 1 px",186,red object,2,2,1,2
+"11 colours, any background, gaps down to 1 px",187,gray object,3,5,3,3
+"11 colours, any background, gaps down to 1 px",188,magenta object,2,5,3,2
+"11 colours, any background, gaps down to 1 px",189,red object,0,0,0,0
+"11 colours, any background, gaps down to 1 px",190,cyan object,0,2,2,0
+"11 colours, any background, gaps down to 1 px",191,gray object,2,8,5,2
+"11 colours, any background, gaps down to 1 px",192,green object,2,2,2,2
+"11 colours, any background, gaps down to 1 px",193,green object,3,3,1,3
+"11 colours, any background, gaps down to 1 px",194,orange object,5,1,1,5
+"11 colours, any background, gaps down to 1 px",195,gray object,1,5,4,1
+"11 colours, any background, gaps down to 1 px",196,magenta object,1,4,3,1
+"11 colours, any background, gaps down to 1 px",197,blue object,4,6,4,4
+"11 colours, any background, gaps down to 1 px",198,blue object,2,1,1,2
+"11 colours, any background, gaps down to 1 px",199,yellow object,0,1,1,0
+"objects 1-3 px wide, gaps down to 1 px",0,blue object,5,10,6,5
+"objects 1-3 px wide, gaps down to 1 px",1,blue object,2,14,9,2
+"objects 1-3 px wide, gaps down to 1 px",2,blue object,2,12,8,2
+"objects 1-3 px wide, gaps down to 1 px",3,gray object,0,0,0,0
+"objects 1-3 px wide, gaps down to 1 px",4,blue object,5,11,6,5
+"objects 1-3 px wide, gaps down to 1 px",5,magenta object,2,14,7,2
+"objects 1-3 px wide, gaps down to 1 px",6,orange object,0,2,2,0
+"objects 1-3 px wide, gaps down to 1 px",7,purple object,3,15,11,3
+"objects 1-3 px wide, gaps down to 1 px",8,yellow object,2,9,6,2
+"objects 1-3 px wide, gaps down to 1 px",9,green object,8,4,3,8
+"objects 1-3 px wide, gaps down to 1 px",10,gray object,7,1,1,7
+"objects 1-3 px wide, gaps down to 1 px",11,red object,0,5,3,0
+"objects 1-3 px wide, gaps down to 1 px",12,gray object,5,4,4,5
+"objects 1-3 px wide, gaps down to 1 px",13,gray object,11,1,1,11
+"objects 1-3 px wide, gaps down to 1 px",14,yellow object,5,8,5,5
+"objects 1-3 px wide, gaps down to 1 px",15,cyan object,17,1,1,17
+"objects 1-3 px wide, gaps down to 1 px",16,red object,3,9,9,3
+"objects 1-3 px wide, gaps down to 1 px",17,purple object,4,24,15,4
+"objects 1-3 px wide, gaps down to 1 px",18,magenta object,0,0,0,0
+"objects 1-3 px wide, gaps down to 1 px",19,orange object,4,4,2,4
+"objects 1-3 px wide, gaps down to 1 px",20,green object,7,5,2,7
+"objects 1-3 px wide, gaps down to 1 px",21,yellow object,11,8,6,11
+"objects 1-3 px wide, gaps down to 1 px",22,magenta object,2,4,1,2
+"objects 1-3 px wide, gaps down to 1 px",23,blue object,7,11,6,7
+"objects 1-3 px wide, gaps down to 1 px",24,blue object,3,4,2,3
+"objects 1-3 px wide, gaps down to 1 px",25,purple object,7,6,5,7
+"objects 1-3 px wide, gaps down to 1 px",26,cyan object,0,7,4,0
+"objects 1-3 px wide, gaps down to 1 px",27,cyan object,13,10,2,13
+"objects 1-3 px wide, gaps down to 1 px",28,magenta object,7,8,5,7
+"objects 1-3 px wide, gaps down to 1 px",29,white object,7,8,3,7
+"objects 1-3 px wide, gaps down to 1 px",30,white object,6,1,1,6
+"objects 1-3 px wide, gaps down to 1 px",31,white object,2,15,7,2
+"objects 1-3 px wide, gaps down to 1 px",32,green object,0,11,6,0
+"objects 1-3 px wide, gaps down to 1 px",33,yellow object,12,9,4,12
+"objects 1-3 px wide, gaps down to 1 px",34,red object,6,5,4,6
+"objects 1-3 px wide, gaps down to 1 px",35,cyan object,7,7,5,7
+"objects 1-3 px wide, gaps down to 1 px",36,gray object,5,20,18,5
+"objects 1-3 px wide, gaps down to 1 px",37,yellow object,5,4,3,5
+"objects 1-3 px wide, gaps down to 1 px",38,green object,4,3,2,4
+"objects 1-3 px wide, gaps down to 1 px",39,black object,5,5,4,5
+"objects 1-3 px wide, gaps down to 1 px",40,green object,11,5,3,11
+"objects 1-3 px wide, gaps down to 1 px",41,orange object,1,0,0,1
+"objects 1-3 px wide, gaps down to 1 px",42,orange object,8,1,1,8
+"objects 1-3 px wide, gaps down to 1 px",43,blue object,2,9,4,2
+"objects 1-3 px wide, gaps down to 1 px",44,blue object,8,2,1,8
+"objects 1-3 px wide, gaps down to 1 px",45,blue object,10,16,13,10
+"objects 1-3 px wide, gaps down to 1 px",46,black object,3,5,2,3
+"objects 1-3 px wide, gaps down to 1 px",47,red object,1,5,2,1
+"objects 1-3 px wide, gaps down to 1 px",48,red object,3,4,3,3
+"objects 1-3 px wide, gaps down to 1 px",49,green object,4,3,3,4
+"objects 1-3 px wide, gaps down to 1 px",50,black object,1,4,1,1
+"objects 1-3 px wide, gaps down to 1 px",51,purple object,4,9,5,4
+"objects 1-3 px wide, gaps down to 1 px",52,blue object,4,12,8,4
+"objects 1-3 px wide, gaps down to 1 px",53,green object,0,5,1,0
+"objects 1-3 px wide, gaps down to 1 px",54,cyan object,1,5,4,1
+"objects 1-3 px wide, gaps down to 1 px",55,cyan object,3,23,9,3
+"objects 1-3 px wide, gaps down to 1 px",56,yellow object,12,16,13,12
+"objects 1-3 px wide, gaps down to 1 px",57,magenta object,0,0,0,0
+"objects 1-3 px wide, gaps down to 1 px",58,purple object,8,25,11,8
+"objects 1-3 px wide, gaps down to 1 px",59,red object,0,5,4,0
+"objects 1-3 px wide, gaps down to 1 px",60,magenta object,8,7,5,8
+"objects 1-3 px wide, gaps down to 1 px",61,black object,0,9,8,0
+"objects 1-3 px wide, gaps down to 1 px",62,purple object,3,5,3,3
+"objects 1-3 px wide, gaps down to 1 px",63,gray object,10,0,0,10
+"objects 1-3 px wide, gaps down to 1 px",64,gray object,8,1,1,8
+"objects 1-3 px wide, gaps down to 1 px",65,white object,4,7,4,4
+"objects 1-3 px wide, gaps down to 1 px",66,magenta object,2,8,5,2
+"objects 1-3 px wide, gaps down to 1 px",67,red object,4,9,4,4
+"objects 1-3 px wide, gaps down to 1 px",68,white object,5,13,8,5
+"objects 1-3 px wide, gaps down to 1 px",69,green object,4,8,4,4
+"objects 1-3 px wide, gaps down to 1 px",70,purple object,4,7,5,4
+"objects 1-3 px wide, gaps down to 1 px",71,cyan object,5,21,12,5
+"objects 1-3 px wide, gaps down to 1 px",72,cyan object,7,13,8,7
+"objects 1-3 px wide, gaps down to 1 px",73,gray object,5,4,4,5
+"objects 1-3 px wide, gaps down to 1 px",74,white object,10,8,4,10
+"objects 1-3 px wide, gaps down to 1 px",75,purple object,0,1,1,0
+"objects 1-3 px wide, gaps down to 1 px",76,white object,6,9,4,6
+"objects 1-3 px wide, gaps down to 1 px",77,green object,7,6,3,7
+"objects 1-3 px wide, gaps down to 1 px",78,orange object,2,0,0,2
+"objects 1-3 px wide, gaps down to 1 px",79,white object,5,13,6,5
+"objects 1-3 px wide, gaps down to 1 px",80,gray object,3,11,8,3
+"objects 1-3 px wide, gaps down to 1 px",81,orange object,8,0,0,8
+"objects 1-3 px wide, gaps down to 1 px",82,yellow object,1,2,2,1
+"objects 1-3 px wide, gaps down to 1 px",83,red object,10,9,3,10
+"objects 1-3 px wide, gaps down to 1 px",84,red object,5,12,8,5
+"objects 1-3 px wide, gaps down to 1 px",85,black object,9,8,8,9
+"objects 1-3 px wide, gaps down to 1 px",86,green object,7,6,1,7
+"objects 1-3 px wide, gaps down to 1 px",87,cyan object,0,5,2,0
+"objects 1-3 px wide, gaps down to 1 px",88,black object,7,7,6,7
+"objects 1-3 px wide, gaps down to 1 px",89,green object,4,1,1,4
+"objects 1-3 px wide, gaps down to 1 px",90,purple object,1,1,1,1
+"objects 1-3 px wide, gaps down to 1 px",91,gray object,10,3,3,10
+"objects 1-3 px wide, gaps down to 1 px",92,magenta object,4,5,4,4
+"objects 1-3 px wide, gaps down to 1 px",93,green object,0,13,13,0
+"objects 1-3 px wide, gaps down to 1 px",94,red object,5,4,4,5
+"objects 1-3 px wide, gaps down to 1 px",95,green object,1,5,2,1
+"objects 1-3 px wide, gaps down to 1 px",96,magenta object,1,2,2,1
+"objects 1-3 px wide, gaps down to 1 px",97,magenta object,4,9,5,4
+"objects 1-3 px wide, gaps down to 1 px",98,blue object,0,0,0,0
+"objects 1-3 px wide, gaps down to 1 px",99,yellow object,11,4,3,11
+"objects 1-3 px wide, gaps down to 1 px",100,magenta object,11,19,11,11
+"objects 1-3 px wide, gaps down to 1 px",101,red object,1,1,1,1
+"objects 1-3 px wide, gaps down to 1 px",102,orange object,0,0,0,0
+"objects 1-3 px wide, gaps down to 1 px",103,cyan object,7,10,10,7
+"objects 1-3 px wide, gaps down to 1 px",104,orange object,10,3,3,10
+"objects 1-3 px wide, gaps down to 1 px",105,orange object,8,5,3,8
+"objects 1-3 px wide, gaps down to 1 px",106,gray object,3,5,5,3
+"objects 1-3 px wide, gaps down to 1 px",107,black object,5,5,4,5
+"objects 1-3 px wide, gaps down to 1 px",108,black object,8,6,5,8
+"objects 1-3 px wide, gaps down to 1 px",109,black object,9,10,7,9
+"objects 1-3 px wide, gaps down to 1 px",110,red object,7,5,2,7
+"objects 1-3 px wide, gaps down to 1 px",111,blue object,4,1,1,4
+"objects 1-3 px wide, gaps down to 1 px",112,blue object,2,8,6,2
+"objects 1-3 px wide, gaps down to 1 px",113,white object,3,16,9,3
+"objects 1-3 px wide, gaps down to 1 px",114,gray object,12,2,2,12
+"objects 1-3 px wide, gaps down to 1 px",115,red object,9,8,8,9
+"objects 1-3 px wide, gaps down to 1 px",116,magenta object,1,2,1,1
+"objects 1-3 px wide, gaps down to 1 px",117,gray object,9,3,3,9
+"objects 1-3 px wide, gaps down to 1 px",118,white object,7,17,7,7
+"objects 1-3 px wide, gaps down to 1 px",119,orange object,7,0,0,7
+"objects 1-3 px wide, gaps down to 1 px",120,blue object,8,18,7,8
+"objects 1-3 px wide, gaps down to 1 px",121,purple object,1,1,1,1
+"objects 1-3 px wide, gaps down to 1 px",122,blue object,0,3,1,0
+"objects 1-3 px wide, gaps down to 1 px",123,purple object,2,14,10,2
+"objects 1-3 px wide, gaps down to 1 px",124,green object,5,9,5,5
+"objects 1-3 px wide, gaps down to 1 px",125,cyan object,3,11,7,3
+"objects 1-3 px wide, gaps down to 1 px",126,purple object,2,7,3,2
+"objects 1-3 px wide, gaps down to 1 px",127,cyan object,8,12,3,8
+"objects 1-3 px wide, gaps down to 1 px",128,red object,5,5,3,5
+"objects 1-3 px wide, gaps down to 1 px",129,cyan object,0,1,1,0
+"objects 1-3 px wide, gaps down to 1 px",130,blue object,11,11,8,11
+"objects 1-3 px wide, gaps down to 1 px",131,red object,5,5,5,5
+"objects 1-3 px wide, gaps down to 1 px",132,red object,1,4,2,1
+"objects 1-3 px wide, gaps down to 1 px",133,green object,8,14,7,8
+"objects 1-3 px wide, gaps down to 1 px",134,magenta object,11,16,4,11
+"objects 1-3 px wide, gaps down to 1 px",135,cyan object,7,14,8,7
+"objects 1-3 px wide, gaps down to 1 px",136,red object,6,5,4,6
+"objects 1-3 px wide, gaps down to 1 px",137,purple object,1,9,5,1
+"objects 1-3 px wide, gaps down to 1 px",138,green object,2,18,4,2
+"objects 1-3 px wide, gaps down to 1 px",139,yellow object,1,1,1,1
+"objects 1-3 px wide, gaps down to 1 px",140,orange object,4,1,1,4
+"objects 1-3 px wide, gaps down to 1 px",141,orange object,5,0,0,5
+"objects 1-3 px wide, gaps down to 1 px",142,purple object,5,19,13,5
+"objects 1-3 px wide, gaps down to 1 px",143,magenta object,2,5,2,2
+"objects 1-3 px wide, gaps down to 1 px",144,white object,5,13,6,5
+"objects 1-3 px wide, gaps down to 1 px",145,white object,3,8,4,3
+"objects 1-3 px wide, gaps down to 1 px",146,green object,0,6,5,0
+"objects 1-3 px wide, gaps down to 1 px",147,gray object,2,15,5,2
+"objects 1-3 px wide, gaps down to 1 px",148,gray object,2,4,4,2
+"objects 1-3 px wide, gaps down to 1 px",149,white object,5,20,10,5
+"objects 1-3 px wide, gaps down to 1 px",150,black object,4,4,3,4
+"objects 1-3 px wide, gaps down to 1 px",151,yellow object,7,7,2,7
+"objects 1-3 px wide, gaps down to 1 px",152,purple object,0,5,3,0
+"objects 1-3 px wide, gaps down to 1 px",153,orange object,11,10,10,11
+"objects 1-3 px wide, gaps down to 1 px",154,cyan object,14,11,6,14
+"objects 1-3 px wide, gaps down to 1 px",155,white object,2,11,6,2
+"objects 1-3 px wide, gaps down to 1 px",156,orange object,0,0,0,0
+"objects 1-3 px wide, gaps down to 1 px",157,blue object,11,2,1,11
+"objects 1-3 px wide, gaps down to 1 px",158,magenta object,5,11,6,5
+"objects 1-3 px wide, gaps down to 1 px",159,magenta object,0,12,6,0
+"objects 1-3 px wide, gaps down to 1 px",160,green object,6,5,4,6
+"objects 1-3 px wide, gaps down to 1 px",161,black object,3,9,6,3
+"objects 1-3 px wide, gaps down to 1 px",162,cyan object,1,4,1,1
+"objects 1-3 px wide, gaps down to 1 px",163,orange object,11,0,0,11
+"objects 1-3 px wide, gaps down to 1 px",164,cyan object,11,15,8,11
+"objects 1-3 px wide, gaps down to 1 px",165,black object,4,10,5,4
+"objects 1-3 px wide, gaps down to 1 px",166,red object,0,0,0,0
+"objects 1-3 px wide, gaps down to 1 px",167,black object,2,3,1,2
+"objects 1-3 px wide, gaps down to 1 px",168,orange object,9,4,4,9
+"objects 1-3 px wide, gaps down to 1 px",169,white object,3,15,8,3
+"objects 1-3 px wide, gaps down to 1 px",170,cyan object,13,19,9,13
+"objects 1-3 px wide, gaps down to 1 px",171,white object,4,6,3,4
+"objects 1-3 px wide, gaps down to 1 px",172,red object,7,6,6,7
+"objects 1-3 px wide, gaps down to 1 px",173,cyan object,2,4,3,2
+"objects 1-3 px wide, gaps down to 1 px",174,orange object,7,15,11,7
+"objects 1-3 px wide, gaps down to 1 px",175,white object,0,8,7,0
+"objects 1-3 px wide, gaps down to 1 px",176,orange object,6,0,0,6
+"objects 1-3 px wide, gaps down to 1 px",177,cyan object,3,5,2,3
+"objects 1-3 px wide, gaps down to 1 px",178,yellow object,0,4,2,0
+"objects 1-3 px wide, gaps down to 1 px",179,blue object,6,21,8,6
+"objects 1-3 px wide, gaps down to 1 px",180,orange object,5,5,3,5
+"objects 1-3 px wide, gaps down to 1 px",181,purple object,6,8,5,6
+"objects 1-3 px wide, gaps down to 1 px",182,gray object,0,0,0,0
+"objects 1-3 px wide, gaps down to 1 px",183,magenta object,4,18,8,4
+"objects 1-3 px wide, gaps down to 1 px",184,gray object,5,0,0,5
+"objects 1-3 px wide, gaps down to 1 px",185,purple object,11,11,7,11
+"objects 1-3 px wide, gaps down to 1 px",186,red object,3,4,2,3
+"objects 1-3 px wide, gaps down to 1 px",187,cyan object,1,6,3,1
+"objects 1-3 px wide, gaps down to 1 px",188,red object,4,4,2,4
+"objects 1-3 px wide, gaps down to 1 px",189,purple object,7,12,10,7
+"objects 1-3 px wide, gaps down to 1 px",190,green object,1,0,0,1
+"objects 1-3 px wide, gaps down to 1 px",191,green object,6,8,5,6
+"objects 1-3 px wide, gaps down to 1 px",192,cyan object,8,12,5,8
+"objects 1-3 px wide, gaps down to 1 px",193,yellow object,10,3,3,10
+"objects 1-3 px wide, gaps down to 1 px",194,white object,1,2,1,1
+"objects 1-3 px wide, gaps down to 1 px",195,black object,2,2,2,2
+"objects 1-3 px wide, gaps down to 1 px",196,gray object,6,1,1,6
+"objects 1-3 px wide, gaps down to 1 px",197,red object,3,2,2,3
+"objects 1-3 px wide, gaps down to 1 px",198,yellow object,5,5,4,5
+"objects 1-3 px wide, gaps down to 1 px",199,black object,10,5,5,10
+rings,0,white object,1,8,5,1
+rings,1,green object,4,5,5,4
+rings,2,white object,1,10,2,1
+rings,3,red object,1,3,2,1
+rings,4,cyan object,1,6,3,1
+rings,5,red object,2,7,5,2
+rings,6,magenta object,2,3,3,2
+rings,7,purple object,1,1,1,1
+rings,8,red object,1,1,1,1
+rings,9,purple object,2,5,4,2
+rings,10,gray object,2,16,9,2
+rings,11,green object,2,3,2,2
+rings,12,orange object,1,2,2,1
+rings,13,gray object,3,14,4,3
+rings,14,green object,0,0,0,0
+rings,15,yellow object,1,3,3,1
+rings,16,black object,1,7,5,1
+rings,17,yellow object,3,4,4,3
+rings,18,red object,0,0,0,0
+rings,19,cyan object,0,10,4,0
+rings,20,purple object,1,5,4,1
+rings,21,cyan object,0,3,3,0
+rings,22,black object,1,3,2,1
+rings,23,green object,0,5,3,0
+rings,24,blue object,1,4,4,1
+rings,25,yellow object,1,5,3,1
+rings,26,gray object,0,2,1,0
+rings,27,purple object,0,2,2,0
+rings,28,magenta object,1,4,3,1
+rings,29,white object,0,4,3,0
+rings,30,orange object,3,2,2,3
+rings,31,purple object,3,2,2,3
+rings,32,yellow object,2,3,2,2
+rings,33,magenta object,1,1,1,1
+rings,34,blue object,1,4,3,1
+rings,35,green object,0,9,8,0
+rings,36,black object,0,0,0,0
+rings,37,red object,0,6,5,0
+rings,38,black object,1,10,6,1
+rings,39,purple object,2,1,1,2
+rings,40,yellow object,1,3,1,1
+rings,41,yellow object,2,3,3,2
+rings,42,cyan object,0,1,1,0
+rings,43,yellow object,3,7,4,3
+rings,44,black object,1,4,2,1
+rings,45,magenta object,2,6,5,2
+rings,46,white object,2,18,8,2
+rings,47,purple object,2,11,9,2
+rings,48,magenta object,0,1,1,0
+rings,49,red object,1,3,3,1
+rings,50,blue object,0,1,1,0
+rings,51,red object,4,6,5,4
+rings,52,black object,0,2,2,0
+rings,53,white object,5,12,6,5
+rings,54,gray object,0,0,0,0
+rings,55,black object,0,21,8,0
+rings,56,yellow object,2,4,2,2
+rings,57,purple object,4,6,3,4
+rings,58,yellow object,0,1,1,0
+rings,59,green object,1,1,1,1
+rings,60,orange object,0,2,2,0
+rings,61,green object,3,2,2,3
+rings,62,black object,3,12,4,3
+rings,63,cyan object,1,3,2,1
+rings,64,blue object,0,0,0,0
+rings,65,black object,0,8,6,0
+rings,66,white object,0,16,4,0
+rings,67,yellow object,0,1,1,0
+rings,68,orange object,0,0,0,0
+rings,69,orange object,2,2,2,2
+rings,70,black object,0,6,1,0
+rings,71,magenta object,3,10,6,3
+rings,72,red object,0,1,1,0
+rings,73,white object,0,5,5,0
+rings,74,green object,1,1,1,1
+rings,75,purple object,3,3,2,3
+rings,76,yellow object,3,4,3,3
+rings,77,blue object,1,3,2,1
+rings,78,orange object,1,2,1,1
+rings,79,blue object,0,1,1,0
+rings,80,green object,0,8,4,0
+rings,81,blue object,2,7,3,2
+rings,82,purple object,2,6,3,2
+rings,83,orange object,1,2,2,1
+rings,84,blue object,1,3,1,1
+rings,85,white object,1,17,10,1
+rings,86,cyan object,3,16,12,3
+rings,87,yellow object,1,1,2,1
+rings,88,cyan object,2,6,4,2
+rings,89,black object,2,4,3,2
+rings,90,gray object,0,0,0,0
+rings,91,orange object,0,2,2,0
+rings,92,magenta object,1,7,4,1
+rings,93,purple object,0,6,3,0
+rings,94,magenta object,1,4,3,1
+rings,95,green object,3,3,2,3
+rings,96,green object,3,3,2,3
+rings,97,gray object,1,3,1,1
+rings,98,blue object,1,4,3,1
+rings,99,orange object,1,2,1,1
+rings,100,orange object,3,1,1,3
+rings,101,green object,1,2,1,1
+rings,102,green object,2,3,1,2
+rings,103,black object,1,2,1,1
+rings,104,orange object,1,6,6,1
+rings,105,green object,0,4,2,0
+rings,106,white object,3,15,9,3
+rings,107,magenta object,3,8,5,3
+rings,108,yellow object,0,4,2,0
+rings,109,purple object,4,6,5,4
+rings,110,black object,1,7,7,1
+rings,111,blue object,2,3,1,2
+rings,112,gray object,1,13,6,1
+rings,113,red object,3,5,4,3
+rings,114,white object,0,9,8,0
+rings,115,cyan object,1,5,2,1
+rings,116,red object,2,3,3,2
+rings,117,cyan object,1,3,2,1
+rings,118,cyan object,2,4,3,2
+rings,119,orange object,0,0,0,0
+rings,120,orange object,3,0,0,3
+rings,121,green object,6,7,7,6
+rings,122,magenta object,0,1,1,0
+rings,123,green object,0,5,5,0
+rings,124,blue object,1,8,6,1
+rings,125,cyan object,0,17,9,0
+rings,126,magenta object,0,1,1,0
+rings,127,magenta object,1,6,4,1
+rings,128,purple object,3,3,1,3
+rings,129,magenta object,3,6,4,3
+rings,130,blue object,1,4,4,1
+rings,131,yellow object,5,8,6,5
+rings,132,green object,2,2,1,2
+rings,133,orange object,1,1,1,1
+rings,134,gray object,0,11,3,0
+rings,135,red object,4,3,3,4
+rings,136,black object,2,5,3,2
+rings,137,white object,1,7,4,1
+rings,138,green object,1,1,1,1
+rings,139,red object,0,4,4,0
+rings,140,blue object,1,3,2,1
+rings,141,yellow object,4,7,6,4
+rings,142,gray object,4,5,1,4
+rings,143,purple object,2,5,3,2
+rings,144,magenta object,0,13,9,0
+rings,145,magenta object,3,1,1,3
+rings,146,cyan object,3,12,8,3
+rings,147,gray object,0,2,2,0
+rings,148,white object,2,21,16,2
+rings,149,green object,1,1,1,1
+rings,150,cyan object,4,6,6,4
+rings,151,black object,2,3,3,2
+rings,152,gray object,0,1,1,0
+rings,153,purple object,0,3,2,0
+rings,154,blue object,0,1,2,0
+rings,155,orange object,2,3,3,2
+rings,156,black object,2,8,5,2
+rings,157,blue object,2,3,2,2
+rings,158,green object,3,3,3,3
+rings,159,purple object,5,6,3,5
+rings,160,gray object,1,3,2,1
+rings,161,red object,1,7,7,1
+rings,162,green object,0,1,1,0
+rings,163,yellow object,1,2,2,1
+rings,164,cyan object,0,1,1,0
+rings,165,black object,3,20,9,3
+rings,166,white object,3,6,3,3
+rings,167,green object,2,4,4,2
+rings,168,yellow object,1,2,2,1
+rings,169,purple object,3,7,5,3
+rings,170,red object,2,7,3,2
+rings,171,yellow object,3,5,4,3
+rings,172,purple object,4,2,1,4
+rings,173,magenta object,4,13,5,4
+rings,174,black object,4,17,6,4
+rings,175,white object,2,21,8,2
+rings,176,white object,3,6,4,3
+rings,177,gray object,2,10,4,2
+rings,178,cyan object,2,6,5,2
+rings,179,green object,4,8,5,4
+rings,180,cyan object,1,3,3,1
+rings,181,orange object,0,0,0,0
+rings,182,white object,6,16,11,6
+rings,183,red object,1,3,3,1
+rings,184,orange object,0,0,0,0
+rings,185,white object,2,10,7,2
+rings,186,black object,0,2,1,0
+rings,187,green object,1,1,1,1
+rings,188,black object,0,4,2,0
+rings,189,blue object,1,10,7,1
+rings,190,green object,1,1,1,1
+rings,191,yellow object,1,2,2,1
+rings,192,red object,3,5,3,3
+rings,193,green object,1,2,2,1
+rings,194,orange object,0,2,1,0
+rings,195,black object,4,9,5,4
+rings,196,magenta object,1,1,1,1
+rings,197,black object,1,6,2,1
+rings,198,cyan object,2,5,4,2
+rings,199,yellow object,2,2,2,2
+rings with an object inside,0,cyan object,0,2,2,0
+rings with an object inside,1,cyan object,2,7,9,2
+rings with an object inside,2,yellow object,0,0,0,0
+rings with an object inside,3,green object,0,3,3,0
+rings with an object inside,4,purple object,6,5,3,6
+rings with an object inside,5,cyan object,0,4,4,0
+rings with an object inside,6,red object,4,2,4,4
+rings with an object inside,7,red object,6,5,7,6
+rings with an object inside,8,cyan object,0,2,2,0
+rings with an object inside,9,purple object,2,4,3,2
+rings with an object inside,10,orange object,2,0,0,2
+rings with an object inside,11,gray object,2,7,4,2
+rings with an object inside,12,magenta object,2,1,1,2
+rings with an object inside,13,green object,0,12,7,0
+rings with an object inside,14,purple object,2,7,6,2
+rings with an object inside,15,cyan object,0,6,2,0
+rings with an object inside,16,yellow object,10,7,3,10
+rings with an object inside,17,black object,0,8,3,0
+rings with an object inside,18,gray object,2,6,5,2
+rings with an object inside,19,green object,0,4,4,0
+rings with an object inside,20,white object,0,9,9,0
+rings with an object inside,21,cyan object,6,13,9,6
+rings with an object inside,22,black object,0,6,6,0
+rings with an object inside,23,gray object,2,7,6,2
+rings with an object inside,24,cyan object,0,5,5,0
+rings with an object inside,25,blue object,0,1,1,0
+rings with an object inside,26,red object,0,5,2,0
+rings with an object inside,27,black object,2,9,5,2
+rings with an object inside,28,orange object,0,0,0,0
+rings with an object inside,29,black object,0,7,6,0
+rings with an object inside,30,black object,0,20,14,0
+rings with an object inside,31,purple object,2,4,2,2
+rings with an object inside,32,gray object,4,4,4,4
+rings with an object inside,33,blue object,4,5,6,4
+rings with an object inside,34,yellow object,8,4,6,8
+rings with an object inside,35,green object,2,1,2,2
+rings with an object inside,36,magenta object,4,5,6,4
+rings with an object inside,37,green object,0,6,6,0
+rings with an object inside,38,yellow object,8,9,8,8
+rings with an object inside,39,red object,0,9,6,0
+rings with an object inside,40,yellow object,2,4,1,2
+rings with an object inside,41,red object,4,5,3,4
+rings with an object inside,42,green object,2,3,4,2
+rings with an object inside,43,cyan object,2,2,4,2
+rings with an object inside,44,blue object,4,3,3,4
+rings with an object inside,45,yellow object,0,0,0,0
+rings with an object inside,46,magenta object,2,10,11,2
+rings with an object inside,47,red object,0,2,1,0
+rings with an object inside,48,green object,2,2,3,2
+rings with an object inside,49,black object,2,2,3,2
+rings with an object inside,50,purple object,4,9,5,4
+rings with an object inside,51,black object,2,1,2,2
+rings with an object inside,52,green object,2,2,3,2
+rings with an object inside,53,yellow object,4,4,3,4
+rings with an object inside,54,white object,10,6,4,10
+rings with an object inside,55,green object,2,3,4,2
+rings with an object inside,56,purple object,6,8,6,6
+rings with an object inside,57,orange object,12,1,1,12
+rings with an object inside,58,gray object,0,4,2,0
+rings with an object inside,59,green object,6,4,5,6
+rings with an object inside,60,magenta object,6,10,7,6
+rings with an object inside,61,orange object,10,6,5,10
+rings with an object inside,62,blue object,2,3,3,2
+rings with an object inside,63,purple object,2,7,4,2
+rings with an object inside,64,orange object,0,2,2,0
+rings with an object inside,65,gray object,6,3,2,6
+rings with an object inside,66,white object,6,6,4,6
+rings with an object inside,67,black object,0,5,1,0
+rings with an object inside,68,blue object,6,3,3,6
+rings with an object inside,69,blue object,4,5,3,4
+rings with an object inside,70,white object,0,16,13,0
+rings with an object inside,71,gray object,0,4,2,0
+rings with an object inside,72,orange object,2,0,0,2
+rings with an object inside,73,blue object,2,5,3,2
+rings with an object inside,74,red object,4,2,4,4
+rings with an object inside,75,white object,0,0,0,0
+rings with an object inside,76,orange object,6,1,1,6
+rings with an object inside,77,magenta object,2,2,3,2
+rings with an object inside,78,red object,2,1,1,2
+rings with an object inside,79,purple object,4,6,4,4
+rings with an object inside,80,purple object,0,5,4,0
+rings with an object inside,81,gray object,0,3,3,0
+rings with an object inside,82,purple object,2,1,1,2
+rings with an object inside,83,orange object,8,4,4,8
+rings with an object inside,84,red object,0,6,4,0
+rings with an object inside,85,cyan object,12,8,7,12
+rings with an object inside,86,magenta object,0,1,1,0
+rings with an object inside,87,green object,4,1,1,4
+rings with an object inside,88,blue object,4,4,3,4
+rings with an object inside,89,yellow object,2,2,2,2
+rings with an object inside,90,black object,4,2,4,4
+rings with an object inside,91,white object,4,15,14,4
+rings with an object inside,92,cyan object,4,8,4,4
+rings with an object inside,93,orange object,2,1,1,2
+rings with an object inside,94,black object,4,8,5,4
+rings with an object inside,95,yellow object,2,4,5,2
+rings with an object inside,96,red object,6,3,4,6
+rings with an object inside,97,blue object,6,2,1,6
+rings with an object inside,98,orange object,2,1,1,2
+rings with an object inside,99,black object,2,9,9,2
+rings with an object inside,100,orange object,8,0,0,8
+rings with an object inside,101,blue object,0,0,0,0
+rings with an object inside,102,black object,6,8,7,6
+rings with an object inside,103,black object,4,12,6,4
+rings with an object inside,104,green object,4,2,3,4
+rings with an object inside,105,yellow object,0,0,0,0
+rings with an object inside,106,blue object,4,5,6,4
+rings with an object inside,107,red object,0,6,4,0
+rings with an object inside,108,orange object,10,1,1,10
+rings with an object inside,109,red object,2,4,3,2
+rings with an object inside,110,cyan object,4,8,7,4
+rings with an object inside,111,orange object,6,0,0,6
+rings with an object inside,112,magenta object,0,10,4,0
+rings with an object inside,113,purple object,2,4,2,2
+rings with an object inside,114,magenta object,4,4,7,4
+rings with an object inside,115,blue object,2,5,5,2
+rings with an object inside,116,yellow object,6,4,8,6
+rings with an object inside,117,purple object,2,1,1,2
+rings with an object inside,118,orange object,4,4,5,4
+rings with an object inside,119,yellow object,0,1,2,0
+rings with an object inside,120,blue object,6,7,7,6
+rings with an object inside,121,orange object,0,0,0,0
+rings with an object inside,122,black object,6,7,7,6
+rings with an object inside,123,green object,2,1,2,2
+rings with an object inside,124,white object,0,2,1,0
+rings with an object inside,125,gray object,2,13,3,2
+rings with an object inside,126,magenta object,2,4,4,2
+rings with an object inside,127,orange object,4,1,2,4
+rings with an object inside,128,black object,6,5,7,6
+rings with an object inside,129,orange object,0,0,0,0
+rings with an object inside,130,white object,0,1,1,0
+rings with an object inside,131,white object,8,11,11,8
+rings with an object inside,132,magenta object,0,4,4,0
+rings with an object inside,133,magenta object,2,1,2,2
+rings with an object inside,134,purple object,2,2,1,2
+rings with an object inside,135,gray object,4,8,7,4
+rings with an object inside,136,orange object,0,1,1,0
+rings with an object inside,137,magenta object,4,3,4,4
+rings with an object inside,138,cyan object,8,14,13,8
+rings with an object inside,139,blue object,4,5,4,4
+rings with an object inside,140,purple object,0,6,3,0
+rings with an object inside,141,black object,4,3,3,4
+rings with an object inside,142,orange object,8,0,0,8
+rings with an object inside,143,blue object,0,0,0,0
+rings with an object inside,144,purple object,2,2,2,2
+rings with an object inside,145,purple object,2,6,3,2
+rings with an object inside,146,orange object,2,1,1,2
+rings with an object inside,147,black object,4,3,3,4
+rings with an object inside,148,blue object,0,0,0,0
+rings with an object inside,149,magenta object,0,5,7,0
+rings with an object inside,150,orange object,4,2,2,4
+rings with an object inside,151,cyan object,0,2,2,0
+rings with an object inside,152,gray object,2,3,1,2
+rings with an object inside,153,yellow object,6,6,6,6
+rings with an object inside,154,orange object,2,2,1,2
+rings with an object inside,155,blue object,2,2,3,2
+rings with an object inside,156,red object,2,2,2,2
+rings with an object inside,157,red object,2,1,1,2
+rings with an object inside,158,cyan object,0,13,7,0
+rings with an object inside,159,gray object,0,6,8,0
+rings with an object inside,160,blue object,4,1,1,4
+rings with an object inside,161,magenta object,2,3,3,2
+rings with an object inside,162,purple object,2,6,4,2
+rings with an object inside,163,black object,2,4,4,2
+rings with an object inside,164,black object,0,14,11,0
+rings with an object inside,165,black object,6,4,5,6
+rings with an object inside,166,black object,0,0,0,0
+rings with an object inside,167,purple object,2,3,3,2
+rings with an object inside,168,white object,4,6,4,4
+rings with an object inside,169,black object,2,6,3,2
+rings with an object inside,170,blue object,8,3,1,8
+rings with an object inside,171,cyan object,6,10,9,6
+rings with an object inside,172,cyan object,2,2,2,2
+rings with an object inside,173,purple object,4,7,4,4
+rings with an object inside,174,gray object,4,7,3,4
+rings with an object inside,175,red object,4,4,3,4
+rings with an object inside,176,green object,2,1,2,2
+rings with an object inside,177,blue object,2,2,2,2
+rings with an object inside,178,black object,2,8,3,2
+rings with an object inside,179,white object,4,8,6,4
+rings with an object inside,180,green object,0,2,3,0
+rings with an object inside,181,purple object,4,8,8,4
+rings with an object inside,182,magenta object,0,0,0,0
+rings with an object inside,183,gray object,6,7,2,6
+rings with an object inside,184,black object,10,12,13,10
+rings with an object inside,185,cyan object,0,12,8,0
+rings with an object inside,186,cyan object,2,6,2,2
+rings with an object inside,187,green object,10,6,7,10
+rings with an object inside,188,blue object,4,3,4,4
+rings with an object inside,189,green object,0,0,0,0
+rings with an object inside,190,black object,4,4,7,4
+rings with an object inside,191,red object,6,4,4,6
+rings with an object inside,192,yellow object,4,4,6,4
+rings with an object inside,193,blue object,4,3,3,4
+rings with an object inside,194,orange object,0,1,1,0
+rings with an object inside,195,magenta object,2,2,4,2
+rings with an object inside,196,magenta object,0,1,1,0
+rings with an object inside,197,magenta object,2,1,2,2
+rings with an object inside,198,black object,2,1,2,2
+rings with an object inside,199,gray object,4,3,4,4
+"up to 2,500 small objects in all (counts to ~300)",0,white object,223,0,0,223
+"up to 2,500 small objects in all (counts to ~300)",1,cyan object,246,1,1,246
+"up to 2,500 small objects in all (counts to ~300)",2,cyan object,128,1,1,128
+"up to 2,500 small objects in all (counts to ~300)",3,green object,168,0,0,168
+"up to 2,500 small objects in all (counts to ~300)",4,magenta object,65,1,1,65
+"up to 2,500 small objects in all (counts to ~300)",5,black object,73,0,0,73
+"up to 2,500 small objects in all (counts to ~300)",6,red object,84,0,0,84
+"up to 2,500 small objects in all (counts to ~300)",7,orange object,254,0,0,254
+"up to 2,500 small objects in all (counts to ~300)",8,cyan object,159,1,1,159
+"up to 2,500 small objects in all (counts to ~300)",9,purple object,112,1,1,112
+"up to 2,500 small objects in all (counts to ~300)",10,yellow object,209,0,0,209
+"up to 2,500 small objects in all (counts to ~300)",11,blue object,55,1,1,55
+"up to 2,500 small objects in all (counts to ~300)",12,white object,31,2,2,31
+"up to 2,500 small objects in all (counts to ~300)",13,yellow object,221,0,0,221
+"up to 2,500 small objects in all (counts to ~300)",14,magenta object,200,1,1,200
+"up to 2,500 small objects in all (counts to ~300)",15,cyan object,52,1,1,52
+"up to 2,500 small objects in all (counts to ~300)",16,green object,122,0,0,122
+"up to 2,500 small objects in all (counts to ~300)",17,green object,76,0,0,76
+"up to 2,500 small objects in all (counts to ~300)",18,purple object,149,1,1,149
+"up to 2,500 small objects in all (counts to ~300)",19,black object,112,0,0,112
+"up to 2,500 small objects in all (counts to ~300)",20,black object,91,0,0,91
+"up to 2,500 small objects in all (counts to ~300)",21,yellow object,134,0,0,134
+"up to 2,500 small objects in all (counts to ~300)",22,white object,249,0,0,249
+"up to 2,500 small objects in all (counts to ~300)",23,gray object,218,0,0,218
+"up to 2,500 small objects in all (counts to ~300)",24,yellow object,37,6,6,37
+"up to 2,500 small objects in all (counts to ~300)",25,magenta object,196,1,1,196
+"up to 2,500 small objects in all (counts to ~300)",26,gray object,97,0,0,97
+"up to 2,500 small objects in all (counts to ~300)",27,blue object,173,0,0,173
+"up to 2,500 small objects in all (counts to ~300)",28,black object,148,0,0,148
+"up to 2,500 small objects in all (counts to ~300)",29,white object,22,17,16,22
+"up to 2,500 small objects in all (counts to ~300)",30,green object,52,0,0,52
+"up to 2,500 small objects in all (counts to ~300)",31,black object,182,0,0,182
+"up to 2,500 small objects in all (counts to ~300)",32,gray object,97,1,1,97
+"up to 2,500 small objects in all (counts to ~300)",33,purple object,34,1,1,34
+"up to 2,500 small objects in all (counts to ~300)",34,cyan object,125,1,1,125
+"up to 2,500 small objects in all (counts to ~300)",35,blue object,184,1,1,184
+"up to 2,500 small objects in all (counts to ~300)",36,gray object,172,0,0,172
+"up to 2,500 small objects in all (counts to ~300)",37,orange object,242,0,0,242
+"up to 2,500 small objects in all (counts to ~300)",38,blue object,127,1,1,127
+"up to 2,500 small objects in all (counts to ~300)",39,magenta object,113,1,1,113
+"up to 2,500 small objects in all (counts to ~300)",40,orange object,102,0,0,102
+"up to 2,500 small objects in all (counts to ~300)",41,purple object,142,1,1,142
+"up to 2,500 small objects in all (counts to ~300)",42,magenta object,181,2,2,181
+"up to 2,500 small objects in all (counts to ~300)",43,orange object,136,0,0,136
+"up to 2,500 small objects in all (counts to ~300)",44,white object,235,0,0,235
+"up to 2,500 small objects in all (counts to ~300)",45,white object,174,0,0,174
+"up to 2,500 small objects in all (counts to ~300)",46,purple object,92,1,1,92
+"up to 2,500 small objects in all (counts to ~300)",47,green object,13,0,0,13
+"up to 2,500 small objects in all (counts to ~300)",48,green object,222,0,0,222
+"up to 2,500 small objects in all (counts to ~300)",49,white object,3,4,3,3
+"up to 2,500 small objects in all (counts to ~300)",50,yellow object,185,0,0,185
+"up to 2,500 small objects in all (counts to ~300)",51,gray object,195,0,0,195
+"up to 2,500 small objects in all (counts to ~300)",52,white object,183,0,0,183
+"up to 2,500 small objects in all (counts to ~300)",53,red object,149,0,0,149
+"up to 2,500 small objects in all (counts to ~300)",54,cyan object,127,1,1,127
+"up to 2,500 small objects in all (counts to ~300)",55,magenta object,162,1,1,162
+"up to 2,500 small objects in all (counts to ~300)",56,red object,72,0,0,72
+"up to 2,500 small objects in all (counts to ~300)",57,red object,80,0,0,80
+"up to 2,500 small objects in all (counts to ~300)",58,red object,144,0,0,144
+"up to 2,500 small objects in all (counts to ~300)",59,orange object,239,0,0,239
+"up to 2,500 small objects in all (counts to ~300)",60,cyan object,34,1,1,34
+"up to 2,500 small objects in all (counts to ~300)",61,red object,212,0,0,212
+"up to 2,500 small objects in all (counts to ~300)",62,purple object,247,1,1,247
+"up to 2,500 small objects in all (counts to ~300)",63,orange object,66,0,0,66
+"up to 2,500 small objects in all (counts to ~300)",64,gray object,58,0,0,58
+"up to 2,500 small objects in all (counts to ~300)",65,white object,80,0,0,80
+"up to 2,500 small objects in all (counts to ~300)",66,blue object,93,1,1,93
+"up to 2,500 small objects in all (counts to ~300)",67,white object,233,0,0,233
+"up to 2,500 small objects in all (counts to ~300)",68,yellow object,149,0,0,149
+"up to 2,500 small objects in all (counts to ~300)",69,magenta object,210,1,1,210
+"up to 2,500 small objects in all (counts to ~300)",70,red object,112,0,0,112
+"up to 2,500 small objects in all (counts to ~300)",71,purple object,261,1,1,261
+"up to 2,500 small objects in all (counts to ~300)",72,green object,248,0,0,248
+"up to 2,500 small objects in all (counts to ~300)",73,black object,57,0,0,57
+"up to 2,500 small objects in all (counts to ~300)",74,green object,98,0,0,98
+"up to 2,500 small objects in all (counts to ~300)",75,green object,154,0,0,154
+"up to 2,500 small objects in all (counts to ~300)",76,cyan object,178,1,1,178
+"up to 2,500 small objects in all (counts to ~300)",77,green object,146,0,0,146
+"up to 2,500 small objects in all (counts to ~300)",78,purple object,85,1,1,85
+"up to 2,500 small objects in all (counts to ~300)",79,magenta object,181,2,1,181
+"up to 2,500 small objects in all (counts to ~300)",80,red object,180,0,0,180
+"up to 2,500 small objects in all (counts to ~300)",81,black object,130,0,0,130
+"up to 2,500 small objects in all (counts to ~300)",82,red object,18,3,3,18
+"up to 2,500 small objects in all (counts to ~300)",83,white object,100,0,0,100
+"up to 2,500 small objects in all (counts to ~300)",84,red object,10,23,14,10
+"up to 2,500 small objects in all (counts to ~300)",85,white object,260,0,0,260
+"up to 2,500 small objects in all (counts to ~300)",86,black object,2,6,4,2
+"up to 2,500 small objects in all (counts to ~300)",87,orange object,104,0,0,104
+"up to 2,500 small objects in all (counts to ~300)",88,gray object,66,0,0,66
+"up to 2,500 small objects in all (counts to ~300)",89,magenta object,179,1,1,179
+"up to 2,500 small objects in all (counts to ~300)",90,magenta object,7,10,5,7
+"up to 2,500 small objects in all (counts to ~300)",91,magenta object,202,1,1,202
+"up to 2,500 small objects in all (counts to ~300)",92,white object,56,0,0,56
+"up to 2,500 small objects in all (counts to ~300)",93,cyan object,240,1,1,240
+"up to 2,500 small objects in all (counts to ~300)",94,red object,212,0,0,212
+"up to 2,500 small objects in all (counts to ~300)",95,gray object,249,0,0,249
+"up to 2,500 small objects in all (counts to ~300)",96,green object,26,0,0,26
+"up to 2,500 small objects in all (counts to ~300)",97,magenta object,230,1,1,230
+"up to 2,500 small objects in all (counts to ~300)",98,gray object,55,0,0,55
+"up to 2,500 small objects in all (counts to ~300)",99,purple object,59,1,1,59
+"up to 2,500 small objects in all (counts to ~300)",100,magenta object,240,1,1,240
+"up to 2,500 small objects in all (counts to ~300)",101,purple object,152,1,1,152
+"up to 2,500 small objects in all (counts to ~300)",102,red object,103,0,0,103
+"up to 2,500 small objects in all (counts to ~300)",103,orange object,108,0,0,108
+"up to 2,500 small objects in all (counts to ~300)",104,white object,60,0,0,60
+"up to 2,500 small objects in all (counts to ~300)",105,yellow object,118,0,0,118
+"up to 2,500 small objects in all (counts to ~300)",106,gray object,116,0,0,116
+"up to 2,500 small objects in all (counts to ~300)",107,red object,41,0,0,41
+"up to 2,500 small objects in all (counts to ~300)",108,purple object,4,16,12,4
+"up to 2,500 small objects in all (counts to ~300)",109,blue object,176,1,1,176
+"up to 2,500 small objects in all (counts to ~300)",110,blue object,211,1,1,211
+"up to 2,500 small objects in all (counts to ~300)",111,white object,74,0,0,74
+"up to 2,500 small objects in all (counts to ~300)",112,cyan object,79,1,1,79
+"up to 2,500 small objects in all (counts to ~300)",113,black object,109,0,0,109
+"up to 2,500 small objects in all (counts to ~300)",114,cyan object,64,1,1,64
+"up to 2,500 small objects in all (counts to ~300)",115,red object,108,0,0,108
+"up to 2,500 small objects in all (counts to ~300)",116,white object,173,0,0,173
+"up to 2,500 small objects in all (counts to ~300)",117,orange object,62,0,0,62
+"up to 2,500 small objects in all (counts to ~300)",118,magenta object,25,15,8,25
+"up to 2,500 small objects in all (counts to ~300)",119,gray object,82,0,0,82
+"up to 2,500 small objects in all (counts to ~300)",120,gray object,167,0,0,167
+"up to 2,500 small objects in all (counts to ~300)",121,gray object,36,0,0,36
+"up to 2,500 small objects in all (counts to ~300)",122,gray object,13,1,1,13
+"up to 2,500 small objects in all (counts to ~300)",123,blue object,65,0,0,65
+"up to 2,500 small objects in all (counts to ~300)",124,purple object,90,1,1,90
+"up to 2,500 small objects in all (counts to ~300)",125,orange object,236,0,0,236
+"up to 2,500 small objects in all (counts to ~300)",126,purple object,7,20,12,7
+"up to 2,500 small objects in all (counts to ~300)",127,orange object,200,0,0,200
+"up to 2,500 small objects in all (counts to ~300)",128,magenta object,107,1,1,107
+"up to 2,500 small objects in all (counts to ~300)",129,yellow object,189,0,0,189
+"up to 2,500 small objects in all (counts to ~300)",130,black object,26,0,0,26
+"up to 2,500 small objects in all (counts to ~300)",131,orange object,112,0,0,112
+"up to 2,500 small objects in all (counts to ~300)",132,blue object,79,1,1,79
+"up to 2,500 small objects in all (counts to ~300)",133,green object,243,0,0,243
+"up to 2,500 small objects in all (counts to ~300)",134,orange object,42,0,0,42
+"up to 2,500 small objects in all (counts to ~300)",135,cyan object,231,1,1,231
+"up to 2,500 small objects in all (counts to ~300)",136,yellow object,2,3,1,2
+"up to 2,500 small objects in all (counts to ~300)",137,white object,143,0,0,143
+"up to 2,500 small objects in all (counts to ~300)",138,magenta object,183,1,1,183
+"up to 2,500 small objects in all (counts to ~300)",139,yellow object,198,0,0,198
+"up to 2,500 small objects in all (counts to ~300)",140,orange object,29,0,0,29
+"up to 2,500 small objects in all (counts to ~300)",141,black object,95,0,0,95
+"up to 2,500 small objects in all (counts to ~300)",142,magenta object,191,1,1,191
+"up to 2,500 small objects in all (counts to ~300)",143,orange object,167,0,0,167
+"up to 2,500 small objects in all (counts to ~300)",144,magenta object,94,3,1,94
+"up to 2,500 small objects in all (counts to ~300)",145,red object,138,0,0,138
+"up to 2,500 small objects in all (counts to ~300)",146,black object,157,0,0,157
+"up to 2,500 small objects in all (counts to ~300)",147,gray object,32,1,1,32
+"up to 2,500 small objects in all (counts to ~300)",148,orange object,230,0,0,230
+"up to 2,500 small objects in all (counts to ~300)",149,gray object,204,0,0,204
+"up to 2,500 small objects in all (counts to ~300)",150,green object,94,0,0,94
+"up to 2,500 small objects in all (counts to ~300)",151,white object,217,0,0,217
+"up to 2,500 small objects in all (counts to ~300)",152,cyan object,102,1,1,102
+"up to 2,500 small objects in all (counts to ~300)",153,purple object,56,1,1,56
+"up to 2,500 small objects in all (counts to ~300)",154,cyan object,102,1,1,102
+"up to 2,500 small objects in all (counts to ~300)",155,orange object,201,0,0,201
+"up to 2,500 small objects in all (counts to ~300)",156,white object,215,0,0,215
+"up to 2,500 small objects in all (counts to ~300)",157,orange object,160,0,0,160
+"up to 2,500 small objects in all (counts to ~300)",158,blue object,26,1,1,26
+"up to 2,500 small objects in all (counts to ~300)",159,red object,233,0,0,233
+"up to 2,500 small objects in all (counts to ~300)",160,purple object,19,13,4,19
+"up to 2,500 small objects in all (counts to ~300)",161,magenta object,48,1,1,48
+"up to 2,500 small objects in all (counts to ~300)",162,black object,153,0,0,153
+"up to 2,500 small objects in all (counts to ~300)",163,gray object,50,0,0,50
+"up to 2,500 small objects in all (counts to ~300)",164,cyan object,221,1,1,221
+"up to 2,500 small objects in all (counts to ~300)",165,black object,0,8,4,0
+"up to 2,500 small objects in all (counts to ~300)",166,yellow object,239,0,0,239
+"up to 2,500 small objects in all (counts to ~300)",167,magenta object,151,2,1,151
+"up to 2,500 small objects in all (counts to ~300)",168,blue object,159,1,1,159
+"up to 2,500 small objects in all (counts to ~300)",169,yellow object,148,0,0,148
+"up to 2,500 small objects in all (counts to ~300)",170,purple object,142,1,1,142
+"up to 2,500 small objects in all (counts to ~300)",171,gray object,55,0,0,55
+"up to 2,500 small objects in all (counts to ~300)",172,magenta object,53,1,1,53
+"up to 2,500 small objects in all (counts to ~300)",173,magenta object,201,1,1,201
+"up to 2,500 small objects in all (counts to ~300)",174,magenta object,101,3,1,101
+"up to 2,500 small objects in all (counts to ~300)",175,orange object,181,0,0,181
+"up to 2,500 small objects in all (counts to ~300)",176,purple object,180,1,1,180
+"up to 2,500 small objects in all (counts to ~300)",177,black object,31,23,13,31
+"up to 2,500 small objects in all (counts to ~300)",178,cyan object,124,1,1,124
+"up to 2,500 small objects in all (counts to ~300)",179,orange object,206,0,0,206
+"up to 2,500 small objects in all (counts to ~300)",180,white object,199,0,0,199
+"up to 2,500 small objects in all (counts to ~300)",181,cyan object,184,1,1,184
+"up to 2,500 small objects in all (counts to ~300)",182,yellow object,152,0,0,152
+"up to 2,500 small objects in all (counts to ~300)",183,green object,177,0,0,177
+"up to 2,500 small objects in all (counts to ~300)",184,magenta object,208,1,1,208
+"up to 2,500 small objects in all (counts to ~300)",185,red object,263,0,0,263
+"up to 2,500 small objects in all (counts to ~300)",186,blue object,72,1,1,72
+"up to 2,500 small objects in all (counts to ~300)",187,red object,63,0,0,63
+"up to 2,500 small objects in all (counts to ~300)",188,magenta object,152,1,1,152
+"up to 2,500 small objects in all (counts to ~300)",189,blue object,108,1,1,108
+"up to 2,500 small objects in all (counts to ~300)",190,orange object,115,0,0,115
+"up to 2,500 small objects in all (counts to ~300)",191,purple object,236,1,1,236
+"up to 2,500 small objects in all (counts to ~300)",192,magenta object,147,1,1,147
+"up to 2,500 small objects in all (counts to ~300)",193,white object,173,0,0,173
+"up to 2,500 small objects in all (counts to ~300)",194,cyan object,224,1,1,224
+"up to 2,500 small objects in all (counts to ~300)",195,purple object,55,3,2,55
+"up to 2,500 small objects in all (counts to ~300)",196,green object,142,0,0,142
+"up to 2,500 small objects in all (counts to ~300)",197,black object,88,0,0,88
+"up to 2,500 small objects in all (counts to ~300)",198,black object,106,0,0,106
+"up to 2,500 small objects in all (counts to ~300)",199,purple object,57,1,1,57
+image 512 x 512,0,purple object,3,3,2,3
+image 512 x 512,1,cyan object,3,5,5,3
+image 512 x 512,2,red object,0,1,1,0
+image 512 x 512,3,blue object,4,1,1,4
+image 512 x 512,4,black object,0,4,1,0
+image 512 x 512,5,blue object,1,4,4,1
+image 512 x 512,6,gray object,5,2,2,5
+image 512 x 512,7,blue object,0,3,3,0
+image 512 x 512,8,black object,3,1,1,3
+image 512 x 512,9,blue object,1,5,4,1
+image 512 x 512,10,magenta object,0,1,1,0
+image 512 x 512,11,cyan object,1,9,7,1
+image 512 x 512,12,cyan object,3,15,10,3
+image 512 x 512,13,red object,1,2,1,1
+image 512 x 512,14,purple object,2,4,3,2
+image 512 x 512,15,blue object,2,2,2,2
+image 512 x 512,16,gray object,0,7,5,0
+image 512 x 512,17,black object,2,2,2,2
+image 512 x 512,18,yellow object,1,1,1,1
+image 512 x 512,19,black object,1,3,1,1
+image 512 x 512,20,red object,0,2,1,0
+image 512 x 512,21,cyan object,0,4,3,0
+image 512 x 512,22,yellow object,0,2,2,0
+image 512 x 512,23,orange object,0,1,1,0
+image 512 x 512,24,cyan object,1,1,1,1
+image 512 x 512,25,gray object,3,1,1,3
+image 512 x 512,26,black object,2,2,2,2
+image 512 x 512,27,green object,8,7,6,8
+image 512 x 512,28,cyan object,2,6,4,2
+image 512 x 512,29,yellow object,2,1,1,2
+image 512 x 512,30,gray object,0,3,3,0
+image 512 x 512,31,white object,0,1,1,0
+image 512 x 512,32,green object,0,3,1,0
+image 512 x 512,33,white object,0,4,2,0
+image 512 x 512,34,gray object,4,2,1,4
+image 512 x 512,35,purple object,2,3,1,2
+image 512 x 512,36,blue object,3,6,2,3
+image 512 x 512,37,yellow object,3,4,4,3
+image 512 x 512,38,magenta object,0,2,1,0
+image 512 x 512,39,orange object,1,1,1,1
+image 512 x 512,40,white object,1,1,1,1
+image 512 x 512,41,cyan object,0,13,8,0
+image 512 x 512,42,yellow object,0,1,1,0
+image 512 x 512,43,green object,3,1,1,3
+image 512 x 512,44,red object,0,7,4,0
+image 512 x 512,45,purple object,1,4,4,1
+image 512 x 512,46,yellow object,1,1,1,1
+image 512 x 512,47,green object,4,4,4,4
+image 512 x 512,48,black object,0,5,4,0
+image 512 x 512,49,magenta object,2,1,1,2
+image 512 x 512,50,orange object,1,2,2,1
+image 512 x 512,51,cyan object,4,5,3,4
+image 512 x 512,52,red object,1,3,2,1
+image 512 x 512,53,black object,1,1,1,1
+image 512 x 512,54,black object,3,3,2,3
+image 512 x 512,55,white object,1,2,1,1
+image 512 x 512,56,purple object,0,5,3,0
+image 512 x 512,57,yellow object,2,2,2,2
+image 512 x 512,58,purple object,0,2,2,0
+image 512 x 512,59,red object,1,1,1,1
+image 512 x 512,60,blue object,1,5,1,1
+image 512 x 512,61,purple object,4,7,6,4
+image 512 x 512,62,black object,1,5,3,1
+image 512 x 512,63,white object,1,1,1,1
+image 512 x 512,64,magenta object,1,1,1,1
+image 512 x 512,65,white object,2,2,2,2
+image 512 x 512,66,orange object,0,0,0,0
+image 512 x 512,67,magenta object,0,2,2,0
+image 512 x 512,68,purple object,1,3,3,1
+image 512 x 512,69,white object,3,4,3,3
+image 512 x 512,70,magenta object,1,3,2,1
+image 512 x 512,71,gray object,5,3,3,5
+image 512 x 512,72,green object,2,2,2,2
+image 512 x 512,73,magenta object,0,3,2,0
+image 512 x 512,74,magenta object,0,1,1,0
+image 512 x 512,75,magenta object,0,1,1,0
+image 512 x 512,76,blue object,2,1,1,2
+image 512 x 512,77,white object,3,3,3,3
+image 512 x 512,78,black object,2,3,1,2
+image 512 x 512,79,orange object,0,0,0,0
+image 512 x 512,80,green object,1,2,1,1
+image 512 x 512,81,white object,1,7,4,1
+image 512 x 512,82,red object,0,4,3,0
+image 512 x 512,83,yellow object,2,5,5,2
+image 512 x 512,84,blue object,1,2,2,1
+image 512 x 512,85,black object,1,1,1,1
+image 512 x 512,86,green object,3,3,2,3
+image 512 x 512,87,white object,1,1,1,1
+image 512 x 512,88,white object,2,4,2,2
+image 512 x 512,89,yellow object,2,3,3,2
+image 512 x 512,90,green object,0,4,3,0
+image 512 x 512,91,purple object,0,1,1,0
+image 512 x 512,92,white object,1,3,3,1
+image 512 x 512,93,green object,1,1,1,1
+image 512 x 512,94,red object,1,2,2,1
+image 512 x 512,95,purple object,0,3,2,0
+image 512 x 512,96,yellow object,0,5,3,0
+image 512 x 512,97,yellow object,2,4,3,2
+image 512 x 512,98,magenta object,3,5,4,3
+image 512 x 512,99,magenta object,0,3,3,0
+image 512 x 512,100,blue object,3,8,3,3
+image 512 x 512,101,orange object,2,2,2,2
+image 512 x 512,102,purple object,4,2,1,4
+image 512 x 512,103,yellow object,2,3,2,2
+image 512 x 512,104,green object,2,2,2,2
+image 512 x 512,105,green object,1,1,1,1
+image 512 x 512,106,black object,0,12,7,0
+image 512 x 512,107,white object,0,0,0,0
+image 512 x 512,108,blue object,1,4,2,1
+image 512 x 512,109,purple object,4,4,3,4
+image 512 x 512,110,yellow object,2,2,1,2
+image 512 x 512,111,red object,2,1,1,2
+image 512 x 512,112,green object,2,2,2,2
+image 512 x 512,113,gray object,5,7,4,5
+image 512 x 512,114,green object,1,1,1,1
+image 512 x 512,115,cyan object,0,3,2,0
+image 512 x 512,116,gray object,0,1,1,0
+image 512 x 512,117,red object,0,4,4,0
+image 512 x 512,118,blue object,3,4,2,3
+image 512 x 512,119,black object,0,7,6,0
+image 512 x 512,120,purple object,3,2,1,3
+image 512 x 512,121,green object,3,3,3,3
+image 512 x 512,122,black object,0,5,4,0
+image 512 x 512,123,red object,2,1,1,2
+image 512 x 512,124,yellow object,2,1,1,2
+image 512 x 512,125,gray object,2,1,1,2
+image 512 x 512,126,orange object,4,1,1,4
+image 512 x 512,127,gray object,0,2,1,0
+image 512 x 512,128,white object,5,8,6,5
+image 512 x 512,129,blue object,1,2,2,1
+image 512 x 512,130,cyan object,3,10,6,3
+image 512 x 512,131,blue object,0,2,1,0
+image 512 x 512,132,cyan object,2,3,3,2
+image 512 x 512,133,yellow object,0,0,0,0
+image 512 x 512,134,black object,4,9,7,4
+image 512 x 512,135,black object,2,5,3,2
+image 512 x 512,136,cyan object,4,5,5,4
+image 512 x 512,137,green object,0,2,2,0
+image 512 x 512,138,gray object,3,3,2,3
+image 512 x 512,139,green object,3,2,2,3
+image 512 x 512,140,purple object,2,4,3,2
+image 512 x 512,141,black object,3,9,6,3
+image 512 x 512,142,blue object,1,1,1,1
+image 512 x 512,143,red object,2,2,1,2
+image 512 x 512,144,white object,0,2,2,0
+image 512 x 512,145,cyan object,5,4,3,5
+image 512 x 512,146,purple object,3,2,2,3
+image 512 x 512,147,orange object,0,1,1,0
+image 512 x 512,148,orange object,0,5,2,0
+image 512 x 512,149,purple object,0,2,1,0
+image 512 x 512,150,gray object,1,1,1,1
+image 512 x 512,151,blue object,0,3,1,0
+image 512 x 512,152,yellow object,0,7,4,0
+image 512 x 512,153,white object,1,1,1,1
+image 512 x 512,154,magenta object,0,0,0,0
+image 512 x 512,155,green object,0,6,4,0
+image 512 x 512,156,purple object,2,5,5,2
+image 512 x 512,157,blue object,1,3,2,1
+image 512 x 512,158,blue object,3,1,1,3
+image 512 x 512,159,yellow object,3,3,3,3
+image 512 x 512,160,white object,1,1,1,1
+image 512 x 512,161,yellow object,0,2,1,0
+image 512 x 512,162,cyan object,2,4,2,2
+image 512 x 512,163,gray object,0,1,1,0
+image 512 x 512,164,white object,0,10,6,0
+image 512 x 512,165,magenta object,2,2,1,2
+image 512 x 512,166,green object,1,8,5,1
+image 512 x 512,167,black object,0,0,0,0
+image 512 x 512,168,green object,3,3,3,3
+image 512 x 512,169,blue object,3,4,3,3
+image 512 x 512,170,yellow object,2,1,1,2
+image 512 x 512,171,cyan object,5,7,7,5
+image 512 x 512,172,blue object,0,3,2,0
+image 512 x 512,173,magenta object,2,2,1,2
+image 512 x 512,174,white object,2,1,1,2
+image 512 x 512,175,gray object,0,4,4,0
+image 512 x 512,176,orange object,1,1,1,1
+image 512 x 512,177,black object,0,2,2,0
+image 512 x 512,178,orange object,0,1,1,0
+image 512 x 512,179,gray object,2,2,2,2
+image 512 x 512,180,magenta object,2,2,1,2
+image 512 x 512,181,white object,3,2,2,3
+image 512 x 512,182,orange object,1,1,1,1
+image 512 x 512,183,blue object,0,1,1,0
+image 512 x 512,184,purple object,1,3,2,1
+image 512 x 512,185,blue object,2,2,2,2
+image 512 x 512,186,cyan object,2,2,1,2
+image 512 x 512,187,black object,0,3,3,0
+image 512 x 512,188,white object,1,13,6,1
+image 512 x 512,189,blue object,1,3,2,1
+image 512 x 512,190,black object,2,6,3,2
+image 512 x 512,191,cyan object,1,4,3,1
+image 512 x 512,192,white object,3,5,4,3
+image 512 x 512,193,black object,3,3,2,3
+image 512 x 512,194,green object,1,1,1,1
+image 512 x 512,195,black object,1,2,2,1
+image 512 x 512,196,orange object,0,1,1,0
+image 512 x 512,197,cyan object,0,3,1,0
+image 512 x 512,198,blue object,6,6,5,6
+image 512 x 512,199,blue object,0,0,0,0
+image 201 x 333,0,yellow object,2,2,2,2
+image 201 x 333,1,orange object,1,0,0,1
+image 201 x 333,2,magenta object,1,8,7,1
+image 201 x 333,3,black object,2,2,1,2
+image 201 x 333,4,gray object,0,8,5,0
+image 201 x 333,5,blue object,2,8,6,2
+image 201 x 333,6,white object,0,5,4,0
+image 201 x 333,7,green object,0,4,4,0
+image 201 x 333,8,purple object,0,1,1,0
+image 201 x 333,9,yellow object,0,4,3,0
+image 201 x 333,10,magenta object,2,2,2,2
+image 201 x 333,11,blue object,3,3,2,3
+image 201 x 333,12,green object,0,3,2,0
+image 201 x 333,13,blue object,0,1,1,0
+image 201 x 333,14,green object,4,4,3,4
+image 201 x 333,15,cyan object,2,2,2,2
+image 201 x 333,16,magenta object,1,3,2,1
+image 201 x 333,17,purple object,1,2,2,1
+image 201 x 333,18,magenta object,4,3,3,4
+image 201 x 333,19,blue object,0,3,2,0
+image 201 x 333,20,black object,3,4,3,3
+image 201 x 333,21,purple object,1,1,1,1
+image 201 x 333,22,blue object,1,2,2,1
+image 201 x 333,23,gray object,1,3,2,1
+image 201 x 333,24,red object,0,2,1,0
+image 201 x 333,25,white object,1,1,1,1
+image 201 x 333,26,gray object,1,8,6,1
+image 201 x 333,27,white object,0,7,4,0
+image 201 x 333,28,red object,3,3,3,3
+image 201 x 333,29,green object,3,3,3,3
+image 201 x 333,30,yellow object,1,1,1,1
+image 201 x 333,31,black object,4,5,4,4
+image 201 x 333,32,orange object,0,0,0,0
+image 201 x 333,33,white object,2,2,2,2
+image 201 x 333,34,purple object,4,4,2,4
+image 201 x 333,35,black object,2,2,2,2
+image 201 x 333,36,orange object,0,0,0,0
+image 201 x 333,37,magenta object,2,2,2,2
+image 201 x 333,38,orange object,0,3,2,0
+image 201 x 333,39,white object,1,1,1,1
+image 201 x 333,40,magenta object,1,3,3,1
+image 201 x 333,41,blue object,0,5,2,0
+image 201 x 333,42,magenta object,0,4,4,0
+image 201 x 333,43,white object,3,3,2,3
+image 201 x 333,44,blue object,0,1,1,0
+image 201 x 333,45,purple object,0,2,2,0
+image 201 x 333,46,red object,0,2,1,0
+image 201 x 333,47,magenta object,0,1,1,0
+image 201 x 333,48,magenta object,0,0,0,0
+image 201 x 333,49,green object,4,4,3,4
+image 201 x 333,50,gray object,0,6,5,0
+image 201 x 333,51,magenta object,2,4,4,2
+image 201 x 333,52,yellow object,1,1,1,1
+image 201 x 333,53,black object,1,2,1,1
+image 201 x 333,54,white object,2,2,1,2
+image 201 x 333,55,yellow object,0,0,0,0
+image 201 x 333,56,white object,1,2,1,1
+image 201 x 333,57,orange object,2,1,1,2
+image 201 x 333,58,green object,1,1,1,1
+image 201 x 333,59,green object,1,3,2,1
+image 201 x 333,60,blue object,6,8,8,6
+image 201 x 333,61,gray object,1,4,4,1
+image 201 x 333,62,red object,0,1,1,0
+image 201 x 333,63,blue object,2,2,1,2
+image 201 x 333,64,green object,0,1,1,0
+image 201 x 333,65,black object,1,2,1,1
+image 201 x 333,66,orange object,0,0,0,0
+image 201 x 333,67,magenta object,2,2,2,2
+image 201 x 333,68,black object,1,3,2,1
+image 201 x 333,69,red object,0,3,3,0
+image 201 x 333,70,magenta object,2,5,5,2
+image 201 x 333,71,green object,0,2,2,0
+image 201 x 333,72,gray object,0,8,5,0
+image 201 x 333,73,cyan object,2,6,5,2
+image 201 x 333,74,black object,1,4,3,1
+image 201 x 333,75,magenta object,2,1,1,2
+image 201 x 333,76,orange object,2,6,4,2
+image 201 x 333,77,blue object,1,1,1,1
+image 201 x 333,78,red object,3,2,2,3
+image 201 x 333,79,red object,2,3,2,2
+image 201 x 333,80,orange object,0,0,0,0
+image 201 x 333,81,red object,1,2,1,1
+image 201 x 333,82,purple object,0,2,2,0
+image 201 x 333,83,green object,3,3,2,3
+image 201 x 333,84,green object,1,1,1,1
+image 201 x 333,85,black object,3,3,3,3
+image 201 x 333,86,purple object,0,1,1,0
+image 201 x 333,87,cyan object,1,2,2,1
+image 201 x 333,88,gray object,1,5,3,1
+image 201 x 333,89,magenta object,0,0,0,0
+image 201 x 333,90,blue object,3,5,4,3
+image 201 x 333,91,yellow object,0,2,2,0
+image 201 x 333,92,gray object,4,4,3,4
+image 201 x 333,93,blue object,2,7,4,2
+image 201 x 333,94,cyan object,3,4,3,3
+image 201 x 333,95,gray object,4,6,3,4
+image 201 x 333,96,blue object,0,1,1,0
+image 201 x 333,97,blue object,5,5,4,5
+image 201 x 333,98,white object,1,2,2,1
+image 201 x 333,99,green object,0,0,0,0
+image 201 x 333,100,purple object,1,1,1,1
+image 201 x 333,101,gray object,2,2,2,2
+image 201 x 333,102,white object,2,2,1,2
+image 201 x 333,103,yellow object,4,4,4,4
+image 201 x 333,104,black object,1,2,1,1
+image 201 x 333,105,white object,1,1,1,1
+image 201 x 333,106,cyan object,0,2,2,0
+image 201 x 333,107,yellow object,1,1,2,1
+image 201 x 333,108,white object,6,6,4,6
+image 201 x 333,109,gray object,1,5,4,1
+image 201 x 333,110,orange object,1,1,1,1
+image 201 x 333,111,red object,2,2,3,2
+image 201 x 333,112,yellow object,2,2,2,2
+image 201 x 333,113,gray object,2,3,1,2
+image 201 x 333,114,gray object,1,5,2,1
+image 201 x 333,115,green object,0,1,1,0
+image 201 x 333,116,yellow object,1,1,1,1
+image 201 x 333,117,white object,2,2,2,2
+image 201 x 333,118,green object,3,3,3,3
+image 201 x 333,119,black object,1,4,2,1
+image 201 x 333,120,red object,2,2,1,2
+image 201 x 333,121,yellow object,3,3,2,3
+image 201 x 333,122,magenta object,2,3,2,2
+image 201 x 333,123,gray object,2,1,1,2
+image 201 x 333,124,orange object,1,1,1,1
+image 201 x 333,125,yellow object,0,1,1,0
+image 201 x 333,126,orange object,2,1,1,2
+image 201 x 333,127,magenta object,2,5,3,2
+image 201 x 333,128,blue object,1,7,3,1
+image 201 x 333,129,red object,1,2,1,1
+image 201 x 333,130,green object,1,1,1,1
+image 201 x 333,131,green object,0,4,3,0
+image 201 x 333,132,gray object,3,12,7,3
+image 201 x 333,133,white object,0,9,6,0
+image 201 x 333,134,cyan object,0,3,3,0
+image 201 x 333,135,black object,3,4,1,3
+image 201 x 333,136,black object,2,9,5,2
+image 201 x 333,137,orange object,1,2,2,1
+image 201 x 333,138,red object,2,3,3,2
+image 201 x 333,139,orange object,0,1,1,0
+image 201 x 333,140,red object,0,1,1,0
+image 201 x 333,141,black object,1,4,2,1
+image 201 x 333,142,white object,1,4,2,1
+image 201 x 333,143,black object,0,6,4,0
+image 201 x 333,144,purple object,0,0,0,0
+image 201 x 333,145,yellow object,0,2,2,0
+image 201 x 333,146,purple object,0,3,2,0
+image 201 x 333,147,cyan object,0,1,1,0
+image 201 x 333,148,purple object,2,3,3,2
+image 201 x 333,149,magenta object,2,3,2,2
+image 201 x 333,150,gray object,1,5,1,1
+image 201 x 333,151,red object,3,3,3,3
+image 201 x 333,152,purple object,2,3,1,2
+image 201 x 333,153,red object,3,5,4,3
+image 201 x 333,154,orange object,2,1,1,2
+image 201 x 333,155,white object,1,5,1,1
+image 201 x 333,156,blue object,0,3,1,0
+image 201 x 333,157,red object,3,3,2,3
+image 201 x 333,158,white object,0,3,2,0
+image 201 x 333,159,orange object,0,0,0,0
+image 201 x 333,160,orange object,0,2,2,0
+image 201 x 333,161,magenta object,0,0,0,0
+image 201 x 333,162,white object,0,0,0,0
+image 201 x 333,163,purple object,1,1,1,1
+image 201 x 333,164,gray object,1,5,3,1
+image 201 x 333,165,purple object,0,3,3,0
+image 201 x 333,166,white object,1,1,1,1
+image 201 x 333,167,green object,0,1,1,0
+image 201 x 333,168,red object,2,1,1,2
+image 201 x 333,169,blue object,1,5,4,1
+image 201 x 333,170,blue object,0,1,1,0
+image 201 x 333,171,white object,0,0,0,0
+image 201 x 333,172,red object,1,1,1,1
+image 201 x 333,173,white object,1,4,2,1
+image 201 x 333,174,green object,0,0,0,0
+image 201 x 333,175,yellow object,2,2,2,2
+image 201 x 333,176,cyan object,5,9,8,5
+image 201 x 333,177,black object,1,3,3,1
+image 201 x 333,178,white object,1,3,2,1
+image 201 x 333,179,black object,0,2,1,0
+image 201 x 333,180,cyan object,0,2,2,0
+image 201 x 333,181,yellow object,4,4,3,4
+image 201 x 333,182,green object,2,2,2,2
+image 201 x 333,183,purple object,2,2,1,2
+image 201 x 333,184,black object,0,4,2,0
+image 201 x 333,185,cyan object,0,6,6,0
+image 201 x 333,186,white object,0,1,1,0
+image 201 x 333,187,blue object,0,0,0,0
+image 201 x 333,188,gray object,2,7,6,2
+image 201 x 333,189,blue object,3,3,2,3
+image 201 x 333,190,magenta object,1,2,2,1
+image 201 x 333,191,white object,0,0,0,0
+image 201 x 333,192,purple object,0,2,1,0
+image 201 x 333,193,red object,4,3,2,4
+image 201 x 333,194,gray object,1,5,2,1
+image 201 x 333,195,green object,2,2,2,2
+image 201 x 333,196,purple object,2,3,3,2
+image 201 x 333,197,black object,1,8,3,1
+image 201 x 333,198,green object,3,1,1,3
+image 201 x 333,199,cyan object,1,2,1,1
+"random tangled blobs, truth from flood fill",0,gray object,179,0,0,179
+"random tangled blobs, truth from flood fill",1,white object,17,0,0,17
+"random tangled blobs, truth from flood fill",2,white object,523,0,0,523
+"random tangled blobs, truth from flood fill",3,blue object,5,1,1,5
+"random tangled blobs, truth from flood fill",4,yellow object,6,0,0,6
+"random tangled blobs, truth from flood fill",5,blue object,90,1,1,90
+"random tangled blobs, truth from flood fill",6,red object,238,0,0,238
+"random tangled blobs, truth from flood fill",7,cyan object,15,1,1,15
+"random tangled blobs, truth from flood fill",8,cyan object,33,1,1,33
+"random tangled blobs, truth from flood fill",9,green object,150,0,0,150
+"random tangled blobs, truth from flood fill",10,cyan object,34,2,2,34
+"random tangled blobs, truth from flood fill",11,blue object,39,1,1,39
+"random tangled blobs, truth from flood fill",12,black object,11,0,0,11
+"random tangled blobs, truth from flood fill",13,red object,72,0,0,72
+"random tangled blobs, truth from flood fill",14,gray object,90,0,0,90
+"random tangled blobs, truth from flood fill",15,magenta object,94,3,1,94
+"random tangled blobs, truth from flood fill",16,yellow object,20,0,0,20
+"random tangled blobs, truth from flood fill",17,cyan object,723,1,1,723
+"random tangled blobs, truth from flood fill",18,blue object,930,1,1,930
+"random tangled blobs, truth from flood fill",19,green object,443,0,0,443
+"random tangled blobs, truth from flood fill",20,yellow object,8,0,0,8
+"random tangled blobs, truth from flood fill",21,purple object,2,1,1,2
+"random tangled blobs, truth from flood fill",22,green object,6,0,0,6
+"random tangled blobs, truth from flood fill",23,magenta object,369,6,3,369
+"random tangled blobs, truth from flood fill",24,magenta object,22,1,1,22
+"random tangled blobs, truth from flood fill",25,orange object,423,0,0,423
+"random tangled blobs, truth from flood fill",26,green object,199,0,0,199
+"random tangled blobs, truth from flood fill",27,white object,418,0,0,418
+"random tangled blobs, truth from flood fill",28,cyan object,164,1,1,164
+"random tangled blobs, truth from flood fill",29,green object,62,0,0,62
+"random tangled blobs, truth from flood fill",30,white object,15,0,0,15
+"random tangled blobs, truth from flood fill",31,purple object,39,1,1,39
+"random tangled blobs, truth from flood fill",32,white object,173,0,0,173
+"random tangled blobs, truth from flood fill",33,orange object,133,0,0,133
+"random tangled blobs, truth from flood fill",34,magenta object,187,16,9,187
+"random tangled blobs, truth from flood fill",35,cyan object,161,8,4,161
+"random tangled blobs, truth from flood fill",36,gray object,36,0,0,36
+"random tangled blobs, truth from flood fill",37,orange object,127,0,0,127
+"random tangled blobs, truth from flood fill",38,black object,99,0,0,99
+"random tangled blobs, truth from flood fill",39,green object,122,0,0,122
+"random tangled blobs, truth from flood fill",40,black object,11,0,0,11
+"random tangled blobs, truth from flood fill",41,blue object,8,1,1,8
+"random tangled blobs, truth from flood fill",42,purple object,78,1,1,78
+"random tangled blobs, truth from flood fill",43,white object,172,0,0,172
+"random tangled blobs, truth from flood fill",44,orange object,8,0,0,8
+"random tangled blobs, truth from flood fill",45,red object,217,4,4,217
+"random tangled blobs, truth from flood fill",46,white object,20,0,0,20
+"random tangled blobs, truth from flood fill",47,black object,198,0,0,198
+"random tangled blobs, truth from flood fill",48,green object,164,9,2,164
+"random tangled blobs, truth from flood fill",49,gray object,419,0,0,419
+"random tangled blobs, truth from flood fill",50,orange object,49,0,0,49
+"random tangled blobs, truth from flood fill",51,green object,205,13,5,205
+"random tangled blobs, truth from flood fill",52,blue object,141,1,1,141
+"random tangled blobs, truth from flood fill",53,magenta object,237,11,4,237
+"random tangled blobs, truth from flood fill",54,white object,413,0,0,413
+"random tangled blobs, truth from flood fill",55,black object,240,0,0,240
+"random tangled blobs, truth from flood fill",56,green object,95,0,0,95
+"random tangled blobs, truth from flood fill",57,purple object,130,2,1,130
+"random tangled blobs, truth from flood fill",58,yellow object,60,0,0,60
+"random tangled blobs, truth from flood fill",59,gray object,177,0,0,177
+"random tangled blobs, truth from flood fill",60,blue object,233,1,1,233
+"random tangled blobs, truth from flood fill",61,orange object,139,0,0,139
+"random tangled blobs, truth from flood fill",62,magenta object,120,3,3,120
+"random tangled blobs, truth from flood fill",63,red object,14,0,0,14
+"random tangled blobs, truth from flood fill",64,blue object,121,1,1,121
+"random tangled blobs, truth from flood fill",65,red object,72,0,0,72
+"random tangled blobs, truth from flood fill",66,purple object,2,1,1,2
+"random tangled blobs, truth from flood fill",67,black object,218,0,0,218
+"random tangled blobs, truth from flood fill",68,magenta object,161,33,17,161
+"random tangled blobs, truth from flood fill",69,black object,392,0,0,392
+"random tangled blobs, truth from flood fill",70,green object,393,0,0,393
+"random tangled blobs, truth from flood fill",71,gray object,355,0,0,355
+"random tangled blobs, truth from flood fill",72,red object,34,0,0,34
+"random tangled blobs, truth from flood fill",73,magenta object,386,1,1,386
+"random tangled blobs, truth from flood fill",74,orange object,176,0,0,176
+"random tangled blobs, truth from flood fill",75,yellow object,252,0,0,252
+"random tangled blobs, truth from flood fill",76,gray object,16,0,0,16
+"random tangled blobs, truth from flood fill",77,magenta object,6,1,1,6
+"random tangled blobs, truth from flood fill",78,white object,178,0,0,178
+"random tangled blobs, truth from flood fill",79,red object,27,0,0,27
+"random tangled blobs, truth from flood fill",80,blue object,392,1,1,392
+"random tangled blobs, truth from flood fill",81,magenta object,156,13,6,156
+"random tangled blobs, truth from flood fill",82,magenta object,28,1,1,28
+"random tangled blobs, truth from flood fill",83,orange object,72,0,0,72
+"random tangled blobs, truth from flood fill",84,black object,441,0,0,441
+"random tangled blobs, truth from flood fill",85,white object,53,0,0,53
+"random tangled blobs, truth from flood fill",86,purple object,177,1,1,177
+"random tangled blobs, truth from flood fill",87,purple object,157,1,1,157
+"random tangled blobs, truth from flood fill",88,purple object,431,1,1,431
+"random tangled blobs, truth from flood fill",89,red object,7,0,0,7
+"random tangled blobs, truth from flood fill",90,orange object,147,0,0,147
+"random tangled blobs, truth from flood fill",91,yellow object,102,0,0,102
+"random tangled blobs, truth from flood fill",92,red object,118,0,0,118
+"random tangled blobs, truth from flood fill",93,black object,172,0,0,172
+"random tangled blobs, truth from flood fill",94,red object,237,1,1,237
+"random tangled blobs, truth from flood fill",95,magenta object,14,1,1,14
+"random tangled blobs, truth from flood fill",96,yellow object,877,0,0,877
+"random tangled blobs, truth from flood fill",97,black object,200,0,0,200
+"random tangled blobs, truth from flood fill",98,yellow object,168,0,0,168
+"random tangled blobs, truth from flood fill",99,cyan object,51,1,1,51
+"random tangled blobs, truth from flood fill",100,white object,278,0,0,278
+"random tangled blobs, truth from flood fill",101,yellow object,376,0,0,376
+"random tangled blobs, truth from flood fill",102,yellow object,248,0,0,248
+"random tangled blobs, truth from flood fill",103,gray object,9,0,0,9
+"random tangled blobs, truth from flood fill",104,white object,42,0,0,42
+"random tangled blobs, truth from flood fill",105,blue object,299,1,1,299
+"random tangled blobs, truth from flood fill",106,white object,170,0,0,170
+"random tangled blobs, truth from flood fill",107,gray object,157,0,0,157
+"random tangled blobs, truth from flood fill",108,blue object,146,1,1,146
+"random tangled blobs, truth from flood fill",109,green object,170,0,0,170
+"random tangled blobs, truth from flood fill",110,purple object,750,0,0,750
+"random tangled blobs, truth from flood fill",111,white object,6,0,0,6
+"random tangled blobs, truth from flood fill",112,white object,130,0,0,130
+"random tangled blobs, truth from flood fill",113,green object,34,0,0,34
+"random tangled blobs, truth from flood fill",114,cyan object,242,1,1,242
+"random tangled blobs, truth from flood fill",115,orange object,620,0,0,620
+"random tangled blobs, truth from flood fill",116,magenta object,160,5,3,160
+"random tangled blobs, truth from flood fill",117,purple object,229,0,0,229
+"random tangled blobs, truth from flood fill",118,yellow object,161,0,0,161
+"random tangled blobs, truth from flood fill",119,gray object,33,0,0,33
+"random tangled blobs, truth from flood fill",120,red object,881,0,0,881
+"random tangled blobs, truth from flood fill",121,blue object,8,1,1,8
+"random tangled blobs, truth from flood fill",122,green object,8,0,0,8
+"random tangled blobs, truth from flood fill",123,cyan object,138,30,21,138
+"random tangled blobs, truth from flood fill",124,red object,466,1,1,466
+"random tangled blobs, truth from flood fill",125,magenta object,11,1,1,11
+"random tangled blobs, truth from flood fill",126,purple object,171,1,1,171
+"random tangled blobs, truth from flood fill",127,blue object,56,0,0,56
+"random tangled blobs, truth from flood fill",128,yellow object,182,0,0,182
+"random tangled blobs, truth from flood fill",129,white object,421,0,0,421
+"random tangled blobs, truth from flood fill",130,black object,572,0,0,572
+"random tangled blobs, truth from flood fill",131,magenta object,3,1,1,3
+"random tangled blobs, truth from flood fill",132,red object,881,1,1,881
+"random tangled blobs, truth from flood fill",133,white object,33,0,0,33
+"random tangled blobs, truth from flood fill",134,magenta object,10,1,1,10
+"random tangled blobs, truth from flood fill",135,blue object,29,1,1,29
+"random tangled blobs, truth from flood fill",136,yellow object,233,1,1,233
+"random tangled blobs, truth from flood fill",137,red object,89,0,0,89
+"random tangled blobs, truth from flood fill",138,magenta object,435,1,1,435
+"random tangled blobs, truth from flood fill",139,red object,565,0,0,565
+"random tangled blobs, truth from flood fill",140,cyan object,585,1,1,585
+"random tangled blobs, truth from flood fill",141,white object,39,0,0,39
+"random tangled blobs, truth from flood fill",142,purple object,208,0,0,208
+"random tangled blobs, truth from flood fill",143,magenta object,63,1,1,63
+"random tangled blobs, truth from flood fill",144,cyan object,246,4,1,246
+"random tangled blobs, truth from flood fill",145,cyan object,35,1,1,35
+"random tangled blobs, truth from flood fill",146,black object,23,0,0,23
+"random tangled blobs, truth from flood fill",147,purple object,18,1,1,18
+"random tangled blobs, truth from flood fill",148,blue object,340,1,1,340
+"random tangled blobs, truth from flood fill",149,purple object,110,1,1,110
+"random tangled blobs, truth from flood fill",150,yellow object,117,0,0,117
+"random tangled blobs, truth from flood fill",151,purple object,127,1,1,127
+"random tangled blobs, truth from flood fill",152,orange object,12,0,0,12
+"random tangled blobs, truth from flood fill",153,magenta object,11,1,1,11
+"random tangled blobs, truth from flood fill",154,gray object,111,0,0,111
+"random tangled blobs, truth from flood fill",155,black object,128,12,8,128
+"random tangled blobs, truth from flood fill",156,orange object,63,0,0,63
+"random tangled blobs, truth from flood fill",157,cyan object,422,1,1,422
+"random tangled blobs, truth from flood fill",158,black object,16,0,0,16
+"random tangled blobs, truth from flood fill",159,green object,140,0,0,140
+"random tangled blobs, truth from flood fill",160,gray object,139,0,0,139
+"random tangled blobs, truth from flood fill",161,gray object,845,0,0,845
+"random tangled blobs, truth from flood fill",162,cyan object,311,1,1,311
+"random tangled blobs, truth from flood fill",163,red object,684,1,1,684
+"random tangled blobs, truth from flood fill",164,white object,9,0,0,9
+"random tangled blobs, truth from flood fill",165,orange object,109,0,0,109
+"random tangled blobs, truth from flood fill",166,red object,4,0,0,4
+"random tangled blobs, truth from flood fill",167,purple object,773,1,1,773
+"random tangled blobs, truth from flood fill",168,white object,695,0,0,695
+"random tangled blobs, truth from flood fill",169,orange object,430,0,0,430
+"random tangled blobs, truth from flood fill",170,blue object,246,0,0,246
+"random tangled blobs, truth from flood fill",171,blue object,246,1,1,246
+"random tangled blobs, truth from flood fill",172,blue object,773,1,1,773
+"random tangled blobs, truth from flood fill",173,blue object,225,1,1,225
+"random tangled blobs, truth from flood fill",174,yellow object,899,0,0,899
+"random tangled blobs, truth from flood fill",175,purple object,928,1,1,928
+"random tangled blobs, truth from flood fill",176,black object,149,0,0,149
+"random tangled blobs, truth from flood fill",177,black object,16,0,0,16
+"random tangled blobs, truth from flood fill",178,cyan object,116,2,1,116
+"random tangled blobs, truth from flood fill",179,cyan object,27,1,1,27
+"random tangled blobs, truth from flood fill",180,red object,164,1,1,164
+"random tangled blobs, truth from flood fill",181,white object,30,0,0,30
+"random tangled blobs, truth from flood fill",182,green object,505,0,0,505
+"random tangled blobs, truth from flood fill",183,cyan object,96,1,1,96
+"random tangled blobs, truth from flood fill",184,orange object,42,0,0,42
+"random tangled blobs, truth from flood fill",185,yellow object,402,0,0,402
+"random tangled blobs, truth from flood fill",186,blue object,124,1,1,124
+"random tangled blobs, truth from flood fill",187,green object,185,0,0,185
+"random tangled blobs, truth from flood fill",188,gray object,412,0,0,412
+"random tangled blobs, truth from flood fill",189,orange object,17,0,0,17
+"random tangled blobs, truth from flood fill",190,purple object,295,3,3,295
+"random tangled blobs, truth from flood fill",191,white object,35,0,0,35
+"random tangled blobs, truth from flood fill",192,magenta object,158,15,7,158
+"random tangled blobs, truth from flood fill",193,blue object,906,1,1,906
+"random tangled blobs, truth from flood fill",194,cyan object,149,1,1,149
+"random tangled blobs, truth from flood fill",195,magenta object,799,1,1,799
+"random tangled blobs, truth from flood fill",196,green object,539,0,0,539
+"random tangled blobs, truth from flood fill",197,purple object,248,1,1,248
+"random tangled blobs, truth from flood fill",198,yellow object,450,0,0,450
+"random tangled blobs, truth from flood fill",199,white object,10,0,0,10
+"photo-like colour gradients, truth from flood fill",0,gray object,365,0,0,365
+"photo-like colour gradients, truth from flood fill",1,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",2,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",3,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",4,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",5,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",6,purple object,10,2,2,10
+"photo-like colour gradients, truth from flood fill",7,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",8,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",9,gray object,70,0,0,70
+"photo-like colour gradients, truth from flood fill",10,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",11,gray object,364,0,0,364
+"photo-like colour gradients, truth from flood fill",12,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",13,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",14,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",15,gray object,103,0,0,103
+"photo-like colour gradients, truth from flood fill",16,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",17,gray object,525,0,0,525
+"photo-like colour gradients, truth from flood fill",18,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",19,purple object,6,3,3,6
+"photo-like colour gradients, truth from flood fill",20,gray object,99,0,0,99
+"photo-like colour gradients, truth from flood fill",21,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",22,purple object,13,3,3,13
+"photo-like colour gradients, truth from flood fill",23,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",24,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",25,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",26,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",27,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",28,purple object,14,4,4,14
+"photo-like colour gradients, truth from flood fill",29,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",30,purple object,17,5,4,17
+"photo-like colour gradients, truth from flood fill",31,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",32,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",33,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",34,purple object,11,1,1,11
+"photo-like colour gradients, truth from flood fill",35,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",36,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",37,purple object,8,1,1,8
+"photo-like colour gradients, truth from flood fill",38,gray object,127,0,0,127
+"photo-like colour gradients, truth from flood fill",39,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",40,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",41,purple object,16,5,3,16
+"photo-like colour gradients, truth from flood fill",42,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",43,purple object,3,1,1,3
+"photo-like colour gradients, truth from flood fill",44,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",45,gray object,535,0,0,535
+"photo-like colour gradients, truth from flood fill",46,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",47,purple object,6,0,0,6
+"photo-like colour gradients, truth from flood fill",48,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",49,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",50,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",51,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",52,gray object,147,0,0,147
+"photo-like colour gradients, truth from flood fill",53,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",54,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",55,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",56,gray object,115,0,0,115
+"photo-like colour gradients, truth from flood fill",57,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",58,purple object,11,1,1,11
+"photo-like colour gradients, truth from flood fill",59,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",60,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",61,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",62,gray object,169,0,0,169
+"photo-like colour gradients, truth from flood fill",63,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",64,gray object,239,0,0,239
+"photo-like colour gradients, truth from flood fill",65,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",66,purple object,29,1,1,29
+"photo-like colour gradients, truth from flood fill",67,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",68,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",69,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",70,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",71,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",72,gray object,125,0,0,125
+"photo-like colour gradients, truth from flood fill",73,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",74,gray object,96,0,0,96
+"photo-like colour gradients, truth from flood fill",75,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",76,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",77,gray object,110,0,0,110
+"photo-like colour gradients, truth from flood fill",78,gray object,157,0,0,157
+"photo-like colour gradients, truth from flood fill",79,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",80,gray object,100,0,0,100
+"photo-like colour gradients, truth from flood fill",81,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",82,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",83,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",84,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",85,gray object,152,0,0,152
+"photo-like colour gradients, truth from flood fill",86,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",87,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",88,purple object,7,2,2,7
+"photo-like colour gradients, truth from flood fill",89,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",90,purple object,6,3,3,6
+"photo-like colour gradients, truth from flood fill",91,purple object,3,1,1,3
+"photo-like colour gradients, truth from flood fill",92,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",93,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",94,gray object,174,0,0,174
+"photo-like colour gradients, truth from flood fill",95,purple object,15,6,3,15
+"photo-like colour gradients, truth from flood fill",96,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",97,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",98,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",99,gray object,109,0,0,109
+"photo-like colour gradients, truth from flood fill",100,purple object,24,2,2,24
+"photo-like colour gradients, truth from flood fill",101,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",102,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",103,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",104,purple object,21,6,6,21
+"photo-like colour gradients, truth from flood fill",105,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",106,purple object,18,2,2,18
+"photo-like colour gradients, truth from flood fill",107,purple object,20,3,3,20
+"photo-like colour gradients, truth from flood fill",108,gray object,214,0,0,214
+"photo-like colour gradients, truth from flood fill",109,gray object,597,0,0,597
+"photo-like colour gradients, truth from flood fill",110,purple object,13,2,2,13
+"photo-like colour gradients, truth from flood fill",111,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",112,purple object,3,1,1,3
+"photo-like colour gradients, truth from flood fill",113,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",114,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",115,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",116,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",117,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",118,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",119,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",120,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",121,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",122,gray object,547,0,0,547
+"photo-like colour gradients, truth from flood fill",123,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",124,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",125,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",126,gray object,593,0,0,593
+"photo-like colour gradients, truth from flood fill",127,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",128,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",129,gray object,90,0,0,90
+"photo-like colour gradients, truth from flood fill",130,gray object,85,0,0,85
+"photo-like colour gradients, truth from flood fill",131,purple object,7,2,2,7
+"photo-like colour gradients, truth from flood fill",132,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",133,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",134,purple object,23,6,6,23
+"photo-like colour gradients, truth from flood fill",135,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",136,purple object,21,1,1,21
+"photo-like colour gradients, truth from flood fill",137,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",138,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",139,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",140,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",141,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",142,gray object,118,0,0,118
+"photo-like colour gradients, truth from flood fill",143,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",144,gray object,72,0,0,72
+"photo-like colour gradients, truth from flood fill",145,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",146,purple object,21,2,1,21
+"photo-like colour gradients, truth from flood fill",147,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",148,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",149,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",150,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",151,gray object,147,0,0,147
+"photo-like colour gradients, truth from flood fill",152,purple object,7,1,1,7
+"photo-like colour gradients, truth from flood fill",153,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",154,gray object,100,0,0,100
+"photo-like colour gradients, truth from flood fill",155,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",156,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",157,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",158,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",159,gray object,166,0,0,166
+"photo-like colour gradients, truth from flood fill",160,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",161,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",162,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",163,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",164,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",165,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",166,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",167,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",168,purple object,28,7,6,28
+"photo-like colour gradients, truth from flood fill",169,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",170,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",171,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",172,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",173,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",174,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",175,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",176,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",177,purple object,4,4,4,4
+"photo-like colour gradients, truth from flood fill",178,purple object,12,6,6,12
+"photo-like colour gradients, truth from flood fill",179,purple object,15,7,7,15
+"photo-like colour gradients, truth from flood fill",180,gray object,194,0,0,194
+"photo-like colour gradients, truth from flood fill",181,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",182,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",183,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",184,purple object,22,4,4,22
+"photo-like colour gradients, truth from flood fill",185,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",186,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",187,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",188,purple object,20,1,1,20
+"photo-like colour gradients, truth from flood fill",189,purple object,10,2,2,10
+"photo-like colour gradients, truth from flood fill",190,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",191,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",192,white object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",193,gray object,123,0,0,123
+"photo-like colour gradients, truth from flood fill",194,purple object,5,5,5,5
+"photo-like colour gradients, truth from flood fill",195,gray object,523,0,0,523
+"photo-like colour gradients, truth from flood fill",196,green object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",197,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",198,black object,0,0,0,0
+"photo-like colour gradients, truth from flood fill",199,black object,0,0,0,0
+"pixel noise, sigma 10/255",0,black object,4,5,3,4
+"pixel noise, sigma 10/255",1,red object,4,4,1,4
+"pixel noise, sigma 10/255",2,orange object,1,3,3,1
+"pixel noise, sigma 10/255",3,yellow object,1,1,1,1
+"pixel noise, sigma 10/255",4,green object,0,1,1,0
+"pixel noise, sigma 10/255",5,gray object,3,4,3,3
+"pixel noise, sigma 10/255",6,cyan object,2,3,2,2
+"pixel noise, sigma 10/255",7,black object,3,4,3,3
+"pixel noise, sigma 10/255",8,yellow object,1,1,1,1
+"pixel noise, sigma 10/255",9,white object,0,9,5,0
+"pixel noise, sigma 10/255",10,gray object,0,0,0,0
+"pixel noise, sigma 10/255",11,blue object,0,4,4,0
+"pixel noise, sigma 10/255",12,yellow object,4,5,4,4
+"pixel noise, sigma 10/255",13,white object,0,3,3,0
+"pixel noise, sigma 10/255",14,yellow object,3,6,3,3
+"pixel noise, sigma 10/255",15,green object,2,2,2,2
+"pixel noise, sigma 10/255",16,magenta object,3,5,4,3
+"pixel noise, sigma 10/255",17,black object,1,2,2,1
+"pixel noise, sigma 10/255",18,red object,1,2,2,1
+"pixel noise, sigma 10/255",19,yellow object,0,5,3,0
+"pixel noise, sigma 10/255",20,red object,3,2,1,3
+"pixel noise, sigma 10/255",21,magenta object,1,4,2,1
+"pixel noise, sigma 10/255",22,blue object,1,2,2,1
+"pixel noise, sigma 10/255",23,yellow object,1,4,4,1
+"pixel noise, sigma 10/255",24,white object,0,3,2,0
+"pixel noise, sigma 10/255",25,black object,3,3,3,3
+"pixel noise, sigma 10/255",26,purple object,5,3,1,5
+"pixel noise, sigma 10/255",27,purple object,2,2,2,2
+"pixel noise, sigma 10/255",28,black object,1,7,5,1
+"pixel noise, sigma 10/255",29,orange object,0,0,0,0
+"pixel noise, sigma 10/255",30,green object,1,1,1,1
+"pixel noise, sigma 10/255",31,white object,0,7,5,0
+"pixel noise, sigma 10/255",32,yellow object,0,3,1,0
+"pixel noise, sigma 10/255",33,gray object,1,5,5,1
+"pixel noise, sigma 10/255",34,purple object,3,1,1,3
+"pixel noise, sigma 10/255",35,white object,0,1,1,0
+"pixel noise, sigma 10/255",36,gray object,0,6,5,0
+"pixel noise, sigma 10/255",37,purple object,0,1,1,0
+"pixel noise, sigma 10/255",38,green object,5,5,4,5
+"pixel noise, sigma 10/255",39,cyan object,7,5,5,7
+"pixel noise, sigma 10/255",40,black object,0,6,5,0
+"pixel noise, sigma 10/255",41,white object,1,2,1,1
+"pixel noise, sigma 10/255",42,blue object,2,4,1,2
+"pixel noise, sigma 10/255",43,yellow object,0,1,1,0
+"pixel noise, sigma 10/255",44,cyan object,1,5,4,1
+"pixel noise, sigma 10/255",45,red object,1,2,2,1
+"pixel noise, sigma 10/255",46,gray object,1,3,3,1
+"pixel noise, sigma 10/255",47,gray object,1,8,3,1
+"pixel noise, sigma 10/255",48,blue object,2,4,3,2
+"pixel noise, sigma 10/255",49,purple object,2,2,2,2
+"pixel noise, sigma 10/255",50,green object,0,1,1,0
+"pixel noise, sigma 10/255",51,purple object,2,4,3,2
+"pixel noise, sigma 10/255",52,yellow object,0,1,1,0
+"pixel noise, sigma 10/255",53,cyan object,4,4,3,4
+"pixel noise, sigma 10/255",54,black object,4,4,4,4
+"pixel noise, sigma 10/255",55,orange object,1,2,2,1
+"pixel noise, sigma 10/255",56,cyan object,2,2,2,2
+"pixel noise, sigma 10/255",57,green object,4,4,2,4
+"pixel noise, sigma 10/255",58,blue object,1,1,1,1
+"pixel noise, sigma 10/255",59,orange object,0,2,2,0
+"pixel noise, sigma 10/255",60,green object,1,1,1,1
+"pixel noise, sigma 10/255",61,magenta object,4,6,2,4
+"pixel noise, sigma 10/255",62,green object,3,3,2,3
+"pixel noise, sigma 10/255",63,black object,0,6,4,0
+"pixel noise, sigma 10/255",64,purple object,6,7,4,6
+"pixel noise, sigma 10/255",65,orange object,0,0,0,0
+"pixel noise, sigma 10/255",66,blue object,1,4,3,1
+"pixel noise, sigma 10/255",67,white object,1,1,1,1
+"pixel noise, sigma 10/255",68,gray object,3,3,2,3
+"pixel noise, sigma 10/255",69,white object,2,2,2,2
+"pixel noise, sigma 10/255",70,cyan object,0,2,2,0
+"pixel noise, sigma 10/255",71,purple object,1,2,2,1
+"pixel noise, sigma 10/255",72,white object,0,13,7,0
+"pixel noise, sigma 10/255",73,green object,1,1,1,1
+"pixel noise, sigma 10/255",74,white object,4,2,2,4
+"pixel noise, sigma 10/255",75,red object,0,1,1,0
+"pixel noise, sigma 10/255",76,purple object,0,5,3,0
+"pixel noise, sigma 10/255",77,magenta object,3,1,1,3
+"pixel noise, sigma 10/255",78,gray object,3,7,5,3
+"pixel noise, sigma 10/255",79,green object,1,1,1,1
+"pixel noise, sigma 10/255",80,orange object,0,0,0,0
+"pixel noise, sigma 10/255",81,red object,3,3,2,3
+"pixel noise, sigma 10/255",82,green object,1,1,1,1
+"pixel noise, sigma 10/255",83,blue object,1,2,2,1
+"pixel noise, sigma 10/255",84,gray object,3,7,5,3
+"pixel noise, sigma 10/255",85,gray object,1,3,2,1
+"pixel noise, sigma 10/255",86,blue object,1,1,2,1
+"pixel noise, sigma 10/255",87,cyan object,1,3,3,1
+"pixel noise, sigma 10/255",88,white object,3,3,3,3
+"pixel noise, sigma 10/255",89,cyan object,1,3,3,1
+"pixel noise, sigma 10/255",90,yellow object,1,2,2,1
+"pixel noise, sigma 10/255",91,purple object,2,3,2,2
+"pixel noise, sigma 10/255",92,green object,0,1,1,0
+"pixel noise, sigma 10/255",93,black object,2,1,1,2
+"pixel noise, sigma 10/255",94,black object,0,3,2,0
+"pixel noise, sigma 10/255",95,black object,3,3,3,3
+"pixel noise, sigma 10/255",96,purple object,1,3,3,1
+"pixel noise, sigma 10/255",97,white object,2,5,5,2
+"pixel noise, sigma 10/255",98,black object,2,2,2,2
+"pixel noise, sigma 10/255",99,magenta object,0,1,1,0
+"pixel noise, sigma 10/255",100,black object,0,4,2,0
+"pixel noise, sigma 10/255",101,black object,1,7,5,1
+"pixel noise, sigma 10/255",102,yellow object,2,3,3,2
+"pixel noise, sigma 10/255",103,gray object,3,7,4,3
+"pixel noise, sigma 10/255",104,blue object,5,6,3,5
+"pixel noise, sigma 10/255",105,blue object,0,5,4,0
+"pixel noise, sigma 10/255",106,magenta object,0,1,1,0
+"pixel noise, sigma 10/255",107,red object,5,4,2,5
+"pixel noise, sigma 10/255",108,white object,5,5,5,5
+"pixel noise, sigma 10/255",109,purple object,1,1,1,1
+"pixel noise, sigma 10/255",110,yellow object,3,5,3,3
+"pixel noise, sigma 10/255",111,white object,3,3,2,3
+"pixel noise, sigma 10/255",112,green object,0,4,2,0
+"pixel noise, sigma 10/255",113,green object,5,5,5,5
+"pixel noise, sigma 10/255",114,cyan object,3,8,4,3
+"pixel noise, sigma 10/255",115,black object,2,2,2,2
+"pixel noise, sigma 10/255",116,green object,2,2,2,2
+"pixel noise, sigma 10/255",117,white object,2,3,2,2
+"pixel noise, sigma 10/255",118,blue object,1,4,4,1
+"pixel noise, sigma 10/255",119,black object,1,10,5,1
+"pixel noise, sigma 10/255",120,white object,1,3,1,1
+"pixel noise, sigma 10/255",121,yellow object,2,2,2,2
+"pixel noise, sigma 10/255",122,orange object,4,1,1,4
+"pixel noise, sigma 10/255",123,green object,4,3,3,4
+"pixel noise, sigma 10/255",124,purple object,3,2,1,3
+"pixel noise, sigma 10/255",125,blue object,1,1,1,1
+"pixel noise, sigma 10/255",126,yellow object,6,6,5,6
+"pixel noise, sigma 10/255",127,cyan object,2,1,1,2
+"pixel noise, sigma 10/255",128,blue object,1,1,1,1
+"pixel noise, sigma 10/255",129,yellow object,0,0,0,0
+"pixel noise, sigma 10/255",130,gray object,1,7,7,1
+"pixel noise, sigma 10/255",131,cyan object,1,8,5,1
+"pixel noise, sigma 10/255",132,gray object,3,3,3,3
+"pixel noise, sigma 10/255",133,yellow object,1,3,3,1
+"pixel noise, sigma 10/255",134,orange object,0,0,0,0
+"pixel noise, sigma 10/255",135,purple object,1,2,2,1
+"pixel noise, sigma 10/255",136,cyan object,2,4,3,2
+"pixel noise, sigma 10/255",137,purple object,1,3,2,1
+"pixel noise, sigma 10/255",138,orange object,4,2,2,4
+"pixel noise, sigma 10/255",139,blue object,3,6,5,3
+"pixel noise, sigma 10/255",140,orange object,0,0,0,0
+"pixel noise, sigma 10/255",141,green object,0,3,3,0
+"pixel noise, sigma 10/255",142,green object,3,3,3,3
+"pixel noise, sigma 10/255",143,blue object,1,5,5,1
+"pixel noise, sigma 10/255",144,cyan object,3,9,8,3
+"pixel noise, sigma 10/255",145,orange object,0,0,0,0
+"pixel noise, sigma 10/255",146,yellow object,0,3,2,0
+"pixel noise, sigma 10/255",147,orange object,1,1,1,1
+"pixel noise, sigma 10/255",148,cyan object,2,3,4,2
+"pixel noise, sigma 10/255",149,magenta object,1,7,4,1
+"pixel noise, sigma 10/255",150,white object,1,1,1,1
+"pixel noise, sigma 10/255",151,purple object,1,2,2,1
+"pixel noise, sigma 10/255",152,gray object,1,0,0,1
+"pixel noise, sigma 10/255",153,purple object,1,1,1,1
+"pixel noise, sigma 10/255",154,black object,0,12,6,0
+"pixel noise, sigma 10/255",155,green object,3,3,3,3
+"pixel noise, sigma 10/255",156,yellow object,5,7,5,5
+"pixel noise, sigma 10/255",157,purple object,2,3,2,2
+"pixel noise, sigma 10/255",158,gray object,1,9,8,1
+"pixel noise, sigma 10/255",159,purple object,0,0,0,0
+"pixel noise, sigma 10/255",160,blue object,4,4,1,4
+"pixel noise, sigma 10/255",161,white object,3,3,3,3
+"pixel noise, sigma 10/255",162,blue object,3,2,2,3
+"pixel noise, sigma 10/255",163,magenta object,1,1,1,1
+"pixel noise, sigma 10/255",164,cyan object,2,4,2,2
+"pixel noise, sigma 10/255",165,green object,1,1,1,1
+"pixel noise, sigma 10/255",166,magenta object,1,4,4,1
+"pixel noise, sigma 10/255",167,magenta object,4,2,1,4
+"pixel noise, sigma 10/255",168,magenta object,2,2,2,2
+"pixel noise, sigma 10/255",169,purple object,3,3,1,3
+"pixel noise, sigma 10/255",170,white object,1,1,1,1
+"pixel noise, sigma 10/255",171,cyan object,1,2,1,1
+"pixel noise, sigma 10/255",172,white object,1,2,1,1
+"pixel noise, sigma 10/255",173,red object,4,4,4,4
+"pixel noise, sigma 10/255",174,gray object,1,6,6,1
+"pixel noise, sigma 10/255",175,gray object,6,3,1,6
+"pixel noise, sigma 10/255",176,blue object,0,0,0,0
+"pixel noise, sigma 10/255",177,white object,1,1,1,1
+"pixel noise, sigma 10/255",178,green object,0,5,5,0
+"pixel noise, sigma 10/255",179,gray object,1,6,4,1
+"pixel noise, sigma 10/255",180,gray object,3,2,2,3
+"pixel noise, sigma 10/255",181,purple object,2,3,2,2
+"pixel noise, sigma 10/255",182,black object,2,2,2,2
+"pixel noise, sigma 10/255",183,green object,3,3,2,3
+"pixel noise, sigma 10/255",184,orange object,0,1,1,0
+"pixel noise, sigma 10/255",185,yellow object,0,2,2,0
+"pixel noise, sigma 10/255",186,cyan object,2,5,2,2
+"pixel noise, sigma 10/255",187,yellow object,1,4,3,1
+"pixel noise, sigma 10/255",188,red object,0,0,0,0
+"pixel noise, sigma 10/255",189,blue object,3,5,5,3
+"pixel noise, sigma 10/255",190,blue object,1,2,2,1
+"pixel noise, sigma 10/255",191,blue object,0,2,2,0
+"pixel noise, sigma 10/255",192,magenta object,2,3,1,2
+"pixel noise, sigma 10/255",193,red object,1,1,1,1
+"pixel noise, sigma 10/255",194,cyan object,1,8,7,1
+"pixel noise, sigma 10/255",195,purple object,1,1,1,1
+"pixel noise, sigma 10/255",196,orange object,1,1,1,1
+"pixel noise, sigma 10/255",197,white object,2,2,2,2
+"pixel noise, sigma 10/255",198,magenta object,1,1,1,1
+"pixel noise, sigma 10/255",199,blue object,3,7,7,3
+"pixel noise, sigma 20/255",0,yellow object,3,3,1,27
+"pixel noise, sigma 20/255",1,black object,1,2,2,1
+"pixel noise, sigma 20/255",2,white object,1,1,1,1
+"pixel noise, sigma 20/255",3,black object,2,3,3,2
+"pixel noise, sigma 20/255",4,green object,1,1,1,22
+"pixel noise, sigma 20/255",5,black object,3,3,3,4
+"pixel noise, sigma 20/255",6,cyan object,2,3,3,2
+"pixel noise, sigma 20/255",7,white object,2,2,2,2
+"pixel noise, sigma 20/255",8,cyan object,3,8,6,3
+"pixel noise, sigma 20/255",9,white object,3,2,1,3
+"pixel noise, sigma 20/255",10,orange object,3,0,0,28
+"pixel noise, sigma 20/255",11,red object,1,1,1,3
+"pixel noise, sigma 20/255",12,cyan object,1,1,1,1
+"pixel noise, sigma 20/255",13,purple object,0,2,2,0
+"pixel noise, sigma 20/255",14,cyan object,2,5,3,2
+"pixel noise, sigma 20/255",15,purple object,1,3,2,2
+"pixel noise, sigma 20/255",16,yellow object,3,3,3,5
+"pixel noise, sigma 20/255",17,gray object,1,1,1,1
+"pixel noise, sigma 20/255",18,green object,0,0,0,0
+"pixel noise, sigma 20/255",19,orange object,0,0,0,23
+"pixel noise, sigma 20/255",20,purple object,4,1,1,5
+"pixel noise, sigma 20/255",21,cyan object,0,2,2,0
+"pixel noise, sigma 20/255",22,magenta object,1,4,3,1
+"pixel noise, sigma 20/255",23,white object,2,3,3,2
+"pixel noise, sigma 20/255",24,red object,1,1,1,3
+"pixel noise, sigma 20/255",25,gray object,0,0,0,0
+"pixel noise, sigma 20/255",26,white object,0,1,1,0
+"pixel noise, sigma 20/255",27,gray object,2,1,1,3
+"pixel noise, sigma 20/255",28,red object,2,2,2,3
+"pixel noise, sigma 20/255",29,gray object,1,2,1,1
+"pixel noise, sigma 20/255",30,gray object,1,2,2,1
+"pixel noise, sigma 20/255",31,black object,2,4,4,2
+"pixel noise, sigma 20/255",32,blue object,1,5,3,1
+"pixel noise, sigma 20/255",33,blue object,1,1,1,1
+"pixel noise, sigma 20/255",34,cyan object,0,3,3,0
+"pixel noise, sigma 20/255",35,magenta object,2,6,6,2
+"pixel noise, sigma 20/255",36,red object,2,2,2,2
+"pixel noise, sigma 20/255",37,cyan object,0,3,1,0
+"pixel noise, sigma 20/255",38,yellow object,4,4,4,7
+"pixel noise, sigma 20/255",39,white object,0,0,0,0
+"pixel noise, sigma 20/255",40,yellow object,0,2,2,0
+"pixel noise, sigma 20/255",41,yellow object,1,3,3,1
+"pixel noise, sigma 20/255",42,cyan object,2,4,2,2
+"pixel noise, sigma 20/255",43,yellow object,1,2,2,1
+"pixel noise, sigma 20/255",44,orange object,2,1,1,3
+"pixel noise, sigma 20/255",45,black object,0,0,0,0
+"pixel noise, sigma 20/255",46,cyan object,1,1,1,1
+"pixel noise, sigma 20/255",47,cyan object,1,9,8,1
+"pixel noise, sigma 20/255",48,cyan object,0,2,1,0
+"pixel noise, sigma 20/255",49,white object,3,2,1,3
+"pixel noise, sigma 20/255",50,yellow object,2,2,1,2
+"pixel noise, sigma 20/255",51,orange object,5,0,0,34
+"pixel noise, sigma 20/255",52,yellow object,1,2,1,2
+"pixel noise, sigma 20/255",53,yellow object,2,4,3,3
+"pixel noise, sigma 20/255",54,blue object,3,3,2,3
+"pixel noise, sigma 20/255",55,magenta object,1,3,3,1
+"pixel noise, sigma 20/255",56,gray object,0,4,3,0
+"pixel noise, sigma 20/255",57,magenta object,3,6,5,3
+"pixel noise, sigma 20/255",58,cyan object,4,5,3,4
+"pixel noise, sigma 20/255",59,magenta object,0,4,3,0
+"pixel noise, sigma 20/255",60,yellow object,2,3,3,2
+"pixel noise, sigma 20/255",61,magenta object,0,0,0,0
+"pixel noise, sigma 20/255",62,cyan object,0,0,0,0
+"pixel noise, sigma 20/255",63,green object,2,1,1,3
+"pixel noise, sigma 20/255",64,blue object,3,2,2,3
+"pixel noise, sigma 20/255",65,magenta object,0,0,0,0
+"pixel noise, sigma 20/255",66,red object,2,3,3,2
+"pixel noise, sigma 20/255",67,purple object,0,1,1,0
+"pixel noise, sigma 20/255",68,yellow object,1,2,2,2
+"pixel noise, sigma 20/255",69,cyan object,1,5,5,1
+"pixel noise, sigma 20/255",70,black object,2,3,2,2
+"pixel noise, sigma 20/255",71,purple object,1,1,1,1
+"pixel noise, sigma 20/255",72,cyan object,3,3,2,3
+"pixel noise, sigma 20/255",73,cyan object,1,1,1,1
+"pixel noise, sigma 20/255",74,cyan object,3,4,3,3
+"pixel noise, sigma 20/255",75,white object,1,1,1,1
+"pixel noise, sigma 20/255",76,cyan object,2,5,2,2
+"pixel noise, sigma 20/255",77,red object,0,2,2,0
+"pixel noise, sigma 20/255",78,magenta object,1,3,2,1
+"pixel noise, sigma 20/255",79,purple object,3,5,5,3
+"pixel noise, sigma 20/255",80,green object,0,2,2,0
+"pixel noise, sigma 20/255",81,yellow object,1,3,3,3
+"pixel noise, sigma 20/255",82,orange object,4,1,1,4
+"pixel noise, sigma 20/255",83,gray object,0,2,2,0
+"pixel noise, sigma 20/255",84,white object,1,1,1,1
+"pixel noise, sigma 20/255",85,red object,2,4,1,3
+"pixel noise, sigma 20/255",86,magenta object,2,6,3,2
+"pixel noise, sigma 20/255",87,orange object,1,1,1,1
+"pixel noise, sigma 20/255",88,blue object,1,2,1,1
+"pixel noise, sigma 20/255",89,blue object,0,1,1,0
+"pixel noise, sigma 20/255",90,magenta object,3,1,1,3
+"pixel noise, sigma 20/255",91,orange object,2,1,1,2
+"pixel noise, sigma 20/255",92,blue object,0,1,1,0
+"pixel noise, sigma 20/255",93,magenta object,1,1,1,1
+"pixel noise, sigma 20/255",94,magenta object,2,3,3,2
+"pixel noise, sigma 20/255",95,orange object,6,1,1,31
+"pixel noise, sigma 20/255",96,magenta object,0,0,0,0
+"pixel noise, sigma 20/255",97,green object,3,3,3,4
+"pixel noise, sigma 20/255",98,yellow object,1,3,2,25
+"pixel noise, sigma 20/255",99,black object,2,2,2,5
+"pixel noise, sigma 20/255",100,cyan object,1,4,3,1
+"pixel noise, sigma 20/255",101,magenta object,0,2,2,0
+"pixel noise, sigma 20/255",102,red object,1,1,1,1
+"pixel noise, sigma 20/255",103,white object,2,2,2,2
+"pixel noise, sigma 20/255",104,orange object,1,2,1,2
+"pixel noise, sigma 20/255",105,orange object,0,0,0,0
+"pixel noise, sigma 20/255",106,blue object,3,3,2,3
+"pixel noise, sigma 20/255",107,cyan object,0,1,1,0
+"pixel noise, sigma 20/255",108,blue object,4,3,2,4
+"pixel noise, sigma 20/255",109,magenta object,2,5,3,2
+"pixel noise, sigma 20/255",110,black object,3,3,3,32
+"pixel noise, sigma 20/255",111,purple object,5,7,7,6
+"pixel noise, sigma 20/255",112,orange object,5,2,2,5
+"pixel noise, sigma 20/255",113,magenta object,0,5,4,0
+"pixel noise, sigma 20/255",114,cyan object,1,3,2,1
+"pixel noise, sigma 20/255",115,white object,1,1,1,1
+"pixel noise, sigma 20/255",116,white object,3,5,4,3
+"pixel noise, sigma 20/255",117,yellow object,1,1,1,2
+"pixel noise, sigma 20/255",118,magenta object,2,3,2,2
+"pixel noise, sigma 20/255",119,green object,0,1,1,0
+"pixel noise, sigma 20/255",120,purple object,2,4,3,2
+"pixel noise, sigma 20/255",121,purple object,3,1,1,4
+"pixel noise, sigma 20/255",122,green object,4,3,2,5
+"pixel noise, sigma 20/255",123,purple object,1,1,1,1
+"pixel noise, sigma 20/255",124,black object,1,1,1,3
+"pixel noise, sigma 20/255",125,white object,0,0,0,0
+"pixel noise, sigma 20/255",126,black object,4,4,4,4
+"pixel noise, sigma 20/255",127,cyan object,1,1,1,1
+"pixel noise, sigma 20/255",128,yellow object,2,2,2,29
+"pixel noise, sigma 20/255",129,white object,0,2,1,0
+"pixel noise, sigma 20/255",130,black object,3,2,2,4
+"pixel noise, sigma 20/255",131,green object,2,2,2,23
+"pixel noise, sigma 20/255",132,blue object,2,1,1,2
+"pixel noise, sigma 20/255",133,orange object,0,1,1,0
+"pixel noise, sigma 20/255",134,cyan object,0,2,1,0
+"pixel noise, sigma 20/255",135,magenta object,1,1,1,2
+"pixel noise, sigma 20/255",136,black object,3,3,2,4
+"pixel noise, sigma 20/255",137,gray object,2,0,0,2
+"pixel noise, sigma 20/255",138,black object,0,1,1,0
+"pixel noise, sigma 20/255",139,orange object,0,0,0,0
+"pixel noise, sigma 20/255",140,black object,3,3,2,4
+"pixel noise, sigma 20/255",141,cyan object,4,5,2,4
+"pixel noise, sigma 20/255",142,purple object,1,1,1,2
+"pixel noise, sigma 20/255",143,black object,1,1,1,1
+"pixel noise, sigma 20/255",144,red object,1,2,2,2
+"pixel noise, sigma 20/255",145,black object,0,1,1,0
+"pixel noise, sigma 20/255",146,yellow object,0,1,1,21
+"pixel noise, sigma 20/255",147,orange object,1,3,1,3
+"pixel noise, sigma 20/255",148,yellow object,0,0,0,0
+"pixel noise, sigma 20/255",149,magenta object,0,2,1,0
+"pixel noise, sigma 20/255",150,magenta object,2,2,2,2
+"pixel noise, sigma 20/255",151,yellow object,0,0,0,0
+"pixel noise, sigma 20/255",152,green object,5,5,4,5
+"pixel noise, sigma 20/255",153,purple object,2,2,1,2
+"pixel noise, sigma 20/255",154,black object,0,11,9,18
+"pixel noise, sigma 20/255",155,orange object,3,0,0,4
+"pixel noise, sigma 20/255",156,red object,3,1,1,4
+"pixel noise, sigma 20/255",157,orange object,0,1,1,0
+"pixel noise, sigma 20/255",158,gray object,2,2,2,2
+"pixel noise, sigma 20/255",159,black object,1,1,1,1
+"pixel noise, sigma 20/255",160,purple object,1,3,2,1
+"pixel noise, sigma 20/255",161,gray object,1,4,4,1
+"pixel noise, sigma 20/255",162,black object,0,2,2,2
+"pixel noise, sigma 20/255",163,red object,1,1,1,1
+"pixel noise, sigma 20/255",164,gray object,4,3,3,4
+"pixel noise, sigma 20/255",165,yellow object,3,3,3,4
+"pixel noise, sigma 20/255",166,black object,0,0,0,0
+"pixel noise, sigma 20/255",167,gray object,1,1,1,1
+"pixel noise, sigma 20/255",168,magenta object,0,2,2,0
+"pixel noise, sigma 20/255",169,green object,1,3,1,1
+"pixel noise, sigma 20/255",170,blue object,2,2,1,2
+"pixel noise, sigma 20/255",171,gray object,2,7,6,2
+"pixel noise, sigma 20/255",172,yellow object,4,4,4,4
+"pixel noise, sigma 20/255",173,yellow object,1,1,1,1
+"pixel noise, sigma 20/255",174,purple object,0,1,1,0
+"pixel noise, sigma 20/255",175,black object,1,2,1,3
+"pixel noise, sigma 20/255",176,white object,1,1,1,1
+"pixel noise, sigma 20/255",177,blue object,0,8,7,0
+"pixel noise, sigma 20/255",178,yellow object,0,0,0,0
+"pixel noise, sigma 20/255",179,orange object,0,0,0,0
+"pixel noise, sigma 20/255",180,white object,0,2,2,0
+"pixel noise, sigma 20/255",181,green object,0,4,2,0
+"pixel noise, sigma 20/255",182,white object,2,3,3,2
+"pixel noise, sigma 20/255",183,magenta object,2,4,1,2
+"pixel noise, sigma 20/255",184,magenta object,6,7,5,6
+"pixel noise, sigma 20/255",185,yellow object,3,4,4,4
+"pixel noise, sigma 20/255",186,red object,0,0,0,0
+"pixel noise, sigma 20/255",187,yellow object,0,4,4,0
+"pixel noise, sigma 20/255",188,orange object,1,0,0,1
+"pixel noise, sigma 20/255",189,magenta object,3,7,5,3
+"pixel noise, sigma 20/255",190,purple object,3,5,4,3
+"pixel noise, sigma 20/255",191,magenta object,0,2,1,0
+"pixel noise, sigma 20/255",192,blue object,2,4,4,2
+"pixel noise, sigma 20/255",193,cyan object,3,5,4,3
+"pixel noise, sigma 20/255",194,blue object,0,1,1,0
+"pixel noise, sigma 20/255",195,yellow object,1,2,1,1
+"pixel noise, sigma 20/255",196,cyan object,0,4,3,0
+"pixel noise, sigma 20/255",197,orange object,3,0,0,34
+"pixel noise, sigma 20/255",198,cyan object,0,0,0,0
+"pixel noise, sigma 20/255",199,yellow object,3,5,3,3
+"JPEG 90, red/blue/black on white, gap >= 4",0,blue object,2,2,1,2
+"JPEG 90, red/blue/black on white, gap >= 4",1,blue object,1,1,1,1
+"JPEG 90, red/blue/black on white, gap >= 4",2,black object,0,4,3,0
+"JPEG 90, red/blue/black on white, gap >= 4",3,black object,1,1,1,1
+"JPEG 90, red/blue/black on white, gap >= 4",4,blue object,4,4,4,4
+"JPEG 90, red/blue/black on white, gap >= 4",5,black object,8,1,1,8
+"JPEG 90, red/blue/black on white, gap >= 4",6,blue object,8,8,5,8
+"JPEG 90, red/blue/black on white, gap >= 4",7,black object,5,4,3,5
+"JPEG 90, red/blue/black on white, gap >= 4",8,blue object,0,0,0,0
+"JPEG 90, red/blue/black on white, gap >= 4",9,black object,3,2,1,3
+"JPEG 90, red/blue/black on white, gap >= 4",10,blue object,6,5,5,6
+"JPEG 90, red/blue/black on white, gap >= 4",11,red object,6,6,3,6
+"JPEG 90, red/blue/black on white, gap >= 4",12,red object,9,8,7,9
+"JPEG 90, red/blue/black on white, gap >= 4",13,red object,0,0,0,0
+"JPEG 90, red/blue/black on white, gap >= 4",14,black object,1,1,1,1
+"JPEG 90, red/blue/black on white, gap >= 4",15,red object,10,10,7,10
+"JPEG 90, red/blue/black on white, gap >= 4",16,red object,2,2,2,2
+"JPEG 90, red/blue/black on white, gap >= 4",17,blue object,8,3,3,8
+"JPEG 90, red/blue/black on white, gap >= 4",18,black object,6,4,3,6
+"JPEG 90, red/blue/black on white, gap >= 4",19,blue object,1,1,1,1
+"JPEG 90, red/blue/black on white, gap >= 4",20,red object,5,4,2,5
+"JPEG 90, red/blue/black on white, gap >= 4",21,black object,3,3,3,3
+"JPEG 90, red/blue/black on white, gap >= 4",22,blue object,9,9,9,9
+"JPEG 90, red/blue/black on white, gap >= 4",23,black object,7,1,1,7
+"JPEG 90, red/blue/black on white, gap >= 4",24,blue object,0,2,2,0
+"JPEG 90, red/blue/black on white, gap >= 4",25,red object,4,4,3,4
+"JPEG 90, red/blue/black on white, gap >= 4",26,red object,10,10,11,10
+"JPEG 90, red/blue/black on white, gap >= 4",27,blue object,5,3,3,5
+"JPEG 90, red/blue/black on white, gap >= 4",28,black object,7,4,4,7
+"JPEG 90, red/blue/black on white, gap >= 4",29,black object,1,2,1,1
+"JPEG 90, red/blue/black on white, gap >= 4",30,blue object,7,4,3,7
+"JPEG 90, red/blue/black on white, gap >= 4",31,red object,10,11,10,10
+"JPEG 90, red/blue/black on white, gap >= 4",32,black object,6,8,4,6
+"JPEG 90, red/blue/black on white, gap >= 4",33,black object,6,6,5,6
+"JPEG 90, red/blue/black on white, gap >= 4",34,red object,2,2,2,2
+"JPEG 90, red/blue/black on white, gap >= 4",35,black object,3,5,2,3
+"JPEG 90, red/blue/black on white, gap >= 4",36,red object,10,9,7,10
+"JPEG 90, red/blue/black on white, gap >= 4",37,black object,3,3,3,3
+"JPEG 90, red/blue/black on white, gap >= 4",38,red object,4,4,3,4
+"JPEG 90, red/blue/black on white, gap >= 4",39,blue object,4,3,2,4
+"JPEG 90, red/blue/black on white, gap >= 4",40,blue object,4,4,4,4
+"JPEG 90, red/blue/black on white, gap >= 4",41,black object,6,4,2,6
+"JPEG 90, red/blue/black on white, gap >= 4",42,black object,9,7,4,9
+"JPEG 90, red/blue/black on white, gap >= 4",43,red object,4,4,3,4
+"JPEG 90, red/blue/black on white, gap >= 4",44,blue object,3,0,0,3
+"JPEG 90, red/blue/black on white, gap >= 4",45,black object,10,8,6,10
+"JPEG 90, red/blue/black on white, gap >= 4",46,black object,7,4,2,7
+"JPEG 90, red/blue/black on white, gap >= 4",47,blue object,6,6,3,6
+"JPEG 90, red/blue/black on white, gap >= 4",48,black object,4,5,5,4
+"JPEG 90, red/blue/black on white, gap >= 4",49,black object,11,0,0,11
+"JPEG 90, red/blue/black on white, gap >= 4",50,black object,9,1,1,9
+"JPEG 90, red/blue/black on white, gap >= 4",51,red object,4,4,4,4
+"JPEG 90, red/blue/black on white, gap >= 4",52,blue object,8,7,3,8
+"JPEG 90, red/blue/black on white, gap >= 4",53,black object,7,1,1,7
+"JPEG 90, red/blue/black on white, gap >= 4",54,blue object,1,1,1,1
+"JPEG 90, red/blue/black on white, gap >= 4",55,black object,6,5,5,6
+"JPEG 90, red/blue/black on white, gap >= 4",56,blue object,5,5,5,5
+"JPEG 90, red/blue/black on white, gap >= 4",57,red object,9,8,8,9
+"JPEG 90, red/blue/black on white, gap >= 4",58,blue object,11,8,8,11
+"JPEG 90, red/blue/black on white, gap >= 4",59,black object,7,6,5,7
+"JPEG 90, red/blue/black on white, gap >= 4",60,red object,7,7,6,7
+"JPEG 90, red/blue/black on white, gap >= 4",61,blue object,3,3,3,3
+"JPEG 90, red/blue/black on white, gap >= 4",62,black object,10,7,6,10
+"JPEG 90, red/blue/black on white, gap >= 4",63,blue object,11,11,10,11
+"JPEG 90, red/blue/black on white, gap >= 4",64,black object,5,5,4,5
+"JPEG 90, red/blue/black on white, gap >= 4",65,red object,5,3,2,5
+"JPEG 90, red/blue/black on white, gap >= 4",66,red object,4,4,4,4
+"JPEG 90, red/blue/black on white, gap >= 4",67,blue object,6,7,7,6
+"JPEG 90, red/blue/black on white, gap >= 4",68,black object,3,4,3,3
+"JPEG 90, red/blue/black on white, gap >= 4",69,red object,2,2,2,2
+"JPEG 90, red/blue/black on white, gap >= 4",70,blue object,2,2,2,2
+"JPEG 90, red/blue/black on white, gap >= 4",71,black object,3,3,2,3
+"JPEG 90, red/blue/black on white, gap >= 4",72,black object,2,2,2,2
+"JPEG 90, red/blue/black on white, gap >= 4",73,blue object,5,5,5,5
+"JPEG 90, red/blue/black on white, gap >= 4",74,black object,6,1,1,6
+"JPEG 90, red/blue/black on white, gap >= 4",75,blue object,0,0,0,0
+"JPEG 90, red/blue/black on white, gap >= 4",76,blue object,0,1,1,0
+"JPEG 90, red/blue/black on white, gap >= 4",77,red object,7,7,5,7
+"JPEG 90, red/blue/black on white, gap >= 4",78,blue object,7,8,5,7
+"JPEG 90, red/blue/black on white, gap >= 4",79,red object,4,4,4,4
+"JPEG 90, red/blue/black on white, gap >= 4",80,blue object,4,4,4,4
+"JPEG 90, red/blue/black on white, gap >= 4",81,blue object,3,3,3,3
+"JPEG 90, red/blue/black on white, gap >= 4",82,black object,6,6,6,6
+"JPEG 90, red/blue/black on white, gap >= 4",83,black object,0,0,0,0
+"JPEG 90, red/blue/black on white, gap >= 4",84,black object,11,0,0,11
+"JPEG 90, red/blue/black on white, gap >= 4",85,black object,8,6,3,8
+"JPEG 90, red/blue/black on white, gap >= 4",86,red object,11,11,9,11
+"JPEG 90, red/blue/black on white, gap >= 4",87,red object,7,7,4,7
+"JPEG 90, red/blue/black on white, gap >= 4",88,red object,12,13,8,12
+"JPEG 90, red/blue/black on white, gap >= 4",89,blue object,10,8,9,10
+"JPEG 90, red/blue/black on white, gap >= 4",90,black object,2,2,1,2
+"JPEG 90, red/blue/black on white, gap >= 4",91,red object,6,6,6,6
+"JPEG 90, red/blue/black on white, gap >= 4",92,red object,7,3,3,7
+"JPEG 90, red/blue/black on white, gap >= 4",93,red object,11,11,11,11
+"JPEG 90, red/blue/black on white, gap >= 4",94,blue object,9,8,4,9
+"JPEG 90, red/blue/black on white, gap >= 4",95,black object,3,3,3,3
+"JPEG 90, red/blue/black on white, gap >= 4",96,blue object,11,2,2,11
+"JPEG 90, red/blue/black on white, gap >= 4",97,red object,1,1,1,1
+"JPEG 90, red/blue/black on white, gap >= 4",98,blue object,9,6,6,9
+"JPEG 90, red/blue/black on white, gap >= 4",99,black object,0,5,4,0
+"JPEG 90, red/blue/black on white, gap >= 4",100,red object,9,9,5,9
+"JPEG 90, red/blue/black on white, gap >= 4",101,blue object,8,8,7,8
+"JPEG 90, red/blue/black on white, gap >= 4",102,red object,9,9,8,9
+"JPEG 90, red/blue/black on white, gap >= 4",103,black object,5,4,4,5
+"JPEG 90, red/blue/black on white, gap >= 4",104,black object,2,2,2,2
+"JPEG 90, red/blue/black on white, gap >= 4",105,blue object,0,0,0,0
+"JPEG 90, red/blue/black on white, gap >= 4",106,red object,5,5,5,5
+"JPEG 90, red/blue/black on white, gap >= 4",107,blue object,1,1,1,1
+"JPEG 90, red/blue/black on white, gap >= 4",108,blue object,2,2,2,2
+"JPEG 90, red/blue/black on white, gap >= 4",109,black object,2,2,1,2
+"JPEG 90, red/blue/black on white, gap >= 4",110,black object,6,2,2,6
+"JPEG 90, red/blue/black on white, gap >= 4",111,red object,14,14,13,14
+"JPEG 90, red/blue/black on white, gap >= 4",112,black object,5,4,4,5
+"JPEG 90, red/blue/black on white, gap >= 4",113,blue object,4,4,3,4
+"JPEG 90, red/blue/black on white, gap >= 4",114,blue object,1,1,1,1
+"JPEG 90, red/blue/black on white, gap >= 4",115,black object,0,1,1,0
+"JPEG 90, red/blue/black on white, gap >= 4",116,black object,8,4,4,8
+"JPEG 90, red/blue/black on white, gap >= 4",117,black object,6,7,6,6
+"JPEG 90, red/blue/black on white, gap >= 4",118,blue object,9,6,7,9
+"JPEG 90, red/blue/black on white, gap >= 4",119,black object,11,7,2,11
+"JPEG 90, red/blue/black on white, gap >= 4",120,black object,1,1,1,1
+"JPEG 90, red/blue/black on white, gap >= 4",121,red object,3,3,3,3
+"JPEG 90, red/blue/black on white, gap >= 4",122,blue object,5,5,4,5
+"JPEG 90, red/blue/black on white, gap >= 4",123,black object,1,2,2,1
+"JPEG 90, red/blue/black on white, gap >= 4",124,black object,0,1,1,0
+"JPEG 90, red/blue/black on white, gap >= 4",125,red object,11,4,2,11
+"JPEG 90, red/blue/black on white, gap >= 4",126,black object,0,2,2,0
+"JPEG 90, red/blue/black on white, gap >= 4",127,blue object,4,4,3,4
+"JPEG 90, red/blue/black on white, gap >= 4",128,blue object,6,7,6,6
+"JPEG 90, red/blue/black on white, gap >= 4",129,black object,1,1,1,1
+"JPEG 90, red/blue/black on white, gap >= 4",130,blue object,10,6,6,10
+"JPEG 90, red/blue/black on white, gap >= 4",131,black object,11,1,1,11
+"JPEG 90, red/blue/black on white, gap >= 4",132,red object,4,4,3,4
+"JPEG 90, red/blue/black on white, gap >= 4",133,blue object,2,2,2,2
+"JPEG 90, red/blue/black on white, gap >= 4",134,blue object,1,1,1,1
+"JPEG 90, red/blue/black on white, gap >= 4",135,blue object,1,1,1,1
+"JPEG 90, red/blue/black on white, gap >= 4",136,red object,2,2,2,2
+"JPEG 90, red/blue/black on white, gap >= 4",137,blue object,9,4,4,9
+"JPEG 90, red/blue/black on white, gap >= 4",138,black object,4,3,3,4
+"JPEG 90, red/blue/black on white, gap >= 4",139,blue object,7,7,6,7
+"JPEG 90, red/blue/black on white, gap >= 4",140,red object,4,4,4,4
+"JPEG 90, red/blue/black on white, gap >= 4",141,red object,6,6,3,6
+"JPEG 90, red/blue/black on white, gap >= 4",142,blue object,1,1,1,1
+"JPEG 90, red/blue/black on white, gap >= 4",143,red object,8,8,7,8
+"JPEG 90, red/blue/black on white, gap >= 4",144,blue object,6,5,4,6
+"JPEG 90, red/blue/black on white, gap >= 4",145,blue object,11,9,5,11
+"JPEG 90, red/blue/black on white, gap >= 4",146,red object,4,4,3,4
+"JPEG 90, red/blue/black on white, gap >= 4",147,blue object,7,5,5,7
+"JPEG 90, red/blue/black on white, gap >= 4",148,black object,2,2,2,2
+"JPEG 90, red/blue/black on white, gap >= 4",149,blue object,8,6,5,8
+"JPEG 90, red/blue/black on white, gap >= 4",150,red object,4,4,3,4
+"JPEG 90, red/blue/black on white, gap >= 4",151,black object,7,3,3,7
+"JPEG 90, red/blue/black on white, gap >= 4",152,blue object,7,6,6,7
+"JPEG 90, red/blue/black on white, gap >= 4",153,black object,11,6,6,11
+"JPEG 90, red/blue/black on white, gap >= 4",154,blue object,7,2,2,7
+"JPEG 90, red/blue/black on white, gap >= 4",155,blue object,2,2,2,2
+"JPEG 90, red/blue/black on white, gap >= 4",156,red object,15,16,14,15
+"JPEG 90, red/blue/black on white, gap >= 4",157,red object,7,6,5,7
+"JPEG 90, red/blue/black on white, gap >= 4",158,blue object,6,4,2,6
+"JPEG 90, red/blue/black on white, gap >= 4",159,black object,4,4,4,4
+"JPEG 90, red/blue/black on white, gap >= 4",160,blue object,0,0,0,0
+"JPEG 90, red/blue/black on white, gap >= 4",161,blue object,1,1,1,1
+"JPEG 90, red/blue/black on white, gap >= 4",162,black object,3,3,3,3
+"JPEG 90, red/blue/black on white, gap >= 4",163,black object,5,5,4,5
+"JPEG 90, red/blue/black on white, gap >= 4",164,black object,2,2,2,2
+"JPEG 90, red/blue/black on white, gap >= 4",165,black object,1,1,1,1
+"JPEG 90, red/blue/black on white, gap >= 4",166,red object,10,10,9,10
+"JPEG 90, red/blue/black on white, gap >= 4",167,red object,7,4,2,7
+"JPEG 90, red/blue/black on white, gap >= 4",168,blue object,2,2,2,2
+"JPEG 90, red/blue/black on white, gap >= 4",169,black object,2,1,1,2
+"JPEG 90, red/blue/black on white, gap >= 4",170,red object,6,6,4,6
+"JPEG 90, red/blue/black on white, gap >= 4",171,red object,8,8,4,8
+"JPEG 90, red/blue/black on white, gap >= 4",172,red object,1,1,1,1
+"JPEG 90, red/blue/black on white, gap >= 4",173,black object,2,3,3,2
+"JPEG 90, red/blue/black on white, gap >= 4",174,blue object,7,2,2,7
+"JPEG 90, red/blue/black on white, gap >= 4",175,red object,2,2,2,2
+"JPEG 90, red/blue/black on white, gap >= 4",176,black object,6,7,7,6
+"JPEG 90, red/blue/black on white, gap >= 4",177,black object,13,0,0,13
+"JPEG 90, red/blue/black on white, gap >= 4",178,blue object,7,3,3,7
+"JPEG 90, red/blue/black on white, gap >= 4",179,blue object,2,1,1,2
+"JPEG 90, red/blue/black on white, gap >= 4",180,blue object,6,5,5,6
+"JPEG 90, red/blue/black on white, gap >= 4",181,red object,3,3,2,3
+"JPEG 90, red/blue/black on white, gap >= 4",182,blue object,4,4,3,4
+"JPEG 90, red/blue/black on white, gap >= 4",183,black object,2,2,2,2
+"JPEG 90, red/blue/black on white, gap >= 4",184,black object,8,3,3,8
+"JPEG 90, red/blue/black on white, gap >= 4",185,red object,5,4,3,5
+"JPEG 90, red/blue/black on white, gap >= 4",186,blue object,5,5,6,5
+"JPEG 90, red/blue/black on white, gap >= 4",187,red object,0,0,0,0
+"JPEG 90, red/blue/black on white, gap >= 4",188,black object,9,4,2,9
+"JPEG 90, red/blue/black on white, gap >= 4",189,black object,2,3,2,2
+"JPEG 90, red/blue/black on white, gap >= 4",190,black object,0,0,0,0
+"JPEG 90, red/blue/black on white, gap >= 4",191,red object,3,3,3,3
+"JPEG 90, red/blue/black on white, gap >= 4",192,blue object,6,5,1,6
+"JPEG 90, red/blue/black on white, gap >= 4",193,black object,6,1,1,6
+"JPEG 90, red/blue/black on white, gap >= 4",194,red object,5,4,3,5
+"JPEG 90, red/blue/black on white, gap >= 4",195,black object,8,0,0,8
+"JPEG 90, red/blue/black on white, gap >= 4",196,blue object,4,2,1,4
+"JPEG 90, red/blue/black on white, gap >= 4",197,red object,8,8,7,8
+"JPEG 90, red/blue/black on white, gap >= 4",198,blue object,12,0,0,12
+"JPEG 90, red/blue/black on white, gap >= 4",199,blue object,3,3,3,3
+"JPEG 90, 11 colours, any background, gap >= 4",0,magenta object,0,2,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",1,red object,3,3,3,3
+"JPEG 90, 11 colours, any background, gap >= 4",2,yellow object,4,5,5,4
+"JPEG 90, 11 colours, any background, gap >= 4",3,blue object,3,5,5,3
+"JPEG 90, 11 colours, any background, gap >= 4",4,purple object,1,3,2,1
+"JPEG 90, 11 colours, any background, gap >= 4",5,yellow object,0,3,3,0
+"JPEG 90, 11 colours, any background, gap >= 4",6,red object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",7,yellow object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",8,magenta object,4,4,3,4
+"JPEG 90, 11 colours, any background, gap >= 4",9,orange object,3,3,3,3
+"JPEG 90, 11 colours, any background, gap >= 4",10,red object,0,1,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",11,black object,3,0,0,3
+"JPEG 90, 11 colours, any background, gap >= 4",12,orange object,1,0,0,1
+"JPEG 90, 11 colours, any background, gap >= 4",13,white object,3,3,3,3
+"JPEG 90, 11 colours, any background, gap >= 4",14,cyan object,0,1,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",15,green object,3,3,3,3
+"JPEG 90, 11 colours, any background, gap >= 4",16,red object,3,2,2,3
+"JPEG 90, 11 colours, any background, gap >= 4",17,magenta object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",18,magenta object,0,1,2,0
+"JPEG 90, 11 colours, any background, gap >= 4",19,white object,3,3,3,3
+"JPEG 90, 11 colours, any background, gap >= 4",20,purple object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",21,magenta object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",22,green object,3,0,0,3
+"JPEG 90, 11 colours, any background, gap >= 4",23,green object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",24,purple object,1,4,4,1
+"JPEG 90, 11 colours, any background, gap >= 4",25,cyan object,5,8,4,5
+"JPEG 90, 11 colours, any background, gap >= 4",26,cyan object,3,5,4,3
+"JPEG 90, 11 colours, any background, gap >= 4",27,black object,1,2,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",28,cyan object,0,1,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",29,orange object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",30,gray object,5,4,2,5
+"JPEG 90, 11 colours, any background, gap >= 4",31,blue object,3,4,4,3
+"JPEG 90, 11 colours, any background, gap >= 4",32,green object,2,1,1,2
+"JPEG 90, 11 colours, any background, gap >= 4",33,cyan object,1,2,2,1
+"JPEG 90, 11 colours, any background, gap >= 4",34,orange object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",35,black object,0,1,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",36,magenta object,3,4,2,3
+"JPEG 90, 11 colours, any background, gap >= 4",37,purple object,2,2,2,2
+"JPEG 90, 11 colours, any background, gap >= 4",38,purple object,1,5,4,1
+"JPEG 90, 11 colours, any background, gap >= 4",39,cyan object,3,5,3,3
+"JPEG 90, 11 colours, any background, gap >= 4",40,black object,3,3,3,3
+"JPEG 90, 11 colours, any background, gap >= 4",41,purple object,2,6,3,2
+"JPEG 90, 11 colours, any background, gap >= 4",42,yellow object,4,7,5,4
+"JPEG 90, 11 colours, any background, gap >= 4",43,black object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",44,gray object,3,2,1,3
+"JPEG 90, 11 colours, any background, gap >= 4",45,yellow object,0,2,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",46,black object,4,1,1,4
+"JPEG 90, 11 colours, any background, gap >= 4",47,gray object,1,2,1,2
+"JPEG 90, 11 colours, any background, gap >= 4",48,green object,2,1,1,2
+"JPEG 90, 11 colours, any background, gap >= 4",49,orange object,2,2,2,2
+"JPEG 90, 11 colours, any background, gap >= 4",50,yellow object,2,3,3,2
+"JPEG 90, 11 colours, any background, gap >= 4",51,black object,0,3,2,0
+"JPEG 90, 11 colours, any background, gap >= 4",52,black object,0,3,3,0
+"JPEG 90, 11 colours, any background, gap >= 4",53,magenta object,1,2,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",54,yellow object,0,1,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",55,cyan object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",56,blue object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",57,purple object,3,4,4,3
+"JPEG 90, 11 colours, any background, gap >= 4",58,black object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",59,gray object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",60,red object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",61,cyan object,1,5,5,1
+"JPEG 90, 11 colours, any background, gap >= 4",62,red object,3,3,3,3
+"JPEG 90, 11 colours, any background, gap >= 4",63,yellow object,2,2,2,2
+"JPEG 90, 11 colours, any background, gap >= 4",64,green object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",65,orange object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",66,black object,0,2,2,0
+"JPEG 90, 11 colours, any background, gap >= 4",67,cyan object,4,5,5,4
+"JPEG 90, 11 colours, any background, gap >= 4",68,orange object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",69,orange object,1,0,0,1
+"JPEG 90, 11 colours, any background, gap >= 4",70,cyan object,0,3,2,0
+"JPEG 90, 11 colours, any background, gap >= 4",71,red object,2,2,2,2
+"JPEG 90, 11 colours, any background, gap >= 4",72,magenta object,4,4,4,4
+"JPEG 90, 11 colours, any background, gap >= 4",73,cyan object,2,3,2,2
+"JPEG 90, 11 colours, any background, gap >= 4",74,green object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",75,white object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",76,purple object,0,1,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",77,gray object,4,1,1,4
+"JPEG 90, 11 colours, any background, gap >= 4",78,cyan object,0,2,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",79,magenta object,3,3,2,3
+"JPEG 90, 11 colours, any background, gap >= 4",80,gray object,6,4,4,12
+"JPEG 90, 11 colours, any background, gap >= 4",81,white object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",82,blue object,0,1,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",83,cyan object,5,6,6,5
+"JPEG 90, 11 colours, any background, gap >= 4",84,yellow object,0,1,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",85,purple object,4,9,7,4
+"JPEG 90, 11 colours, any background, gap >= 4",86,gray object,3,2,2,3
+"JPEG 90, 11 colours, any background, gap >= 4",87,purple object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",88,yellow object,2,4,3,2
+"JPEG 90, 11 colours, any background, gap >= 4",89,blue object,1,5,4,1
+"JPEG 90, 11 colours, any background, gap >= 4",90,magenta object,3,2,2,3
+"JPEG 90, 11 colours, any background, gap >= 4",91,magenta object,5,4,2,5
+"JPEG 90, 11 colours, any background, gap >= 4",92,orange object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",93,white object,1,2,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",94,purple object,3,1,1,9
+"JPEG 90, 11 colours, any background, gap >= 4",95,purple object,1,7,5,1
+"JPEG 90, 11 colours, any background, gap >= 4",96,cyan object,1,3,2,1
+"JPEG 90, 11 colours, any background, gap >= 4",97,blue object,5,2,2,5
+"JPEG 90, 11 colours, any background, gap >= 4",98,blue object,0,2,2,0
+"JPEG 90, 11 colours, any background, gap >= 4",99,white object,3,1,1,3
+"JPEG 90, 11 colours, any background, gap >= 4",100,white object,2,2,2,2
+"JPEG 90, 11 colours, any background, gap >= 4",101,gray object,0,1,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",102,orange object,2,0,0,2
+"JPEG 90, 11 colours, any background, gap >= 4",103,green object,2,1,1,2
+"JPEG 90, 11 colours, any background, gap >= 4",104,yellow object,3,3,3,3
+"JPEG 90, 11 colours, any background, gap >= 4",105,white object,3,0,0,3
+"JPEG 90, 11 colours, any background, gap >= 4",106,red object,0,1,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",107,red object,4,2,1,4
+"JPEG 90, 11 colours, any background, gap >= 4",108,yellow object,6,6,3,6
+"JPEG 90, 11 colours, any background, gap >= 4",109,gray object,1,3,3,1
+"JPEG 90, 11 colours, any background, gap >= 4",110,purple object,0,7,7,0
+"JPEG 90, 11 colours, any background, gap >= 4",111,cyan object,3,3,3,3
+"JPEG 90, 11 colours, any background, gap >= 4",112,cyan object,1,4,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",113,black object,1,4,3,1
+"JPEG 90, 11 colours, any background, gap >= 4",114,magenta object,0,2,2,0
+"JPEG 90, 11 colours, any background, gap >= 4",115,black object,0,3,2,0
+"JPEG 90, 11 colours, any background, gap >= 4",116,purple object,0,2,2,0
+"JPEG 90, 11 colours, any background, gap >= 4",117,white object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",118,orange object,4,0,0,4
+"JPEG 90, 11 colours, any background, gap >= 4",119,gray object,0,1,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",120,green object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",121,white object,0,4,3,0
+"JPEG 90, 11 colours, any background, gap >= 4",122,green object,0,1,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",123,blue object,0,1,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",124,cyan object,1,4,3,1
+"JPEG 90, 11 colours, any background, gap >= 4",125,orange object,2,0,0,2
+"JPEG 90, 11 colours, any background, gap >= 4",126,purple object,3,1,1,7
+"JPEG 90, 11 colours, any background, gap >= 4",127,cyan object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",128,cyan object,0,3,2,0
+"JPEG 90, 11 colours, any background, gap >= 4",129,cyan object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",130,green object,4,1,1,4
+"JPEG 90, 11 colours, any background, gap >= 4",131,gray object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",132,cyan object,0,11,6,0
+"JPEG 90, 11 colours, any background, gap >= 4",133,purple object,5,6,4,5
+"JPEG 90, 11 colours, any background, gap >= 4",134,black object,3,3,3,3
+"JPEG 90, 11 colours, any background, gap >= 4",135,magenta object,0,2,2,0
+"JPEG 90, 11 colours, any background, gap >= 4",136,white object,4,4,1,4
+"JPEG 90, 11 colours, any background, gap >= 4",137,blue object,0,3,2,0
+"JPEG 90, 11 colours, any background, gap >= 4",138,gray object,2,2,2,2
+"JPEG 90, 11 colours, any background, gap >= 4",139,black object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",140,gray object,3,1,1,3
+"JPEG 90, 11 colours, any background, gap >= 4",141,gray object,2,2,1,2
+"JPEG 90, 11 colours, any background, gap >= 4",142,orange object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",143,orange object,3,0,0,3
+"JPEG 90, 11 colours, any background, gap >= 4",144,gray object,5,4,4,5
+"JPEG 90, 11 colours, any background, gap >= 4",145,cyan object,0,11,9,0
+"JPEG 90, 11 colours, any background, gap >= 4",146,cyan object,3,9,6,3
+"JPEG 90, 11 colours, any background, gap >= 4",147,black object,1,2,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",148,white object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",149,gray object,3,2,2,3
+"JPEG 90, 11 colours, any background, gap >= 4",150,magenta object,4,8,8,4
+"JPEG 90, 11 colours, any background, gap >= 4",151,blue object,3,4,4,3
+"JPEG 90, 11 colours, any background, gap >= 4",152,blue object,1,2,2,1
+"JPEG 90, 11 colours, any background, gap >= 4",153,black object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",154,red object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",155,cyan object,1,2,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",156,orange object,2,0,0,2
+"JPEG 90, 11 colours, any background, gap >= 4",157,orange object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",158,magenta object,0,2,2,0
+"JPEG 90, 11 colours, any background, gap >= 4",159,magenta object,6,7,3,6
+"JPEG 90, 11 colours, any background, gap >= 4",160,yellow object,2,3,2,2
+"JPEG 90, 11 colours, any background, gap >= 4",161,magenta object,1,2,2,1
+"JPEG 90, 11 colours, any background, gap >= 4",162,purple object,2,5,4,22
+"JPEG 90, 11 colours, any background, gap >= 4",163,orange object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",164,cyan object,0,2,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",165,yellow object,0,1,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",166,magenta object,1,4,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",167,gray object,2,0,0,2
+"JPEG 90, 11 colours, any background, gap >= 4",168,orange object,2,0,0,2
+"JPEG 90, 11 colours, any background, gap >= 4",169,orange object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",170,green object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",171,gray object,4,0,0,4
+"JPEG 90, 11 colours, any background, gap >= 4",172,green object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",173,gray object,2,4,4,2
+"JPEG 90, 11 colours, any background, gap >= 4",174,black object,0,2,2,0
+"JPEG 90, 11 colours, any background, gap >= 4",175,orange object,1,0,0,1
+"JPEG 90, 11 colours, any background, gap >= 4",176,red object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",177,green object,2,0,0,2
+"JPEG 90, 11 colours, any background, gap >= 4",178,black object,0,5,3,0
+"JPEG 90, 11 colours, any background, gap >= 4",179,yellow object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",180,red object,0,2,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",181,cyan object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",182,cyan object,1,2,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",183,purple object,2,9,8,2
+"JPEG 90, 11 colours, any background, gap >= 4",184,blue object,0,2,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",185,cyan object,1,3,3,1
+"JPEG 90, 11 colours, any background, gap >= 4",186,cyan object,1,3,2,1
+"JPEG 90, 11 colours, any background, gap >= 4",187,magenta object,1,2,2,1
+"JPEG 90, 11 colours, any background, gap >= 4",188,white object,3,3,2,3
+"JPEG 90, 11 colours, any background, gap >= 4",189,white object,0,0,0,0
+"JPEG 90, 11 colours, any background, gap >= 4",190,green object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",191,white object,0,1,1,0
+"JPEG 90, 11 colours, any background, gap >= 4",192,purple object,2,3,3,2
+"JPEG 90, 11 colours, any background, gap >= 4",193,green object,1,1,1,1
+"JPEG 90, 11 colours, any background, gap >= 4",194,orange object,3,0,0,3
+"JPEG 90, 11 colours, any background, gap >= 4",195,black object,3,2,2,3
+"JPEG 90, 11 colours, any background, gap >= 4",196,red object,5,6,6,5
+"JPEG 90, 11 colours, any background, gap >= 4",197,black object,2,0,0,2
+"JPEG 90, 11 colours, any background, gap >= 4",198,cyan object,0,2,2,0
+"JPEG 90, 11 colours, any background, gap >= 4",199,blue object,2,7,4,2

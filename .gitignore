@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+
+# InternVL study: model copies and activation caches (several GB; rebuilt by its scripts)
+/model/
+/model_fixed/
+/cache/
+/faithful/cache/
+/faithful19/cache/
+*.safetensors
+*.npz
+*.lock

@@ -1,0 +1,6 @@
+family,acc,n_free,note
+"baseline step-0 digit (direct-effect sum, no edit)",0.4053497910499573,0,
+gains on MLP 22-27 (6),0.4547325074672699,6,mlp22:0.28 mlp23:0.97 mlp24:-0.77 mlp25:0.42 mlp26:-0.26 mlp27:1.40
+gains on attn + MLP 18-27 (20),0.4794238656759262,20,attn18:6.19 mlp18:0.10 attn19:0.57 mlp19:1.82 attn20:-0.35 mlp20:1.12 attn21:0.55 mlp21:0.86 attn22:4.64 mlp22:0.65 attn23:-2.83 mlp23:1.35 attn24:1.59 mlp24:-0.01 attn25:-1.32 mlp25:0.25 attn26:2.41 mlp26:0.13 attn27:2.53 mlp27:1.22
+gains on all 21 parts,0.48765431344509125,21,rest (input + layers 0-17):0.22 attn18:8.09 mlp18:-0.03 attn19:0.64 mlp19:1.92 attn20:-0.18 mlp20:1.26 attn21:0.53 mlp21:0.99 attn22:5.13 mlp22:0.81 attn23:-2.46 mlp23:1.36 attn24:1.53 mlp24:-0.20 attn25:-1.29 mlp25:0.26 attn26:2.27 mlp26:0.13 attn27:2.48 mlp27:1.20
+ridge over 80 weight-identified neuron pre-activations (FITTED combination),0.5833333333333333,81,split-half

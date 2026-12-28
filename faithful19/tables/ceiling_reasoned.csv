@@ -1,0 +1,11 @@
+candidate,step0_digit_acc_train_t1to9,note
+none (unedited),0.405,direct-effect sum over 972 train images
+count writers x1.5 (mlp23 mlp25),0.396,
+count writers x2 (mlp23 mlp25),0.413,
+count writers x1.5 (mlp22 mlp23 mlp25),0.406,
+mlp27 x1.5,0.393,
+remove prior writers (mlp18-21 x0),0.381,
+damp layers<18 x0.5,0.394,
+remove constant pulls (mlp24 mlp26 x0),0.432,best of 10; selected on the same data; ignores downstream effects
+remove mlp24 mlp26 + writers x1.5,0.433,
+damp late attention x0.5,0.410,

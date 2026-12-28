@@ -1,0 +1,58 @@
+{
+ "rectangles 4-60 px, free positions, gap >= 4": {
+  "n": 1000,
+  "correct": 1000,
+  "accuracy": 1.0,
+  "mae": 0.0,
+  "max_count": 15
+ },
+ "rectangles + discs + triangles, 12-60 px": {
+  "n": 1000,
+  "correct": 1000,
+  "accuracy": 1.0,
+  "mae": 0.0,
+  "max_count": 19
+ },
+ "expected to fail: rectangles with gaps down to 1 px": {
+  "n": 1000,
+  "correct": 916,
+  "accuracy": 0.916,
+  "mae": 0.096,
+  "max_count": 17
+ },
+ "expected to fail: rectangles 2-3 px": {
+  "n": 1000,
+  "correct": 180,
+  "accuracy": 0.18,
+  "mae": 3.021,
+  "max_count": 16
+ },
+ "expected to fail: rings (holes)": {
+  "n": 1000,
+  "correct": 107,
+  "accuracy": 0.107,
+  "mae": 4.692,
+  "max_count": 14
+ },
+ "pixel noise, sigma 2/255": {
+  "n": 1000,
+  "correct": 1000,
+  "accuracy": 1.0,
+  "mae": 0.0,
+  "max_count": 16
+ },
+ "pixel noise, sigma 10/255": {
+  "n": 1000,
+  "correct": 1000,
+  "accuracy": 1.0,
+  "mae": 0.0,
+  "max_count": 16
+ },
+ "JPEG quality 90": {
+  "n": 1000,
+  "correct": 907,
+  "accuracy": 0.907,
+  "mae": 0.116,
+  "max_count": 19
+ }
+}

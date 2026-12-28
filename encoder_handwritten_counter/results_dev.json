@@ -1,0 +1,42 @@
+{
+ "800 tuning photos": {
+  "hand-written counter": {
+   "balanced": 0.6777536869049072,
+   "accuracy": 0.7406250238418579,
+   "accuracy_true_2_to_9": 0.5049116015434265,
+   "mae": 0.5212500095367432
+  },
+  "greedy NMS": {
+   "balanced": 0.6822673082351685,
+   "accuracy": 0.7574999928474426,
+   "accuracy_true_2_to_9": 0.4754420518875122,
+   "mae": 0.4143750071525574
+  },
+  "always 1": {
+   "balanced": 0.5,
+   "accuracy": 0.6818749904632568,
+   "accuracy_true_2_to_9": 0.0,
+   "mae": 0.7300000190734863
+  }
+ },
+ "200 check photos": {
+  "hand-written counter": {
+   "balanced": 0.7144604921340942,
+   "accuracy": 0.7875000238418579,
+   "accuracy_true_2_to_9": 0.5384615659713745,
+   "mae": 0.39500001072883606
+  },
+  "greedy NMS": {
+   "balanced": 0.710473895072937,
+   "accuracy": 0.7925000190734863,
+   "accuracy_true_2_to_9": 0.5128205418586731,
+   "mae": 0.3125
+  },
+  "always 1": {
+   "balanced": 0.5,
+   "accuracy": 0.7074999809265137,
+   "accuracy_true_2_to_9": 0.0,
+   "mae": 0.6200000047683716
+  }
+ }
+}

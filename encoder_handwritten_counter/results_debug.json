@@ -1,0 +1,24 @@
+{
+ "model health: share of true categories in the image-level top 5 of 80": 0.922,
+ "recognition AUC, plain dense": 0.825,
+ "recognition AUC, best 8": {
+  "dense, minus mean over names": 0.853,
+  "last block qq + residual, minus mean over names": 0.838,
+  "last block kk + residual, minus mean over names": 0.837,
+  "last block qq near + residual, minus mean over names": 0.834,
+  "last block vv + residual, minus mean over names": 0.833,
+  "last block kk near + residual, minus mean over names": 0.831,
+  "last block qq near + residual": 0.83,
+  "last block vv near + residual, minus mean over names": 0.829
+ },
+ "separation AUC at distance 1, best 8 attention features": {
+  "k5": 0.712,
+  "q5": 0.71,
+  "q6": 0.708,
+  "k4": 0.706,
+  "q4": 0.701,
+  "v5": 0.692,
+  "q2": 0.689,
+  "k6": 0.688
+ }
+}

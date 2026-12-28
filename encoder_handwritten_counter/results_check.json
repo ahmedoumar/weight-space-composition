@@ -1,0 +1,39 @@
+{
+ "recognition: mean AUC of text score, object vs background patches": 0.825,
+ "share of questions with AUC > 0.9": 0.358,
+ "n": 388,
+ "separation at distance 1: mean AUC, same vs different object of one category": {
+  "layer 0": 0.672,
+  "layer 1": 0.707,
+  "layer 2": 0.698,
+  "layer 3": 0.7,
+  "layer 4": 0.687,
+  "layer 5": 0.691,
+  "layer 6": 0.684,
+  "layer 7": 0.69,
+  "layer 8": 0.699,
+  "layer 9": 0.69,
+  "layer 10": 0.66,
+  "layer 11": 0.633,
+  "layer 12": 0.625,
+  "dense": 0.621
+ },
+ "n questions at distance 1": 55,
+ "separation at distance 3: mean AUC, same vs different object of one category": {
+  "layer 0": 0.607,
+  "layer 1": 0.606,
+  "layer 2": 0.603,
+  "layer 3": 0.614,
+  "layer 4": 0.606,
+  "layer 5": 0.604,
+  "layer 6": 0.604,
+  "layer 7": 0.618,
+  "layer 8": 0.62,
+  "layer 9": 0.618,
+  "layer 10": 0.598,
+  "layer 11": 0.597,
+  "layer 12": 0.592,
+  "dense": 0.594
+ },
+ "n questions at distance 3": 71
+}

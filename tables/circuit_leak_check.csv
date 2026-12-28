@@ -1,0 +1,25 @@
+domain,group,context,mean_abs_hidden,max_abs_hidden
+clean,A,prompt-final (step 0),3.671452283859253,21.061052322387695
+clean,A,after '1' (step 1),1.7706454043787624e-36,1.7404843229434964e-33
+clean,A,after '2' (step 1),1.380034152492258e-36,2.6889699597998685e-34
+clean,A,other answer steps,3.979369443037589e-36,1.1312111276381103e-32
+clean,B,prompt-final (step 0),8.589355122205557e-37,5.351123495544123e-34
+clean,B,after '1' (step 1),5.3111114501953125,19.924036026000977
+clean,B,after '2' (step 1),6.186806995538909e-35,5.651523519720956e-32
+clean,B,other answer steps,1.612112226741589e-36,2.2783721707805436e-33
+clean,C,prompt-final (step 0),0.0,0.0
+clean,C,after '1' (step 1),0.0,0.0
+clean,C,after '2' (step 1),4.20379114151001,9.576976776123047
+clean,C,other answer steps,0.0,0.0
+load,A,prompt-final (step 0),3.620500326156616,21.63861083984375
+load,A,after '1' (step 1),3.0665088270012545e-36,3.632028118833303e-33
+load,A,after '2' (step 1),1.8006781514478662e-34,1.8453231229166044e-31
+load,A,other answer steps,7.654527347868509e-36,1.9927313781661464e-32
+load,B,prompt-final (step 0),6.124785462729722e-36,4.306400044350434e-32
+load,B,after '1' (step 1),5.192420959472656,19.515121459960938
+load,B,after '2' (step 1),6.974927385971335e-32,3.2299716930538647e-29
+load,B,other answer steps,5.778167449242472e-36,1.2757252276338515e-32
+load,C,prompt-final (step 0),0.0,0.0
+load,C,after '1' (step 1),0.0,0.0
+load,C,after '2' (step 1),4.221320152282715,9.631928443908691
+load,C,other answer steps,0.0,0.0

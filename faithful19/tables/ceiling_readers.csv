@@ -1,0 +1,121 @@
+layer,neuron,weight_ordinal_corr,signal,eta2,ceiling_acc,linear_ok
+27,437,0.926,gate pre-act,0.866,0.406,True
+24,1676,-0.587,gate pre-act,0.863,0.39,True
+26,760,-0.001,up pre-act,0.865,0.359,True
+27,628,-0.991,up pre-act,0.802,0.349,True
+25,1047,-0.303,gate pre-act,0.8,0.343,True
+25,1047,-0.303,activation,0.755,0.343,False
+25,492,-0.498,up pre-act,0.758,0.342,True
+27,189,0.279,gate pre-act,0.76,0.341,True
+23,1178,0.143,up pre-act,0.748,0.341,True
+23,1178,0.143,gate pre-act,0.805,0.336,True
+27,205,-0.922,up pre-act,0.658,0.334,True
+25,492,-0.498,gate pre-act,0.716,0.334,True
+27,205,-0.922,gate pre-act,0.684,0.33,True
+27,180,0.356,gate pre-act,0.755,0.329,True
+26,905,0.891,activation,0.684,0.328,False
+26,102,-0.146,activation,0.643,0.327,False
+27,1037,-0.344,activation,0.699,0.326,False
+26,905,0.891,gate pre-act,0.73,0.325,True
+26,102,-0.146,gate pre-act,0.674,0.321,True
+25,1047,-0.303,up pre-act,0.694,0.321,True
+27,1440,0.802,up pre-act,0.733,0.32,True
+26,760,-0.001,activation,0.313,0.316,False
+27,189,0.279,up pre-act,0.71,0.314,True
+27,437,0.926,up pre-act,0.752,0.309,True
+27,1037,-0.344,gate pre-act,0.758,0.307,True
+23,1178,0.143,activation,0.566,0.303,False
+26,580,-0.06,gate pre-act,0.59,0.298,True
+26,102,-0.146,up pre-act,0.657,0.294,True
+27,364,0.235,activation,0.374,0.293,False
+27,572,0.361,activation,0.408,0.292,False
+27,132,0.644,gate pre-act,0.76,0.291,True
+27,893,-0.571,activation,0.203,0.289,False
+25,473,0.521,gate pre-act,0.68,0.288,True
+27,391,0.027,gate pre-act,0.628,0.286,True
+27,572,0.361,gate pre-act,0.724,0.284,True
+25,473,0.521,up pre-act,0.712,0.283,True
+27,572,0.361,up pre-act,0.762,0.281,True
+26,294,0.092,activation,0.346,0.281,False
+27,132,0.644,up pre-act,0.569,0.28,True
+27,628,-0.991,gate pre-act,0.675,0.279,True
+23,615,-0.599,activation,0.618,0.278,False
+26,580,-0.06,activation,0.344,0.277,False
+27,435,-0.102,gate pre-act,0.683,0.276,True
+27,437,0.926,activation,0.593,0.273,False
+27,496,0.235,up pre-act,0.779,0.272,True
+26,294,0.092,gate pre-act,0.577,0.272,True
+27,364,0.235,gate pre-act,0.643,0.267,True
+27,205,-0.922,activation,0.728,0.265,False
+27,435,-0.102,activation,0.264,0.265,False
+27,391,0.027,up pre-act,0.745,0.265,True
+22,844,0.497,gate pre-act,0.453,0.265,True
+27,435,-0.102,up pre-act,0.744,0.261,True
+27,496,0.235,gate pre-act,0.739,0.261,True
+27,763,0.49,gate pre-act,0.724,0.261,True
+27,328,0.458,gate pre-act,0.633,0.259,True
+27,494,0.478,activation,0.377,0.258,False
+27,352,0.309,gate pre-act,0.623,0.256,True
+27,189,0.279,activation,0.531,0.255,False
+27,132,0.644,activation,0.738,0.253,False
+25,492,-0.498,activation,0.408,0.253,False
+26,327,0.075,activation,0.396,0.252,False
+27,763,0.49,activation,0.235,0.251,False
+23,615,-0.599,gate pre-act,0.634,0.251,True
+27,496,0.235,activation,0.485,0.25,False
+23,2848,-0.775,gate pre-act,0.593,0.25,True
+22,1505,-0.345,gate pre-act,0.538,0.248,True
+26,294,0.092,up pre-act,0.42,0.248,True
+27,1440,0.802,activation,0.674,0.246,False
+27,494,0.478,gate pre-act,0.385,0.245,True
+27,494,0.478,up pre-act,0.473,0.244,True
+27,893,-0.571,gate pre-act,0.554,0.243,True
+26,327,0.075,gate pre-act,0.505,0.243,True
+25,2960,0.377,activation,0.368,0.242,False
+27,328,0.458,up pre-act,0.562,0.241,True
+22,1505,-0.345,up pre-act,0.66,0.24,True
+26,760,-0.001,gate pre-act,0.621,0.239,True
+26,327,0.075,up pre-act,0.307,0.238,True
+27,180,0.356,activation,0.31,0.235,False
+27,1440,0.802,gate pre-act,0.533,0.235,True
+27,763,0.49,up pre-act,0.635,0.23,True
+27,352,0.309,up pre-act,0.375,0.228,True
+25,473,0.521,activation,0.493,0.227,False
+27,352,0.309,activation,0.536,0.226,False
+22,854,-0.288,gate pre-act,0.408,0.226,True
+27,153,0.505,gate pre-act,0.446,0.223,True
+27,396,0.527,up pre-act,0.499,0.221,True
+27,785,0.293,activation,0.368,0.221,False
+27,785,0.293,up pre-act,0.406,0.216,True
+27,364,0.235,up pre-act,0.556,0.215,True
+27,628,-0.991,activation,0.408,0.214,False
+27,328,0.458,activation,0.306,0.214,False
+22,844,0.497,activation,0.102,0.214,False
+23,2924,0.607,gate pre-act,0.411,0.214,True
+27,391,0.027,activation,0.282,0.213,False
+22,854,-0.288,up pre-act,0.275,0.213,True
+26,334,0.061,up pre-act,0.357,0.21,True
+23,2924,0.607,activation,0.286,0.209,False
+24,1676,-0.587,up pre-act,0.366,0.208,True
+23,2848,-0.775,up pre-act,0.422,0.208,True
+26,580,-0.06,up pre-act,0.278,0.207,True
+27,153,0.505,activation,0.303,0.205,False
+22,854,-0.288,activation,0.33,0.203,False
+27,153,0.505,up pre-act,0.367,0.202,True
+26,334,0.061,activation,0.405,0.197,False
+26,905,0.891,up pre-act,0.191,0.195,True
+22,1505,-0.345,activation,0.504,0.195,False
+27,396,0.527,activation,0.137,0.194,False
+22,844,0.497,up pre-act,0.437,0.192,True
+26,334,0.061,gate pre-act,0.179,0.184,True
+27,785,0.293,gate pre-act,0.297,0.184,True
+23,615,-0.599,up pre-act,0.199,0.182,True
+25,2960,0.377,up pre-act,0.194,0.181,True
+27,180,0.356,up pre-act,0.198,0.178,True
+25,2960,0.377,gate pre-act,0.383,0.178,True
+27,893,-0.571,up pre-act,0.451,0.176,True
+23,2924,0.607,up pre-act,0.243,0.176,True
+27,396,0.527,gate pre-act,0.337,0.173,True
+23,2848,-0.775,activation,0.216,0.146,False
+24,1676,-0.587,activation,0.082,0.145,False
+27,1037,-0.344,up pre-act,0.049,0.133,True

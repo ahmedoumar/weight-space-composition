@@ -1,0 +1,60 @@
+{
+ "dev": {
+  "full rule": {
+   "balanced": 0.685,
+   "accuracy": 0.75,
+   "accuracy_true_2_to_9": 0.511,
+   "mae": 0.496
+  },
+  "without duplicate removal": {
+   "balanced": 0.636,
+   "accuracy": 0.703,
+   "accuracy_true_2_to_9": 0.457,
+   "mae": 0.64
+  },
+  "without the margin": {
+   "balanced": 0.13,
+   "accuracy": 0.15,
+   "accuracy_true_2_to_9": 0.075,
+   "mae": 9.647
+  },
+  "duplicate removal: changed the answer / fixed it / broke it": [
+   253,
+   112,
+   18
+  ],
+  "accuracy gain from duplicate removal, 95% CI": [
+   0.036,
+   0.058
+  ]
+ },
+ "test": {
+  "full rule": {
+   "balanced": 0.66,
+   "accuracy": 0.738,
+   "accuracy_true_2_to_9": 0.457,
+   "mae": 0.537
+  },
+  "without duplicate removal": {
+   "balanced": 0.629,
+   "accuracy": 0.7,
+   "accuracy_true_2_to_9": 0.443,
+   "mae": 0.675
+  },
+  "without the margin": {
+   "balanced": 0.116,
+   "accuracy": 0.137,
+   "accuracy_true_2_to_9": 0.06,
+   "mae": 9.788
+  },
+  "duplicate removal: changed the answer / fixed it / broke it": [
+   354,
+   140,
+   36
+  ],
+  "accuracy gain from duplicate removal, 95% CI": [
+   0.028,
+   0.046
+  ]
+ }
+}

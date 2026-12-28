@@ -1,0 +1,26 @@
+{
+ "settings": {
+  "WIDTH": 0.4,
+  "SLOPE": 0.8,
+  "SHIFT": -0.9,
+  "FLOOR": -2.5
+ },
+ "neighbourhood_mean": 0.391157329082489,
+ "single_best": 0.40798866748809814,
+ "tuning photos, before": {
+  "macro_f1": 0.36871254444122314,
+  "accuracy": 0.7447999715805054
+ },
+ "tuning photos, chosen": {
+  "macro_f1": 0.3963910639286041,
+  "accuracy": 0.751800000667572
+ },
+ "held-out photos, before": {
+  "macro_f1": 0.36298221349716187,
+  "accuracy": 0.7425000071525574
+ },
+ "held-out photos, chosen": {
+  "macro_f1": 0.3637085556983948,
+  "accuracy": 0.7475000619888306
+ }
+}
