@@ -1,5 +1,7 @@
 # Counting with networks whose weights are written by hand
 
+[MIT + No Capture License (MITNC-1.1)](LICENSE)
+
 Small vision transformers that count objects. Their weights are set by hand, with no gradient descent.
 
 | folder | network | macro-F1 on COCO (%) | macro-F1 on synthetic images (%) |
