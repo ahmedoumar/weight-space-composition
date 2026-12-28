@@ -48,10 +48,12 @@ We thank the authors of two works that shaped the design of these counters.
 }
 ```
 
-## Earlier study
+## From Weight Editing to Weight-Space Programming
 
-The rest of this page describes an earlier study in the same folder, which edits the weights of InternVL3.5-1B. Its
-scripts need the parent project (see `REPRODUCE.md`).
+We began by editing the weights of InternVL3.5-1B to improve counting. We then designed transformers
+whose weights implement the counting algorithm directly.
+
+The InternVL experiments below require the parent project. See [REPRODUCE.md](REPRODUCE.md).
 
 ---
 
