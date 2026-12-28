@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "Please cite this software if you use the counting models, code, or experiments."
-title: "Weight-Space Composition: Counting with Vision Transformers Whose Weights Are Written by Hand"
+message: "Please cite this software if you use the models, code, or experiments."
+title: "Weight-Space Composition"
 type: software
 authors:
   - family-names: El-Shangiti
