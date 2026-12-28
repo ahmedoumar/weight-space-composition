@@ -52,7 +52,12 @@ implement the rule. The second measures how well the detector and rule solve the
 | [OWLv2 + programmed one-pass counter](encoder_handwritten_counter/README.md) | 35.0 | 86.0 |
 | [OWLv2 + programmed looped counter](encoder_looped_counter/README.md) | 35.0 | 80.9 |
 | OWLv2 + greedy non-maximum suppression | 36.2 | 87.3 |
-| Six pretrained vision-language models | 33.4–40.9 | 41.2–76.9 |
+| Qwen3-VL-8B-Instruct | 39.8 | 56.5 |
+| Qwen3-VL-4B-Instruct | 39.0 | 41.2 |
+| Qwen3-VL-2B-Instruct | 37.0 | 42.7 |
+| InternVL3_5-8B-HF | 39.6 | 76.9 |
+| InternVL3_5-4B-HF | 40.9 | 63.1 |
+| InternVL3_5-1B-HF | 33.4 | 44.9 |
 
 Macro-F1 gives each true count equal weight. The COCO evaluation covers 1,388 photographs with
 two questions each and counts from 1 to 9. The synthetic evaluation covers 4,000 coloured-square
