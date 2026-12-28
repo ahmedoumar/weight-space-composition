@@ -2,28 +2,91 @@
 
 🚧 *Work in progress*
 
-**Can a pretrained model and a neural network programmed by hand solve a task together?**
+**Can a pretrained model support several tasks when we write the algorithms directly into neural network weights?**
 
-Weight-Space Composition investigates how to combine capabilities learned from data with algorithms
-specified directly in neural network weights. We study where to connect the two components, how
-faithfully the programmed network executes its algorithm, and how errors in either component affect
-the final answer.
+Weight-Space Composition studies how to connect learned representations to explicitly programmed
+neural computations. Our first application is visual reasoning. We use one frozen detector and
+a programmed router to answer two kinds of questions about the same image.
 
-[Visual counting](#visual-counting) · [Results](#results) · [Programmed experts](#programmed-experts) · [Reproduction](REPRODUCE.md) · [Citation](#cite-this-work) · [License](LICENSE)
+- **Counting** — How many red squares are there?
+- **Comparison** — Are there more red squares than blue squares?
 
-## Research approach
+We evaluate each decision separately. Did the router choose the right expert and colours?
+Did the expert execute its specified rule? Did the resulting answer agree with the image annotations?
 
-1. **Define the interface.** Choose what evidence the pretrained model passes to the programmed network.
-   Make that evidence explicit so the same inputs can be replayed across experiments.
-2. **Write the algorithm into weights.** Express the operations as attention projections, feed-forward
-   layers, and a readout. Keep the pretrained model frozen and document any settings selected from data.
-3. **Test the two components separately.** Compare the network with a reference implementation on
-   identical inputs. Then compare the system's answers with ground truth. Substituting annotated inputs
-   for model predictions helps identify which errors persist when perception improves.
+[Architecture](#overall-architecture) · [MoE experiments](#programmed-experts) · [Visual counting](#visual-counting) · [Reproduction](#reproduce-the-experiments) · [Citation](#cite-this-work) · [License](LICENSE)
+
+## Overall architecture
+
+The [mixture of experts (MoE)](programmed_experts/model.py) routes one **question** at a time.
+The image and question follow separate paths. The frozen OWLv2 detector produces boxes and
+colour scores. The router reads frozen token embeddings to choose an expert and bind the
+requested colours to its inputs.
+
+```mermaid
+flowchart TD
+    I["Image"] --> D["Frozen OWLv2 detector"]
+    D --> P["3,600 boxes with red, blue and black scores"]
+    Q["Question and colour names"] --> T["Frozen OWLv2 token embeddings"]
+    T --> R["Programmed transformer router"]
+    R -->|Expert ID and ordered colours| S["Select scores and dispatch to one expert"]
+    P --> S
+    G["Ground-truth grid annotations"] -. Replace detector outputs in control .-> S
+    S -->|One colour and boxes| C["Counting transformer"]
+    S -->|Two colours and boxes| B["Comparison transformer"]
+    C --> N["Integer from 0 to 100"]
+    B --> Y["Yes or no"]
+```
+
+Each programmed component is a four-block transformer. The [weight construction code](programmed_experts/write_weights.py)
+sets its attention and feed-forward parameters by formula. The detector stays frozen throughout.
+The experts reuse thresholds calibrated on 800 COCO training photographs. No joint gradient training
+is used.
+
+| Component | Parameters | Computation |
+|---|---:|---|
+| Router | 6,184,621 | Selects one expert and orders the colour arguments. “Fewer red than blue” becomes “more blue than red.” |
+| Counting expert | 102,825 | Reuses the original counter unchanged. It suppresses duplicate detections and counts the survivors. |
+| Comparison expert | 113,148 | Assigns each proposal to one of two colours, removes duplicates jointly, and sums positive and negative votes. A tie returns “no.” |
+
+## Programmed experts
+
+We asked one counting question and one comparison question about each of 4,000 synthetic
+images from `distractor_load_v2`. The four conditions share 1,000 underlying scenes.
+Each row below covers 4,000 answers. Macro-F1 gives each answer class equal weight.
+
+| Task | Visual input | Method | Correct | Accuracy | Macro-F1 |
+|---|---|---|---:|---:|---:|
+| Counting | OWLv2 detections | Routed counter | 3,396 | 84.90% | 86.02% |
+| Counting | Ground-truth grid | Routed counter | 4,000 | 100% | 100% |
+| Comparison | OWLv2 detections | Routed comparison expert | 3,954 | 98.85% | 98.85% |
+| Comparison | Ground-truth grid | Routed comparison expert | 4,000 | 100% | 100% |
+| Comparison | OWLv2 detections | Two independent counts using the reference rule | 3,281 | 82.03% | 81.63% |
+
+**What changes when we control for perception?** We replaced the detector outputs with
+[one box per annotated square and idealized colour scores](programmed_experts/evaluate.py#L151-L165).
+The router, expert weights and questions stayed fixed. All 604 counting errors and 46 comparison
+errors disappeared. This shows that both computations succeed on clean inputs in this test set.
+The control changes localization, classification and duplicate proposals together, so it cannot
+attribute individual errors to the detector or to how the expert handles uncertain evidence.
+
+**Does routing preserve the original capability?** On the two standard templates, the router
+chose the intended expert for all 8,000 questions. Every routed answer matched the corresponding
+standalone expert, and all 4,000 counts matched the previously published counter predictions.
+
+**Why compare jointly?** When exactly one requested colour was absent, the comparison expert
+answered 98.00% of 1,200 questions correctly. Applying the counting rule independently to each
+colour achieved 45.75%. Independent counts can credit the same detection to both colours.
+
+**How sensitive is the router to wording?** It selected the correct expert and ordered arguments
+for 27 of 30 additional author-written templates and 132 of 135 generated templates. Correcting
+one mislabeled generated template raised the latter result to 133 of 135.
+
+[Experiment details](programmed_experts/README.md) · [Metrics and confidence intervals](programmed_experts/results_test.json) · [Predictions](programmed_experts/predictions_test.csv) · [Wording audit](programmed_experts/results_wordings_audit.json)
 
 ## Visual counting
 
-Our first application asks how many objects of a given category appear in an image. Several detections
+The counting experiments study a single operation in detail. Several detections
 can describe the same object, and two nearby objects can look like duplicates. This makes counting a
 useful test of what the pretrained model must supply and what a programmed algorithm can resolve.
 
@@ -42,7 +105,7 @@ The [looped transformer](encoder_looped_counter/README.md) revisits undecided pr
 Suppose A suppresses B, and B would suppress C, but A and C are far apart. The one-pass rule can
 discard both B and C. The loop keeps A and C because only a retained proposal can eliminate another.
 
-## Results
+### Results
 
 **On 2,776 COCO questions, the one-pass transformer matched its reference algorithm 2,775 times
 and matched the human answer 2,048 times.** The first comparison measures whether the weights
@@ -70,35 +133,11 @@ images from the `distractor_load_v2` test split with counts from 0 to 9.
   OWLv2 supplies category-specific evidence on photographs.
 - **What does looping contribute?** The one-pass counter and greedy baseline use settings selected
   on 800 COCO training photos. The looped counter uses settings selected on 5,000. With
-  [matched settings](encoder_looped_counter/results_test.json), looping changes only five COCO
-  answers and none of the 4,000 synthetic answers. The synthetic gap in the table comes from calibration.
+  [matched settings](encoder_looped_counter/results_test.json), the looped network differs from the
+  one-pass reference rule on five COCO questions and none of the 4,000 synthetic images.
+  The synthetic gap in the table comes from calibration.
 
 [Scores and confidence intervals](encoder_handwritten_counter/results_f1.json) · [Calibration experiments](coco_tuned/README.md) · [Figures and captions](figures_handwritten/README.md)
-
-## Programmed experts
-
-Can one frozen detector support two tasks without changing an existing counting circuit?
-A [question-level mixture of experts](programmed_experts/README.md) uses a programmed router
-to select a counting or comparison expert and pass it the requested colour scores.
-Only the selected expert runs. Both use the same OWLv2 detections.
-
-| Task on 4,000 synthetic images | Correct | Accuracy | Macro-F1 |
-|---|---:|---:|---:|
-| Count squares of one colour | 3,396 | 84.90% | 86.02% |
-| Decide whether one colour outnumbers another | 3,954 | 98.85% | 98.85% |
-| Baseline for comparison using two independent counts from the reference rule | 3,281 | 82.03% | 81.63% |
-
-**Routing preserved every standalone answer.** With two standard question templates, the router
-selected the intended expert for all 8,000 questions. All 4,000 counts matched the original
-counter. The comparison expert assigns each detection to a single colour before counting.
-Its largest gain over independent counting came when one requested colour was absent.
-
-Different wording can change which colour the router selects. It chose the right expert
-and ordered arguments for 27 of 30 additional author-written templates and 132 of 135
-generated templates under their original labels. The [wording audit](programmed_experts/README.md#does-routing-survive-different-wording)
-documents an incorrect generated label.
-
-[Implementation](programmed_experts/model.py) · [Weight construction](programmed_experts/write_weights.py) · [Results](programmed_experts/results_test.json) · [Verification](programmed_experts/README.md#reproduce)
 
 ## From Weight Editing to Weight-Space Programming
 
@@ -114,6 +153,9 @@ paired a pretrained detector with a separate transformer that operates on box pr
 
 ## Open research questions
 
+- **Sequential composition.** Can a router reuse the same frozen counting expert twice and pass
+  the two counts to a separate comparator? The current model selects one complete expert per question.
+
 - **Portability.** Can the same programmed network work with a different pretrained model?
   A direct test would hold the weights fixed, then measure how much performance changes when
   only the input scores are recalibrated.
@@ -127,17 +169,17 @@ paired a pretrained detector with a separate transformer that operates on box pr
 
 ## Reproduce the experiments
 
-The [reproduction guide](REPRODUCE.md) covers installation, weight construction, datasets, and evaluation.
-To recompute the original comparison from saved predictions using Python and NumPy, run the
-following command from the repository root. It requires no GPU or COCO download and rewrites
-`encoder_handwritten_counter/results_f1.json`.
+From the repository root, check the stored MoE predictions, grid labels, scores, wording audit,
+and checkpoint hashes using Python’s standard library. This read-only check requires no GPU.
 
 ```bash
-python encoder_handwritten_counter/f1.py
+python programmed_experts/verify.py
 ```
 
-The [matched comparison](encoder_looped_counter/README.md) has a separate evaluation script.
-The InternVL experiments require the parent project and its checkpoints.
+The [reproduction guide](REPRODUCE.md) covers installation, datasets, and the counting studies.
+For a full MoE rerun, follow the [expert verification instructions](programmed_experts/README.md#reproduce)
+to reconstruct the weights, regenerate detections and run inference. The InternVL experiments
+require the parent project and its checkpoints.
 
 ## Acknowledgments
 
