@@ -12,3 +12,6 @@ __pycache__/
 *.safetensors
 *.npz
 *.lock
+
+# Local research notes
+/NOVELTY_REVIEW.md

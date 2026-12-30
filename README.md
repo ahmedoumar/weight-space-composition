@@ -164,7 +164,7 @@ The [first ViT](handwritten_vit/README.md) counted shapes on a grid. The [looped
 extended this approach to connected regions with holes and nested objects. For photographs, we
 paired a pretrained detector with a separate transformer that operates on box proposals.
 
-[InternVL study and results](INTERNVL.md) · [Experiments without fitted readers](faithful/README.md) · [Related work and error analysis](NOVELTY_REVIEW.md)
+[InternVL study and results](INTERNVL.md) · [Experiments without fitted readers](faithful/README.md)
 
 ## Open research questions
 
@@ -175,7 +175,7 @@ paired a pretrained detector with a separate transformer that operates on box pr
   A direct test would hold the weights fixed, then measure how much performance changes when
   only the input scores are recalibrated.
 - **Precision.** When do small numerical errors change a discrete decision?
-  In [one COCO example](NOVELTY_REVIEW.md#a-single-photograph-separates-two-errors), replacing the
+  In one COCO example, replacing the
   approximation of squared coordinates with exact arithmetic restored agreement with the rule.
   The rule still overcounted the plants.
 - **Generality.** Can the same interface support other operations, such as ranking objects by size
